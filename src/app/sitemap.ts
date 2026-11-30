@@ -23,7 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: url("/3-monate-testen"), changeFrequency: "monthly", priority: 0.8 },
     { url: url("/bewertungen"), changeFrequency: "monthly", priority: 0.4 },
     { url: url("/wissen"), changeFrequency: "monthly", priority: 0.6 },
-    { url: url("/reinigungsfirma-berlin"), changeFrequency: "yearly", priority: 0.6 },
   ];
 
   const articlePages: MetadataRoute.Sitemap = articles.map((article) => ({

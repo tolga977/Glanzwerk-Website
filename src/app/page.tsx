@@ -1033,6 +1033,34 @@ export default async function HomePage() {
         </div>
       </Section>
 
+      <Section background="muted">
+        <SectionHeading
+          eyebrow="Eigenes Personal oder Dienstleister"
+          title="Warum eine Reinigungsfirma statt eigenem Personal"
+        />
+        <div className="mt-6 max-w-2xl space-y-4 text-base leading-relaxed text-ink-soft">
+          <p>
+            Eigenes Reinigungspersonal bedeutet eine reguläre Anstellung, eine Regelung für Urlaub
+            und Krankheit sowie die eigene Beschaffung von Reinigungsmitteln und Geräten. Glanzwerk
+            Reinigungsservice Berlin übernimmt das als Dienstleistung: Vertretung im Team ist
+            geregelt, die Betriebshaftpflichtversicherung deckt Schäden im Rahmen der vereinbarten
+            Arbeiten ab, und Material sowie Geräte gehören zur Leistung.
+          </p>
+          <p>
+            Wer Büroflächen und zusätzlich ein Treppenhaus oder Schaufenster reinigen lässt, bündelt
+            die Leistungen unter einem Vertrag, statt mehrere Einzelpersonen oder Kleinanbieter
+            parallel zu koordinieren. Worauf Sie bei der Auswahl achten sollten, steht im Ratgeber{" "}
+            <Link
+              href="/wissen/reinigungsdienstleister-auswaehlen"
+              className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
+            >
+              Reinigungsdienstleister auswählen
+            </Link>
+            .
+          </p>
+        </div>
+      </Section>
+
       {/* 5. Ablauf — kräftiger Blauton als visueller Anker in der Seitenmitte. */}
       {/*
         Wasserzeichen unten links statt oben rechts: die vorherige und die
@@ -1330,13 +1358,6 @@ export default async function HomePage() {
             className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
           >
             Standortseite
-          </Link>{" "}
-          und unter{" "}
-          <Link
-            href="/reinigungsfirma-berlin"
-            className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
-          >
-            Reinigungsfirma Berlin
           </Link>
           .
         </p>

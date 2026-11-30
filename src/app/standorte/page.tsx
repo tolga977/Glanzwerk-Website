@@ -41,7 +41,7 @@ export default function StandortePage() {
               Glanzwerk Reinigungsservice Berlin betreut Gewerbeobjekte in allen zwölf Bezirken. Wählen Sie Ihren
               Bezirk für weitere Informationen zu Einsatzgebiet und
               Ansprechpartnern vor Ort. Wie Glanzwerk als{" "}
-              <Link href="/reinigungsfirma-berlin" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
+              <Link href="/" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
                 Reinigungsfirma in Berlin
               </Link>{" "}
               arbeitet, lesen Sie auf einer eigenen Seite.

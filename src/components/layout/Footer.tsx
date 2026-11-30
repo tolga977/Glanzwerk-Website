@@ -102,11 +102,6 @@ export default function Footer() {
               </Link>
             </li>
             <li>
-              <Link href="/reinigungsfirma-berlin" className={`transition-colors duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${tone.link}`}>
-                Reinigungsfirma Berlin
-              </Link>
-            </li>
-            <li>
               <Link href="/3-monate-testen" className={`transition-colors duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${tone.link}`}>
                 3 Monate flexibel testen
               </Link>

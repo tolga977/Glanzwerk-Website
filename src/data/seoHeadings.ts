@@ -80,7 +80,7 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     // tatsächlichen Seiteninhalt (Leistungsraster mit allen 12 Leistungen)
     // entspricht, statt wie ein zweiter Auftritt derselben Einzelleistung zu
     // wirken.
-    metaTitle: "Gebäudereinigung Berlin | Fester Ansprechpartner, Antwort in 2 Std. | Glanzwerk",
+    metaTitle: "Gebäudereinigung Berlin | Ihre Reinigungsfirma für Gewerbe, Antwort in 2 Std. | Glanzwerk",
     mainTopic: "Markenübersicht: Einstieg in alle zentralen Leistungen, Standorte und Vertrauenssignale",
     mostSimilarUrl: "/leistungen/gebaeudereinigung-berlin",
     differentiation:

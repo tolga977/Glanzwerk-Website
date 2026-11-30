@@ -108,7 +108,7 @@ export default async function DistrictPage({ params }: Props) {
             </p>
             <p className="mt-3 text-base text-ink-soft">
               Glanzwerk ist als{" "}
-              <Link href="/reinigungsfirma-berlin" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
+              <Link href="/" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
                 Reinigungsfirma in ganz Berlin
               </Link>{" "}
               im Einsatz, von {district.name} bis in alle anderen Bezirke.
