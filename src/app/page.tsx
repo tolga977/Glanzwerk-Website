@@ -1330,6 +1330,13 @@ export default async function HomePage() {
             className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
           >
             Standortseite
+          </Link>{" "}
+          und unter{" "}
+          <Link
+            href="/reinigungsfirma-berlin"
+            className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
+          >
+            Reinigungsfirma Berlin
           </Link>
           .
         </p>

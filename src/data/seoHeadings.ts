@@ -170,17 +170,17 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Informationell statt transaktional – beantwortet Vorwissensfragen vor einer Buchung.",
   },
   "/reinigungsfirma-berlin": {
-    h1: "Reinigungsfirma in Berlin für Gewerbe und Unternehmen",
-    h1Highlight: "Reinigungsfirma",
+    h1: "Reinigungsfirma Berlin für Büros, Praxen und Gewerbe",
+    h1Highlight: "Reinigungsfirma Berlin",
     sectionHeadings: [
-      "Warum überhaupt eine Reinigungsfirma statt eigenem Personal",
-      "Worauf Sie bei einer Reinigungsfirma achten sollten",
-      "Wie wir als Reinigungsfirma arbeiten",
+      "Eigenes Personal oder externer Dienstleister?",
+      "Worauf Sie bei der Auswahl achten sollten",
+      "So arbeitet Glanzwerk mit Ihnen zusammen",
       "Unsere Leistungen im Überblick",
-      "Unser Einsatzgebiet",
+      "Einsatzgebiet in allen zwölf Bezirken",
     ],
-    faqHeading: "Häufige Fragen zur Auswahl einer Reinigungsfirma",
-    ctaHeading: "Lernen Sie Glanzwerk als Reinigungsfirma kennen",
+    faqHeading: "Häufige Fragen zur Wahl des Reinigungsdienstleisters",
+    ctaHeading: "Lernen Sie Glanzwerk kennen",
     // Überarbeitet 2026-08 (SEO-Redaktionsrunde 2, Audit-Befund P1-5): die
     // Seite war mit ~285 Wörtern die dünnste kommerzielle Seite und
     // überschnitt sich zu 5 von 6 Kriterien mit dem Wissen-Artikel. Die
@@ -325,8 +325,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Eigenständige Einzelleistung für Eingangsbereiche statt gebündelter Mehrleistung; klärt zusätzlich Auftraggeberrolle und Leistungsgrenze (Winterdienst), die die gebündelte Gebäudereinigung nicht behandelt.",
   },
   "/leistungen/glas-und-fensterreinigung-berlin": {
-    h1: "Glas- und Fensterreinigung Berlin für klare Sicht in Gewerbeobjekten",
-    h1Highlight: "Glas- und Fensterreinigung Berlin",
+    h1: "Fensterreinigung Berlin für Büros, Praxen und Schaufenster",
+    h1Highlight: "Fensterreinigung Berlin",
     sectionHeadings: [
       "Gepflegte Glasflächen prägen den ersten Eindruck",
       "Welche Glasflächen gereinigt werden können",

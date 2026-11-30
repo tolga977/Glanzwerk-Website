@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import Section, { SectionHeading } from "@/components/ui/Section";
 import LocationCard from "@/components/ui/LocationCard";
@@ -39,7 +40,11 @@ export default function StandortePage() {
             <p className="mt-4 text-lg leading-relaxed text-ink-soft">
               Glanzwerk Reinigungsservice Berlin betreut Gewerbeobjekte in allen zwölf Bezirken. Wählen Sie Ihren
               Bezirk für weitere Informationen zu Einsatzgebiet und
-              Ansprechpartnern vor Ort.
+              Ansprechpartnern vor Ort. Wie Glanzwerk als{" "}
+              <Link href="/reinigungsfirma-berlin" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
+                Reinigungsfirma in Berlin
+              </Link>{" "}
+              arbeitet, lesen Sie auf einer eigenen Seite.
             </p>
           </div>
           <BrandPhoto photo={photos.buildingFacade} priority className="shadow-deep" />

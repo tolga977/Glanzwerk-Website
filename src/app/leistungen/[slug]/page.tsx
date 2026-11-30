@@ -20,7 +20,7 @@ import { getDistrictBySlug } from "@/data/districts";
 import { servicePhotos } from "@/data/servicePhotos";
 import { serviceContentPhotos } from "@/data/serviceContentPhotos";
 import { serviceMidPhotos } from "@/data/serviceMidPhotos";
-import { buildMetadata, seoTitle, SERVICE_TITLE_BENEFITS } from "@/lib/metadata";
+import { buildMetadata, seoTitle, SERVICE_TITLE_BENEFITS, SERVICE_TITLE_KEYWORDS } from "@/lib/metadata";
 import { serviceSchema } from "@/lib/schema";
 import { seoHeadings } from "@/data/seoHeadings";
 import { renderHighlightedH1, renderGlanzwerkHeading } from "@/lib/renderHeading";
@@ -122,7 +122,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // und müssen deshalb das Root-Template umgehen.
   return {
     ...base,
-    title: { absolute: seoTitle(`${service.shortTitle} Berlin`, SERVICE_TITLE_BENEFITS[service.slug]) },
+    title: {
+      absolute: seoTitle(
+        SERVICE_TITLE_KEYWORDS[service.slug] ?? `${service.shortTitle} Berlin`,
+        SERVICE_TITLE_BENEFITS[service.slug],
+      ),
+    },
   };
 }
 

@@ -12,7 +12,7 @@ import EinsatzgebietKarte from "@/components/ui/EinsatzgebietKarte";
 import BerlinEinsatzgebietKarte from "@/components/ui/BerlinEinsatzgebietKarte";
 import GoogleReviewsAuto from "@/components/ui/GoogleReviewsAuto";
 import { photos } from "@/data/photos";
-import { buildMetadata } from "@/lib/metadata";
+import { buildMetadata, seoTitle } from "@/lib/metadata";
 import { webPageSchema } from "@/lib/schema";
 import { seoHeadings } from "@/data/seoHeadings";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
@@ -21,13 +21,16 @@ import Button from "@/components/ui/Button";
 const heading = seoHeadings["/reinigungsfirma-berlin"];
 
 const description =
-  "Worauf Sie bei der Wahl einer Reinigungsfirma in Berlin achten sollten, welches Leistungsportfolio Glanzwerk anbietet und wie die Zusammenarbeit abläuft.";
+  "Reinigungsfirma in Berlin für Büros, Praxen und Gewerbe: Glanzwerk Reinigungsservice Berlin mit festem Ansprechpartner, Antwort in 2 Stunden und 3 Monaten Testphase.";
 
-export const metadata: Metadata = buildMetadata({
-  title: heading.metaTitle ?? heading.h1,
-  description,
-  path: "/reinigungsfirma-berlin",
-});
+export const metadata: Metadata = {
+  ...buildMetadata({
+    title: heading.metaTitle ?? heading.h1,
+    description,
+    path: "/reinigungsfirma-berlin",
+  }),
+  title: { absolute: seoTitle("Reinigungsfirma Berlin") },
+};
 
 /**
  * Kompakte Fassung der Auswahlkriterien: je Kriterium ein Satz statt eines
@@ -102,7 +105,7 @@ const faqItems = [
       "Wir setzen auf feste Reinigungsteams pro Objekt, damit Sie wissen, wer bei Ihnen reinigt, statt ständig wechselndes Personal zu erleben.",
   },
   {
-    question: "Ist Glanzwerk auch für kleinere Objekte die richtige Reinigungsfirma?",
+    question: "Ist Glanzwerk auch für kleinere Objekte der richtige Partner?",
     answer:
       "Ja, wir betreuen sowohl kleinere Büros und Praxen als auch größere Gewerbeobjekte – der Leistungsumfang wird individuell auf die Objektgröße abgestimmt.",
   },
@@ -128,8 +131,8 @@ const faqItems = [
       "Melden Sie den Mangel innerhalb von 24 Stunden nach dem Termin bei Ihrem festen Ansprechpartner. Wir prüfen die Beanstandung und bessern bei berechtigten Fällen in der Regel kostenlos nach.",
   },
   {
-    question: "In welchen Teilen Berlins ist Glanzwerk als Reinigungsfirma tätig?",
-    answer: "Wir sind als Reinigungsfirma in allen zwölf Berliner Bezirken im Einsatz.",
+    question: "In welchen Teilen Berlins ist Glanzwerk tätig?",
+    answer: "Glanzwerk Reinigungsservice Berlin ist in allen zwölf Berliner Bezirken im Einsatz.",
     relatedLink: { label: "Alle Standorte ansehen", href: "/standorte" },
   },
 ];
@@ -153,11 +156,10 @@ export default function ReinigungsfirmaBerlinPage() {
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-lg text-ink-soft">
-              Bei der Suche nach einer Reinigungsfirma in Berlin stehen
-              Unternehmen meist vor einer unübersichtlichen Auswahl. Diese
-              Seite zeigt, worauf es bei der Wahl eines
-              Reinigungsdienstleisters ankommt – und wie Glanzwerk als
-              Reinigungsfirma für Gewerbekunden arbeitet.
+              Reinigungsfirma in Berlin für Ihr Unternehmen: Glanzwerk
+              Reinigungsservice Berlin reinigt Büros, Praxen, Kanzleien und
+              Gewerbeflächen in allen zwölf Bezirken. Sie haben einen festen
+              Ansprechpartner und bekommen innerhalb von 2 Stunden eine Antwort.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Button href="/preisrechner">
@@ -168,7 +170,7 @@ export default function ReinigungsfirmaBerlinPage() {
             </Button>
             </div>
           </div>
-          <BrandPhoto photo={photos.windowCleaning} priority className="shadow-deep" />
+          <BrandPhoto photo={photos.teamGroup} priority className="shadow-deep" />
         </div>
       </Section>
 
@@ -184,12 +186,12 @@ export default function ReinigungsfirmaBerlinPage() {
           </p>
           <p>
             Für Unternehmen mit mehreren Reinigungsbedarfen – etwa Büroflächen und zusätzlich ein
-            Treppenhaus oder Schaufenster – kommt hinzu, dass eine Reinigungsfirma mehrere Leistungen
+            Treppenhaus oder Schaufenster – kommt hinzu, dass ein Dienstleister mehrere Leistungen
             unter einem Vertrag bündeln kann, statt mehrere Einzelpersonen oder Kleinanbieter
             parallel zu koordinieren.
           </p>
           <p>
-            Der Schritt zu einer Reinigungsfirma hat in der Praxis meist einen konkreten Anlass: ein
+            Der Schritt zu einem externen Dienstleister hat in der Praxis meist einen konkreten Anlass: ein
             neu gegründetes Unternehmen hat noch keine Reinigungslösung, der bisherige Anbieter
             reagiert nicht zuverlässig genug auf Rückfragen, zusätzliche Flächen sollen in einen
             bestehenden Vertrag aufgenommen werden, oder ein Umzug in neue Räumlichkeiten macht eine
@@ -205,7 +207,7 @@ export default function ReinigungsfirmaBerlinPage() {
           title={heading.sectionHeadings[1]}
         />
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft">
-          Wer sich für eine Reinigungsfirma statt eigenem Personal entscheidet, sollte bei der Wahl
+          Wer sich für einen Dienstleister statt eigenem Personal entscheidet, sollte bei der Wahl
           des Anbieters auf mehr achten als auf den Stundenpreis. Diese sechs Punkte entscheiden meist
           mehr über eine funktionierende Zusammenarbeit.
         </p>
@@ -231,7 +233,7 @@ export default function ReinigungsfirmaBerlinPage() {
       <Section background="muted">
         <SectionHeading eyebrow="Zusammenarbeit" title={heading.sectionHeadings[2]} />
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft">
-          Eine Reinigungsfirma zu beauftragen heißt, Verantwortung abzugeben, ohne die Kontrolle über
+          Einen Reinigungsdienstleister zu beauftragen heißt, Verantwortung abzugeben, ohne die Kontrolle über
           Qualität und Ansprechpartner zu verlieren. Deshalb steht vor der ersten Reinigung fest,
           welches Team zuständig ist und welche Leistungen genau zum Auftrag gehören.
         </p>
@@ -314,7 +316,7 @@ export default function ReinigungsfirmaBerlinPage() {
         <div className="mt-14 border-t border-line pt-10">
           <SectionHeading eyebrow="Einsatzgebiet" title={heading.sectionHeadings[4]} />
           <p className="mt-6 max-w-3xl text-base leading-relaxed text-ink-soft">
-            Als Reinigungsfirma sind wir in allen zwölf Berliner Bezirken für Gewerbekunden im
+            Glanzwerk ist in allen zwölf Berliner Bezirken für Gewerbekunden im
             Einsatz – von Mitte und Charlottenburg-Wilmersdorf bis nach Marzahn-Hellersdorf und
             Treptow-Köpenick. Nach Absprache übernehmen wir außerdem Aufträge in Potsdam, Schönefeld
             und weiteren Orten im Berliner Umland.
@@ -333,7 +335,7 @@ export default function ReinigungsfirmaBerlinPage() {
 
       {/* Berlin-Abschnitt, getrennt vom Einsatzgebiet-Abschnitt oben */}
       <Section background="muted">
-        <SectionHeading eyebrow="Berlin" title="Eine Reinigungsfirma für ganz Berlin statt für einen Kiez" />
+        <SectionHeading eyebrow="Berlin" title="Ein Ansprechpartner für ganz Berlin statt für einen Kiez" />
         <div className="mt-6 max-w-3xl space-y-4 text-base leading-relaxed text-ink-soft">
           <p>
             Wer in Berlin nach einer Reinigungsfirma sucht, findet oft kleinere Anbieter, die nur

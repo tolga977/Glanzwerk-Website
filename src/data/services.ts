@@ -360,7 +360,7 @@ export const services: Service[] = [
     title: "Glas- und Fensterreinigung Berlin",
     shortTitle: "Glas- und Fensterreinigung",
     metaDescription:
-      "Glas- und Fensterreinigung in Berlin für Büros, Praxen, Kanzleien, Geschäfte und Gewerbeobjekte. Fenster, Rahmen und Glasflächen nach Vereinbarung.",
+      "Fensterreinigung in Berlin für Büros, Praxen, Kanzleien und Geschäfte: Glanzwerk Reinigungsservice reinigt Fenster, Rahmen, Glastüren und Schaufenster nach Vereinbarung.",
     summary:
       "Streifenfreie Reinigung von Fenstern, Glasfassaden, Trennwänden und Vitrinen für Gewerbeobjekte.",
     intro:

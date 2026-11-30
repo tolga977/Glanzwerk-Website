@@ -12,7 +12,7 @@ import GoogleRating from "@/components/ui/GoogleRating";
 import { getServiceBySlug } from "@/data/services";
 import { getDistrictBySlug, getNeighborDistricts } from "@/data/districts";
 import { combos, getCombo } from "@/data/combos";
-import { buildMetadata, seoTitle } from "@/lib/metadata";
+import { buildMetadata, seoTitle, SERVICE_TITLE_KEYWORDS } from "@/lib/metadata";
 import { serviceSchema } from "@/lib/schema";
 import { getGoogleRating } from "@/lib/googleRating";
 import { seoHeadings } from "@/data/seoHeadings";
@@ -63,7 +63,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Kombi-Seiten mit eigenständigem Inhalt haben einen abweichenden, kurzen
   // Meta-Title-Suffix ("| Glanzwerk" statt "| Glanzwerk Reinigungsservice Berlin")
   // und müssen deshalb das Root-Template umgehen.
-  return { ...base, title: { absolute: seoTitle(`${service.shortTitle} Berlin-${district.name}`) } };
+  const keyword = (SERVICE_TITLE_KEYWORDS[service.slug] ?? `${service.shortTitle} Berlin`).replace(/ Berlin$/, "");
+  return { ...base, title: { absolute: seoTitle(`${keyword} Berlin-${district.name}`) } };
 }
 
 export default async function ServiceDistrictPage({ params }: Props) {

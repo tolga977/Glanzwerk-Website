@@ -106,6 +106,13 @@ export default async function DistrictPage({ params }: Props) {
               Reinigungsfirma in Berlin-{district.name}: Glanzwerk Reinigungsservice Berlin reinigt Büros,
               Praxen und Gewerbeobjekte im Bezirk. {district.intro}
             </p>
+            <p className="mt-3 text-base text-ink-soft">
+              Glanzwerk ist als{" "}
+              <Link href="/reinigungsfirma-berlin" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
+                Reinigungsfirma in ganz Berlin
+              </Link>{" "}
+              im Einsatz, von {district.name} bis in alle anderen Bezirke.
+            </p>
           </div>
 
           {district.ortsteile.length > 0 && (

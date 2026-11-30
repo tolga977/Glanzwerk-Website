@@ -12,7 +12,12 @@ interface BuildMetadataOptions {
 export const TITLE_BRAND = "Glanzwerk";
 export const TITLE_BENEFIT = "Fester Ansprechpartner, 3 Monate testen";
 
+export const SERVICE_TITLE_KEYWORDS: Record<string, string> = {
+  "glas-und-fensterreinigung-berlin": "Fensterreinigung Berlin",
+};
+
 export const SERVICE_TITLE_BENEFITS: Record<string, string> = {
+  "glas-und-fensterreinigung-berlin": "Glasreinigung für Büros und Schaufenster",
   "bueroreinigung-berlin": "Nach Feierabend, fester Ansprechpartner",
   "unterhaltsreinigung-berlin": "Feste Intervalle, 3 Monate testen",
   "praxisreinigung-berlin": "Außerhalb der Sprechzeiten, Farbcode-System",
