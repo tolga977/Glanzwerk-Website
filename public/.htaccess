@@ -1,0 +1,66 @@
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes -MultiViews
+DirectorySlash Off
+
+<Files "opengraph-image">
+ForceType image/png
+</Files>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+RewriteCond %{HTTP_HOST} ^glanzwerkberlin\.de$ [NC]
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^(.*)$ https://www.glanzwerkberlin.de/$1 [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^www\.glanzwerkberlin\.de$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^(.*)$ https://www.glanzwerkberlin.de/$1 [R=301,L]
+
+RewriteRule ^leistungen/(glas|fenster)reinigung-berlin/?$ /leistungen/glas-und-fensterreinigung-berlin [R=301,L]
+RewriteRule ^leistungen/(glas|fenster)reinigung-berlin/([^/]+)/?$ /leistungen/glas-und-fensterreinigung-berlin/$2 [R=301,L]
+
+RewriteRule ^_privat(/|$) - [F,L]
+RewriteRule ^api/contact$ api/contact.php [L]
+
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+RewriteRule ^index\.html$ / [R=301,L]
+
+RewriteCond %{THE_REQUEST} \s/+([^?\s]+)\.html[\s?] [NC]
+RewriteCond %{REQUEST_URI} !^/404\.html$
+RewriteRule ^ /%1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" "expr=%{HTTP_HOST} =~ /glanzwerkberlin\.de$/"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://images.pexels.com https://lh3.googleusercontent.com; font-src 'self' data:; connect-src 'self'; frame-src https://www.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+Header always set X-Robots-Tag "noindex, nofollow" "expr=%{HTTP_HOST} !~ /glanzwerkberlin\.de$/"
+Header unset X-Powered-By
+
+<If "%{REQUEST_URI} =~ m#^/_next/static/#">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</If>
+<If "%{REQUEST_URI} =~ m#\.(html|txt|xml)$# || %{REQUEST_URI} !~ m#\.[a-z0-9]+$#">
+Header set Cache-Control "public, max-age=0, must-revalidate"
+</If>
+</IfModule>
+
+<FilesMatch "\.(woff2|png|jpe?g|webp|avif|svg|ico|mp4|webm)$">
+<IfModule mod_headers.c>
+Header set Cache-Control "public, max-age=2592000"
+</IfModule>
+</FilesMatch>

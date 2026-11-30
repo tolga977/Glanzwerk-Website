@@ -5,6 +5,8 @@ import { districts } from "@/data/districts";
 import { combos } from "@/data/combos";
 import { articles } from "@/data/articles";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const url = (path: string) => `${siteConfig.url}${path}`;
 
