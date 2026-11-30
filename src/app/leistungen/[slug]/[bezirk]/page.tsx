@@ -25,6 +25,7 @@ import GebaeudereinigungTempelhofSchoenebergContent from "./GebaeudereinigungTem
 import GebaeudereinigungNeukoellnContent from "./GebaeudereinigungNeukoellnContent";
 import Button from "@/components/ui/Button";
 import { ComboRelatedLinks } from "@/components/ui/RelatedLinkSections";
+import TeamContact from "@/components/ui/TeamContact";
 
 /** Kombi-Seiten mit eigenständigem, vom generischen Template abweichendem Seiteninhalt. */
 const customContentCombos = {
@@ -331,6 +332,7 @@ export default async function ServiceDistrictPage({ params }: Props) {
       <ComboRelatedLinks serviceSlug={service.slug} districtSlug={district.slug} />
 
       <Section background={neighborCombos.length > 0 ? "white" : "muted"}>
+        <TeamContact topic={`${service.shortTitle} in ${district.name}`} className="mb-12" />
         <CTASection
           title={heading.ctaHeading ?? `Angebot für ${service.shortTitle} in ${district.name}`}
           subtitle={

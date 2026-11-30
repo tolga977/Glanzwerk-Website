@@ -24,6 +24,7 @@ import { serviceMidPhotos } from "@/data/serviceMidPhotos";
 import { serviceSchema } from "@/lib/schema";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
 import Button from "@/components/ui/Button";
+import TeamContact from "@/components/ui/TeamContact";
 
 /**
  * Eigenständiger, vollständiger Seiteninhalt für /leistungen/gastronomiereinigung-berlin.
@@ -644,6 +645,7 @@ export default function GastronomiereinigungBerlinContent({
 
       {/* Abschluss-CTA */}
       <Section background="muted">
+        <TeamContact topic={`${service.shortTitle} in Berlin`} className="mb-12" />
         <CTASection
           title={heading.ctaHeading}
           subtitle="Nennen Sie uns Betriebsart, Größe, Öffnungszeiten und gewünschte Reinigungsbereiche. Wir prüfen Ihre Angaben und stimmen die nächsten Schritte ab."

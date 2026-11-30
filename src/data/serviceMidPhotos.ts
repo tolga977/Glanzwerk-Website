@@ -11,8 +11,8 @@ import { photos } from "@/data/photos";
  */
 export const serviceMidPhotos: Record<string, { src: string; alt: string; caption?: string }> = {
   "bueroreinigung-berlin": {
-    src: "/images/leistungen/bueroreinigung-berlin/mittelbereich.webp",
-    alt: "Helles, modernes Büro mit gepflegten Arbeitsplätzen",
+    src: "/images/leistungen/bueroreinigung-berlin/team-im-buero.webp",
+    alt: "Glanzwerk-Mitarbeiter am Reinigungswagen in einem Großraumbüro, im Hintergrund wischt eine Kollegin den Boden",
   },
   "praxisreinigung-berlin": {
     src: "/images/leistungen/praxisreinigung-berlin/mittelbereich.webp",
@@ -36,11 +36,13 @@ export const serviceMidPhotos: Record<string, { src: string; alt: string; captio
   },
   "autohausreinigung-berlin": photos.carShowroom,
   "unterhaltsreinigung-berlin": {
-    src: "/images/leistungen/unterhaltsreinigung-berlin/mittelbereich.webp",
-    alt: "Reinigungskraft wischt einen Flur, daneben ein Warnschild für nassen Boden",
-    caption: "Das Warnschild steht nicht aus Vorsicht daneben, sondern gehört zum Ablauf dazu, solange der Boden noch nass ist.",
+    src: "/images/leistungen/unterhaltsreinigung-berlin/team-im-einsatz.webp",
+    alt: "Glanzwerk-Mitarbeiterin im Büro, im Hintergrund reinigt ein Kollege den Boden",
   },
-  "gebaeudereinigung-berlin": photos.buildingFacade,
+  "gebaeudereinigung-berlin": {
+    src: "/images/leistungen/gebaeudereinigung-berlin/team-vor-ort.webp",
+    alt: "Glanzwerk-Mitarbeiter im Büro eines Kunden, im Hintergrund wischt ein Kollege den Boden",
+  },
   "kanzleireinigung-berlin": {
     src: "/images/leistungen/kanzleireinigung-berlin/mittelbereich.webp",
     alt: "Reinigungskraft säubert Bildschirme an einem Büroarbeitsplatz",

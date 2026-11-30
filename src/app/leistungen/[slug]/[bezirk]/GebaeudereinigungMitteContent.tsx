@@ -17,6 +17,7 @@ import { serviceSchema } from "@/lib/schema";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
 import Button from "@/components/ui/Button";
 import { ComboRelatedLinks } from "@/components/ui/RelatedLinkSections";
+import TeamContact from "@/components/ui/TeamContact";
 
 /**
  * Eigenständiger, vollständiger Seiteninhalt für /leistungen/gebaeudereinigung-berlin/mitte.
@@ -529,6 +530,7 @@ export default function GebaeudereinigungMitteContent({
 
       {/* 12. Abschluss-CTA */}
       <Section background="muted">
+        <TeamContact topic={`${service.shortTitle} in ${district.name}`} className="mb-12" />
         <CTASection
           title={heading.ctaHeading}
           subtitle="Beschreiben Sie kurz Ihr Objekt, die ungefähre Fläche und den gewünschten Reinigungsrhythmus. Wir prüfen Ihre Angaben und stimmen mit Ihnen die nächsten Schritte ab."

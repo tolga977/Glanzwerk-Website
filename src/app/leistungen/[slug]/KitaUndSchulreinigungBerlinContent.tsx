@@ -25,6 +25,7 @@ import { serviceMidPhotos } from "@/data/serviceMidPhotos";
 import { serviceSchema } from "@/lib/schema";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
 import Button from "@/components/ui/Button";
+import TeamContact from "@/components/ui/TeamContact";
 
 /**
  * Eigenständiger, vollständiger Seiteninhalt für /leistungen/kita-und-schulreinigung-berlin.
@@ -593,6 +594,7 @@ export default function KitaUndSchulreinigungBerlinContent({
 
       {/* Abschluss-CTA */}
       <Section background="muted">
+        <TeamContact topic={`${service.shortTitle} in Berlin`} className="mb-12" />
         <CTASection
           title={heading.ctaHeading}
           subtitle="Nennen Sie uns Einrichtungsart, Fläche, Anzahl der Kinder oder Schüler und die üblichen Betreuungs- oder Unterrichtszeiten. Wir prüfen Ihre Angaben und klären die nächsten Schritte."

@@ -21,6 +21,7 @@ import { serviceSchema } from "@/lib/schema";
 import { seoHeadings } from "@/data/seoHeadings";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
 import Button from "@/components/ui/Button";
+import TeamContact from "@/components/ui/TeamContact";
 
 interface Props {
   params: Promise<{ bezirk: string }>;
@@ -213,6 +214,7 @@ export default async function DistrictPage({ params }: Props) {
       )}
 
       <Section background="muted">
+        <TeamContact topic={`Gebäudereinigung in ${district.name}`} className="mb-12" />
         <CTASection
           title={heading.ctaHeading ?? `Angebot für Ihr Objekt in ${district.name}`}
           subtitle="Fordern Sie ein unverbindliches Angebot für Ihre Gebäudereinigung an."

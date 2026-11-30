@@ -17,6 +17,7 @@ import { serviceSchema } from "@/lib/schema";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
 import Button from "@/components/ui/Button";
 import { ComboRelatedLinks } from "@/components/ui/RelatedLinkSections";
+import TeamContact from "@/components/ui/TeamContact";
 
 /**
  * Eigenständiger, vollständiger Seiteninhalt für /leistungen/gebaeudereinigung-berlin/pankow.
@@ -532,6 +533,7 @@ export default function GebaeudereinigungPankowContent({
 
       {/* 13. Abschluss-CTA */}
       <Section background="muted">
+        <TeamContact topic={`${service.shortTitle} in ${district.name}`} className="mb-12" />
         <CTASection
           title={heading.ctaHeading}
           subtitle="Nennen Sie uns Objektart, Standort, ungefähre Fläche und gewünschten Reinigungsrhythmus. Wir prüfen Ihre Angaben und klären die nächsten Schritte."

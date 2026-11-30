@@ -23,6 +23,7 @@ import { serviceMidPhotos } from "@/data/serviceMidPhotos";
 import { serviceSchema } from "@/lib/schema";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
 import Button from "@/components/ui/Button";
+import TeamContact from "@/components/ui/TeamContact";
 
 /**
  * Eigenständiger, vollständiger Seiteninhalt für /leistungen/glas-und-fensterreinigung-berlin.
@@ -633,6 +634,7 @@ export default function GlasUndFensterreinigungBerlinContent({
 
       {/* Abschluss-CTA */}
       <Section background="muted">
+        <TeamContact topic={`${service.shortTitle} in Berlin`} className="mb-12" />
         <CTASection
           title={heading.ctaHeading}
           subtitle="Teilen Sie uns Anzahl, Größe und Zugänglichkeit der Glasflächen mit. Wir prüfen die Angaben und erstellen ein passendes Angebot."
