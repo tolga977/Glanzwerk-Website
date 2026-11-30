@@ -226,7 +226,7 @@ export default function GrundreinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk übernimmt Grundreinigungen in Büros, Praxen, Kanzleien, Gewerbeobjekten und
+              Grundreinigung in Berlin: Glanzwerk Reinigungsservice übernimmt Grundreinigungen in Büros, Praxen, Kanzleien, Gewerbeobjekten und
               gemeinschaftlich genutzten Gebäudebereichen. Die Arbeiten werden passend zu
               Bodenbelägen, Oberflächen, Verschmutzungsgrad und gewünschtem Ergebnis geplant.
             </p>

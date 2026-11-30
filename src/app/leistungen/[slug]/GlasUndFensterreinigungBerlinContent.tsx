@@ -251,7 +251,7 @@ export default function GlasUndFensterreinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk reinigt Fenster, Rahmen, Glastüren, Trennwände, Schaufenster und weitere
+              Glas- und Fensterreinigung in Berlin: Glanzwerk Reinigungsservice reinigt Fenster, Rahmen, Glastüren, Trennwände, Schaufenster und weitere
               erreichbare Glasflächen in Berliner Gewerbeobjekten. Umfang, Zugänglichkeit und
               Reinigungsintervalle werden vor Beginn abgestimmt.
             </p>

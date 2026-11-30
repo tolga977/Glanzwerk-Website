@@ -12,7 +12,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import { districts, getOrtsteil } from "@/data/districts";
 import { getServiceBySlug } from "@/data/services";
 import { getCombosForDistrict } from "@/data/combos";
-import { buildMetadata } from "@/lib/metadata";
+import { buildMetadata, seoTitle } from "@/lib/metadata";
 import { serviceSchema } from "@/lib/schema";
 import { seoHeadings } from "@/data/seoHeadings";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
@@ -38,11 +38,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!result) return {};
   const description = `Gebäudereinigung für Gewerbeobjekte in ${result.ortsteil.name} (${result.district.name}). Glanzwerk als Reinigungspartner vor Ort. Jetzt Angebot anfragen.`;
   const heading = seoHeadings[`/standorte/${result.district.slug}/${result.ortsteil.slug}`];
-  return buildMetadata({
+  const base = buildMetadata({
     title: heading?.metaTitle ?? heading?.h1 ?? `Gebäudereinigung ${result.ortsteil.name}`,
     description,
     path: `/standorte/${result.district.slug}/${result.ortsteil.slug}`,
   });
+  return { ...base, title: { absolute: seoTitle(`Gebäudereinigung Berlin-${result.ortsteil.name}`) } };
 }
 
 export default async function OrtsteilPage({ params }: Props) {
@@ -94,8 +95,8 @@ export default async function OrtsteilPage({ params }: Props) {
             {renderHighlightedH1(heading.h1, heading.h1Highlight)}
           </h1>
           <p className="mt-4 text-lg text-ink-soft">
-            Reinigungsservice für Büros, Praxen und Gewerbeobjekte in{" "}
-            {ortsteilData.name} ({district.name}).
+            Gebäudereinigung in Berlin-{ortsteilData.name}: Glanzwerk Reinigungsservice Berlin reinigt
+            Büros, Praxen und Gewerbeobjekte in {ortsteilData.name} ({district.name}).
           </p>
         </div>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">

@@ -7,6 +7,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import { siteConfig } from "@/data/site";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 import "./globals.css";
+import { TITLE_BRAND } from "@/lib/metadata";
 
 // Ein durchgängiges Sans-Schriftbild für Überschriften und Fließtext,
 // wie bei modernen Wettbewerber-Seiten.
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default: siteConfig.name,
-    template: `%s | ${siteConfig.name}`,
+    template: `%s | ${TITLE_BRAND}`,
   },
   description: siteConfig.description,
   openGraph: {

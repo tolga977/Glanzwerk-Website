@@ -266,7 +266,7 @@ export default function TreppenhausreinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk übernimmt die regelmäßige Reinigung von Treppenhäusern, Eingangsbereichen
+              Treppenhausreinigung in Berlin: Glanzwerk Reinigungsservice übernimmt die regelmäßige Reinigung von Treppenhäusern, Eingangsbereichen
               und gemeinschaftlich genutzten Flächen in Berliner Immobilien. Reinigungsumfang und
               Intervalle werden passend zur Größe, Nutzung und Besucherfrequenz des Gebäudes
               abgestimmt.

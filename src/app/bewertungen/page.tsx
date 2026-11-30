@@ -42,9 +42,7 @@ export default async function BewertungenPage() {
         })}
       />
       <JsonLd
-        data={professionalServiceSchema({
-          aggregateRating: { ratingValue: googleRating.rating, reviewCount: googleRating.count },
-        })}
+        data={professionalServiceSchema()}
       />
 
       <Section background="white" className="pt-12">

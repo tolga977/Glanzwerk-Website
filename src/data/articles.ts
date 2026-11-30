@@ -72,7 +72,7 @@ export const articles: Article[] = [
     relatedServiceSlugs: ["gebaeudereinigung-berlin", "unterhaltsreinigung-berlin"],
     category: "Kosten",
     image: {
-      src: "/images/wissen/was-kostet-gebaeudereinigung.png",
+      src: "/images/wissen/was-kostet-gebaeudereinigung.webp",
       alt: "Illustration eines nachdenklichen Geschäftsmanns umgeben von Euro-Zeichen, Fragezeichen und einem Taschenrechner",
     },
   },
@@ -114,7 +114,7 @@ export const articles: Article[] = [
     relatedServiceSlugs: ["bueroreinigung-berlin", "unterhaltsreinigung-berlin"],
     category: "Reinigungsintervalle",
     image: {
-      src: "/images/wissen/wie-oft-buero-reinigen.png",
+      src: "/images/wissen/wie-oft-buero-reinigen.webp",
       alt: "Illustration eines nachdenklichen Mannes vor einer Tafel mit Reinigungssymbolen, im Hintergrund eine Reinigungskraft beim Wischen",
     },
   },
@@ -156,7 +156,7 @@ export const articles: Article[] = [
     relatedServiceSlugs: ["unterhaltsreinigung-berlin", "grundreinigung-berlin"],
     category: "Reinigungsarten",
     image: {
-      src: "/images/wissen/unterhaltsreinigung-oder-grundreinigung.png",
+      src: "/images/wissen/unterhaltsreinigung-oder-grundreinigung.webp",
       alt: "Gegenüberstellung von Wischen mit einem Mopp und intensiver Bodenreinigung mit einer Einscheibenmaschine",
     },
   },
@@ -198,7 +198,7 @@ export const articles: Article[] = [
     relatedServiceSlugs: ["praxisreinigung-berlin", "grundreinigung-berlin"],
     category: "Praxisreinigung",
     image: {
-      src: "/images/wissen/reinigung-arztpraxen.png",
+      src: "/images/wissen/reinigung-arztpraxen.webp",
       alt: "Illustration einer Reinigungskraft, die eine Behandlungsliege in einer Arztpraxis desinfiziert",
     },
   },
@@ -240,7 +240,7 @@ export const articles: Article[] = [
     relatedServiceSlugs: ["glas-und-fensterreinigung-berlin"],
     category: "Glas & Fenster",
     image: {
-      src: "/images/wissen/glasreinigung-tipps.png",
+      src: "/images/wissen/glasreinigung-tipps.webp",
       alt: "Illustration eines Fensterreinigers mit Abzieher vor einer Glasfront mit Blick auf die Berliner Skyline",
     },
   },
@@ -282,7 +282,7 @@ export const articles: Article[] = [
     relatedServiceSlugs: ["bueroreinigung-berlin", "unterhaltsreinigung-berlin"],
     category: "Bürohygiene",
     image: {
-      src: "/images/wissen/buerohygiene-massnahmen.png",
+      src: "/images/wissen/buerohygiene-massnahmen.webp",
       alt: "Illustration mit Desinfektionsmittel und Hygiene-Symbolen für Fenster, Türgriff und Mülleimer im Büro",
     },
   },
@@ -330,7 +330,7 @@ export const articles: Article[] = [
     relatedServiceSlugs: ["unterhaltsreinigung-berlin", "gebaeudereinigung-berlin"],
     category: "Nachhaltigkeit",
     image: {
-      src: "/images/wissen/nachhaltige-gebaeudereinigung.png",
+      src: "/images/wissen/nachhaltige-gebaeudereinigung.webp",
       alt: "Illustration zur bedarfsgerechten Dosierung von Reinigungsmitteln mit Symbolen für Wasser, Mikrofasertuch und Messbecher",
     },
   },
@@ -384,7 +384,7 @@ export const articles: Article[] = [
     relatedServiceSlugs: ["gebaeudereinigung-berlin", "bueroreinigung-berlin"],
     category: "Anbieterwahl",
     image: {
-      src: "/images/wissen/reinigungsdienstleister-auswaehlen.png",
+      src: "/images/wissen/reinigungsdienstleister-auswaehlen.webp",
       alt: "Illustration eines Handschlags zwischen Kunde und Reinigungsdienstleister nach Vertragsabschluss",
     },
   },
@@ -432,7 +432,7 @@ export const articles: Article[] = [
     relatedServiceSlugs: ["gebaeudereinigung-berlin", "unterhaltsreinigung-berlin"],
     category: "Objektbesichtigung",
     image: {
-      src: "/images/wissen/objektbesichtigung-vorbereiten.png",
+      src: "/images/wissen/objektbesichtigung-vorbereiten.webp",
       alt: "Illustration einer Objektbesichtigung mit Grundriss-, Kamera- und Checklisten-Symbolen",
     },
   },
@@ -481,7 +481,7 @@ export const articles: Article[] = [
     relatedServiceSlugs: ["gebaeudereinigung-berlin", "unterhaltsreinigung-berlin", "praxisreinigung-berlin"],
     category: "Hygienekonzept",
     image: {
-      src: "/images/wissen/buerohygiene-massnahmen.png",
+      src: "/images/wissen/buerohygiene-massnahmen.webp",
       alt: "Illustration mit Desinfektionsmittel und Hygiene-Symbolen für Fenster, Türgriff und Mülleimer im Büro",
     },
   },

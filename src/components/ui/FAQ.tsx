@@ -70,24 +70,23 @@ export default function FAQ({ items, idPrefix = "faq" }: { items: FAQItem[]; idP
                   </svg>
                 </button>
               </h3>
-              {isOpen && (
-                <div
-                  id={panelId}
-                  role="region"
-                  aria-labelledby={buttonId}
-                  className="panel-reveal px-6 pb-5 text-sm leading-relaxed text-ink-soft"
-                >
-                  <p className="measure">{item.answer}</p>
-                  {item.relatedLink && (
-                    <Link
-                      href={item.relatedLink.href}
-                      className="mt-2 inline-block font-medium text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
-                    >
-                      {item.relatedLink.label}
-                    </Link>
-                  )}
-                </div>
-              )}
+              <div
+                id={panelId}
+                role="region"
+                aria-labelledby={buttonId}
+                hidden={!isOpen}
+                className="panel-reveal px-6 pb-5 text-sm leading-relaxed text-ink-soft"
+              >
+                <p className="measure">{item.answer}</p>
+                {item.relatedLink && (
+                  <Link
+                    href={item.relatedLink.href}
+                    className="mt-2 inline-block font-medium text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
+                  >
+                    {item.relatedLink.label}
+                  </Link>
+                )}
+              </div>
             </li>
           );
         })}

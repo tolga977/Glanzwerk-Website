@@ -12,7 +12,7 @@ import GoogleRating from "@/components/ui/GoogleRating";
 import { getServiceBySlug } from "@/data/services";
 import { getDistrictBySlug, getNeighborDistricts } from "@/data/districts";
 import { combos, getCombo } from "@/data/combos";
-import { buildMetadata } from "@/lib/metadata";
+import { buildMetadata, seoTitle } from "@/lib/metadata";
 import { serviceSchema } from "@/lib/schema";
 import { getGoogleRating } from "@/lib/googleRating";
 import { seoHeadings } from "@/data/seoHeadings";
@@ -63,11 +63,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Kombi-Seiten mit eigenständigem Inhalt haben einen abweichenden, kurzen
   // Meta-Title-Suffix ("| Glanzwerk" statt "| Glanzwerk Reinigungsservice Berlin")
   // und müssen deshalb das Root-Template umgehen.
-  const comboKey = `${service.slug}/${district.slug}`;
-  if (comboKey in customContentCombos && heading?.metaTitle) {
-    return { ...base, title: { absolute: heading.metaTitle } };
-  }
-  return base;
+  return { ...base, title: { absolute: seoTitle(`${service.shortTitle} Berlin-${district.name}`) } };
 }
 
 export default async function ServiceDistrictPage({ params }: Props) {
@@ -87,13 +83,15 @@ export default async function ServiceDistrictPage({ params }: Props) {
 
   let headingIdx = 0;
   const hasLocalAngle = Boolean(combo.localAngle && combo.localAngle.length > 0);
-  const vorOrtHeading = hasLocalAngle ? heading.sectionHeadings[headingIdx++] : undefined;
-  const scopeHeading = combo.scopeBullets ? heading.sectionHeadings[headingIdx++] : undefined;
-  const processHeading = combo.processText ? heading.sectionHeadings[headingIdx++] : undefined;
-  const priceHeading = combo.priceFactorsText ? heading.sectionHeadings[headingIdx++] : undefined;
-  const passendeObjekteHeading = hasLocalAngle ? heading.sectionHeadings[headingIdx++] : undefined;
-  const mehrZurLeistungHeading = heading.sectionHeadings[headingIdx++];
-  const alleLeistungenHeading = heading.sectionHeadings[headingIdx++];
+  const vorOrtHeading = hasLocalAngle ? heading.sectionHeadings[headingIdx++] ?? `Vor Ort in ${district.name}` : undefined;
+  const scopeHeading = combo.scopeBullets ? heading.sectionHeadings[headingIdx++] ?? `Was die ${service.shortTitle} umfasst` : undefined;
+  const processHeading = combo.processText ? heading.sectionHeadings[headingIdx++] ?? "So läuft die Reinigung ab" : undefined;
+  const priceHeading = combo.priceFactorsText ? heading.sectionHeadings[headingIdx++] ?? "Wovon der Preis abhängt" : undefined;
+  const passendeObjekteHeading = hasLocalAngle
+    ? heading.sectionHeadings[headingIdx++] ?? `Für welche Objekte in ${district.name}`
+    : undefined;
+  const mehrZurLeistungHeading = heading.sectionHeadings[headingIdx++] ?? `${service.shortTitle} in ganz Berlin`;
+  const alleLeistungenHeading = heading.sectionHeadings[headingIdx++] ?? `Alle Reinigungsleistungen in ${district.name}`;
 
   const neighborCombos = getNeighborDistricts(district)
     .map((neighbor) => ({

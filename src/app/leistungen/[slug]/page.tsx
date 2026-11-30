@@ -20,7 +20,7 @@ import { getDistrictBySlug } from "@/data/districts";
 import { servicePhotos } from "@/data/servicePhotos";
 import { serviceContentPhotos } from "@/data/serviceContentPhotos";
 import { serviceMidPhotos } from "@/data/serviceMidPhotos";
-import { buildMetadata } from "@/lib/metadata";
+import { buildMetadata, seoTitle, SERVICE_TITLE_BENEFITS } from "@/lib/metadata";
 import { serviceSchema } from "@/lib/schema";
 import { seoHeadings } from "@/data/seoHeadings";
 import { renderHighlightedH1, renderGlanzwerkHeading } from "@/lib/renderHeading";
@@ -120,10 +120,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Leistungsseiten mit eigenständigem Inhalt haben einen abweichenden, kurzen
   // Meta-Title-Suffix ("| Glanzwerk" statt "| Glanzwerk Reinigungsservice Berlin")
   // und müssen deshalb das Root-Template umgehen.
-  if (service.slug in customContentSlugs && heading?.metaTitle) {
-    return { ...base, title: { absolute: heading.metaTitle } };
-  }
-  return base;
+  return {
+    ...base,
+    title: { absolute: seoTitle(`${service.shortTitle} Berlin`, SERVICE_TITLE_BENEFITS[service.slug]) },
+  };
 }
 
 export default async function ServicePage({ params }: Props) {

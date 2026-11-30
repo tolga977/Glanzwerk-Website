@@ -487,9 +487,7 @@ export default async function HomePage() {
   return (
     <>
       <JsonLd
-        data={professionalServiceSchema({
-          aggregateRating: { ratingValue: googleRating.rating, reviewCount: googleRating.count },
-        })}
+        data={professionalServiceSchema()}
       />
 
       {/*
@@ -958,7 +956,7 @@ export default async function HomePage() {
         */}
         <div className="relative isolate mt-16 overflow-hidden rounded-panel bg-gradient-to-br from-brand-900 via-brand-900 to-brand-800 shadow-deep ring-1 ring-white/10 lg:mt-20">
           <Image
-            src="/images/leistungen/gebaeudereinigung-berlin/cta-unten.png"
+            src="/images/leistungen/gebaeudereinigung-berlin/cta-unten.webp"
             alt=""
             aria-hidden="true"
             fill
@@ -1096,7 +1094,7 @@ export default async function HomePage() {
       */}
       <Section
         background="tint"
-        bottomPhoto={{ src: "/images/leistungen/bueroreinigung-berlin/hero.png", objectPosition: "center 60%" }}
+        bottomPhoto={{ src: "/images/leistungen/bueroreinigung-berlin/hero.webp", objectPosition: "center 60%" }}
       >
         <div className="grid items-center gap-12 lg:grid-cols-[1.08fr_1fr] lg:gap-x-14 xl:gap-x-20">
           <div>

@@ -253,7 +253,7 @@ export default function UnterhaltsreinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk übernimmt regelmäßig wiederkehrende Reinigungsarbeiten in Büros, Praxen,
+              Unterhaltsreinigung in Berlin: Glanzwerk Reinigungsservice übernimmt regelmäßig wiederkehrende Reinigungsarbeiten in Büros, Praxen,
               Kanzleien, Gewerbeimmobilien und weiteren betrieblich genutzten Räumen. Leistungen,
               Intervalle und Einsatzzeiten werden passend zum Objekt vereinbart.
             </p>

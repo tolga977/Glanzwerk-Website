@@ -22,8 +22,8 @@ interface LogoProps {
 
 // Intrinsic size of the original logo file — used so Next.js can reserve
 // the correct aspect ratio and avoid layout shift while the image loads.
-const INTRINSIC_WIDTH = 3830;
-const INTRINSIC_HEIGHT = 1948;
+const INTRINSIC_WIDTH = 480;
+const INTRINSIC_HEIGHT = 244;
 
 export default function Logo({
   className = "",
@@ -33,7 +33,7 @@ export default function Logo({
   onClick,
 }: LogoProps) {
   const isLight = variant === "light";
-  const src = isLight ? "/brand/glanzwerk-logo-dark-bg.png" : "/brand/glanzwerk-logo.png";
+  const src = isLight ? "/brand/glanzwerk-logo-dark-bg-web.webp" : "/brand/glanzwerk-logo-web.webp";
 
   return (
     <Link

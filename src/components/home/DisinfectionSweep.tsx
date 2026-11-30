@@ -592,7 +592,7 @@ export default function DisinfectionSweep() {
       ladenGestartet = true;
       /* Erst jetzt anfordern: die Aufnahme darf den ersten Seitenaufbau nicht
          belasten. */
-      img.src = "/images/hygiene/bacteria-keyed.png";
+      img.src = "/images/hygiene/bacteria-keyed.webp";
       const fertigLaden = () => {
         /*
          * `decode()` sorgt dafür, dass die Aufnahme wirklich dekodiert ist,

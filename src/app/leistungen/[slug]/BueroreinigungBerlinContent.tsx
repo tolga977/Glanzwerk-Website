@@ -366,7 +366,7 @@ export default function BueroreinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk übernimmt die regelmäßige Reinigung von Büros, Kanzleien, Agenturen,
+              Büroreinigung in Berlin: Glanzwerk Reinigungsservice übernimmt die regelmäßige Reinigung von Büros, Kanzleien, Agenturen,
               Verwaltungsflächen und weiteren gewerblich genutzten Arbeitsräumen in Berlin.
               Gemeinsam legen wir fest, welche Bereiche gereinigt werden, wie häufig die Einsätze
               stattfinden und zu welchen Zeiten die Reinigung Ihren Betrieb möglichst wenig

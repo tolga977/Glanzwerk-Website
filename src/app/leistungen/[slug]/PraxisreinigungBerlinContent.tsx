@@ -364,7 +364,7 @@ export default function PraxisreinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk übernimmt die regelmäßige Reinigung von Arztpraxen, Therapiepraxen,
+              Praxisreinigung in Berlin: Glanzwerk Reinigungsservice übernimmt die regelmäßige Reinigung von Arztpraxen, Therapiepraxen,
               medizinischen Versorgungszentren und weiteren gesundheitlich genutzten Einrichtungen
               in Berlin. Reinigungsumfang, Intervalle und Einsatzzeiten werden passend zu den
               Räumen und zum Praxisalltag festgelegt.

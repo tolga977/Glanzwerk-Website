@@ -242,7 +242,7 @@ export default function KitaUndSchulreinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk reinigt Gruppen- und Klassenräume, Sanitärbereiche, Turnhallen und
+              Kita- und Schulreinigung in Berlin: Glanzwerk Reinigungsservice reinigt Gruppen- und Klassenräume, Sanitärbereiche, Turnhallen und
               Gemeinschaftsflächen in Berliner Kitas, Schulen und Horten – außerhalb der
               Betreuungs- und Unterrichtszeiten und abgestimmt mit Träger oder Hausmeisterdienst.
             </p>

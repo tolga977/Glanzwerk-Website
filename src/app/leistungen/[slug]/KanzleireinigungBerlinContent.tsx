@@ -370,7 +370,7 @@ export default function KanzleireinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk übernimmt die regelmäßige Reinigung von Rechtsanwaltskanzleien,
+              Kanzleireinigung in Berlin: Glanzwerk Reinigungsservice übernimmt die regelmäßige Reinigung von Rechtsanwaltskanzleien,
               Notariaten, Steuerkanzleien, Wirtschaftsprüfungen und Beratungsunternehmen in
               Berlin. Reinigungsumfang, Intervalle und Einsatzzeiten werden passend zu Ihren
               Räumen, Arbeitsabläufen und Besucherzeiten festgelegt.

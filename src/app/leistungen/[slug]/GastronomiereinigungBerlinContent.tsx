@@ -214,7 +214,7 @@ export default function GastronomiereinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk übernimmt abgestimmte Reinigungsarbeiten in Restaurants, Cafés, Bars,
+              Gastronomiereinigung in Berlin: Glanzwerk Reinigungsservice übernimmt abgestimmte Reinigungsarbeiten in Restaurants, Cafés, Bars,
               Kantinen und weiteren gastronomischen Betrieben in Berlin. Reinigungsumfang und
               Einsatzzeiten werden an Öffnungszeiten, Nutzung und die unterschiedlichen Bereiche
               des Betriebs angepasst.

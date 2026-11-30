@@ -41,7 +41,7 @@ export const districts: District[] = [
     summary:
       "Gewerbereinigung für Büros, Kanzleien und Gewerbeobjekte im Bezirk Mitte.",
     metaDescription:
-      "Gebäudereinigung in Berlin-Mitte für Büros, Kanzleien und Praxen. Glanzwerk reinigt Gewerbeobjekte im Bezirk Mitte zuverlässig. Angebot anfragen.",
+      "Reinigungsfirma in Berlin-Mitte für Büros, Kanzleien und Praxen. Glanzwerk reinigt Gewerbeobjekte im Bezirk Mitte zuverlässig. Angebot anfragen.",
     intro:
       "Mitte zählt zu den am dichtesten mit Büros, Kanzleien und Verwaltungen bebauten Bezirken Berlins. Glanzwerk reinigt Gewerbeobjekte in diesem Einsatzgebiet zuverlässig und diskret.",
     localContext: [
@@ -166,7 +166,7 @@ export const districts: District[] = [
     name: "Friedrichshain-Kreuzberg",
     summary: "Reinigungsservice für Unternehmen in Friedrichshain-Kreuzberg.",
     metaDescription:
-      "Gebäudereinigung in Friedrichshain-Kreuzberg für Büros, Coworking-Flächen und Gewerbeobjekte. Glanzwerk als zuverlässiger Reinigungspartner. Angebot anfragen.",
+      "Reinigungsfirma in Friedrichshain-Kreuzberg für Büros, Coworking-Flächen und Gewerbeobjekte. Glanzwerk als zuverlässiger Reinigungspartner. Angebot anfragen.",
     intro:
       "Friedrichshain-Kreuzberg ist geprägt von einer wachsenden Zahl kleinerer Unternehmen, Agenturen und gemeinschaftlich genutzter Büroflächen, häufig in umgenutzten Altbauten und Gewerbehöfen.",
     localContext: [
@@ -294,7 +294,7 @@ export const districts: District[] = [
     name: "Pankow",
     summary: "Gebäudereinigung für Gewerbeobjekte im Bezirk Pankow.",
     metaDescription:
-      "Gebäudereinigung in Pankow für Kitas, Praxen und Gewerbeobjekte. Glanzwerk reinigt zuverlässig im Einsatzgebiet Pankow. Jetzt Angebot anfragen.",
+      "Reinigungsfirma in Pankow für Kitas, Praxen und Gewerbeobjekte. Glanzwerk reinigt zuverlässig im Einsatzgebiet Pankow. Jetzt Angebot anfragen.",
     intro:
       "Pankow verbindet gewachsene Wohnlagen mit einer steigenden Zahl an Kitas, Praxen und kleineren Gewerbebetrieben – oft in Gebäuden, in denen sich Gewerbe und Wohnungen die Etagen teilen.",
     localContext: [
@@ -420,7 +420,7 @@ export const districts: District[] = [
     summary:
       "Reinigungsservice für Büros und Gewerbeobjekte in Charlottenburg-Wilmersdorf.",
     metaDescription:
-      "Gebäudereinigung in Charlottenburg-Wilmersdorf für Büros, Kanzleien, Praxen und Autohäuser rund um den Kurfürstendamm. Jetzt Angebot anfragen.",
+      "Reinigungsfirma in Charlottenburg-Wilmersdorf für Büros, Kanzleien, Praxen und Autohäuser rund um den Kurfürstendamm. Jetzt Angebot anfragen.",
     intro:
       "Charlottenburg-Wilmersdorf ist einer der etabliertesten Geschäftsstandorte Berlins, mit repräsentativen Büro- und Geschäftsflächen rund um den Kurfürstendamm sowie zahlreichen Kanzleien und Praxen in den angrenzenden Altbaulagen.",
     localContext: [
@@ -656,7 +656,7 @@ export const districts: District[] = [
     name: "Spandau",
     summary: "Gewerbereinigung für Unternehmen im Bezirk Spandau.",
     metaDescription:
-      "Gebäudereinigung in Spandau für Gewerbeflächen, Autohäuser und Büros. Glanzwerk reinigt zuverlässig im Einsatzgebiet Spandau. Angebot anfragen.",
+      "Reinigungsfirma in Spandau für Gewerbeflächen, Autohäuser und Büros. Glanzwerk reinigt zuverlässig im Einsatzgebiet Spandau. Angebot anfragen.",
     intro:
       "Spandau bietet mit seinen Gewerbegebieten und Betrieben am Stadtrand Platz für größere, zusammenhängende Gewerbeflächen. Glanzwerk übernimmt hier die Reinigung für Autohäuser, Werkstätten und Bürostandorte.",
     localContext: [
@@ -788,7 +788,7 @@ export const districts: District[] = [
     name: "Steglitz-Zehlendorf",
     summary: "Reinigungsservice für Gewerbeobjekte in Steglitz-Zehlendorf.",
     metaDescription:
-      "Gebäudereinigung in Steglitz-Zehlendorf für Praxen, Kanzleien und Schulen in ruhiger Lage. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
+      "Reinigungsfirma in Steglitz-Zehlendorf für Praxen, Kanzleien und Schulen in ruhiger Lage. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
     intro:
       "Steglitz-Zehlendorf ist geprägt von ruhigen, villenartigen Wohnlagen mit vielen Arztpraxen, Kanzleien und Bildungseinrichtungen.",
     localContext: [
@@ -1032,7 +1032,7 @@ export const districts: District[] = [
     name: "Tempelhof-Schöneberg",
     summary: "Gebäudereinigung für Unternehmen in Tempelhof-Schöneberg.",
     metaDescription:
-      "Gebäudereinigung in Tempelhof-Schöneberg für Büros, Kanzleien und Gewerbegebiete. Glanzwerk als zuverlässiger Reinigungspartner. Angebot anfragen.",
+      "Reinigungsfirma in Tempelhof-Schöneberg für Büros, Kanzleien und Gewerbegebiete. Glanzwerk als zuverlässiger Reinigungspartner. Angebot anfragen.",
     intro:
       "Tempelhof-Schöneberg vereint das urbane Schöneberg mit den Gewerbegebieten rund um Tempelhof – von kleineren Büros in Wohn-Geschäftshäusern bis zu größeren Gebäuden mit mehreren Mietparteien.",
     localContext: [
@@ -1276,7 +1276,7 @@ export const districts: District[] = [
     name: "Neukölln",
     summary: "Reinigungsservice für Gewerbeobjekte im Bezirk Neukölln.",
     metaDescription:
-      "Gebäudereinigung in Neukölln für Büros, Fitnessstudios und Gewerbeflächen, auch in Rudow. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
+      "Reinigungsfirma in Neukölln für Büros, Fitnessstudios und Gewerbeflächen, auch in Rudow. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
     intro:
       "Neukölln entwickelt sich mit einer wachsenden Zahl kleinerer Unternehmen, Studios und Gewerbeflächen dynamisch weiter – vom dichten Kern des Bezirks bis zu den größeren Gewerbeflächen in Rudow.",
     localContext: [
@@ -1442,7 +1442,7 @@ export const districts: District[] = [
     name: "Treptow-Köpenick",
     summary: "Gebäudereinigung für Unternehmen in Treptow-Köpenick.",
     metaDescription:
-      "Gebäudereinigung in Treptow-Köpenick für Gewerbeflächen und Büros, auch in Köpenick. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
+      "Reinigungsfirma in Treptow-Köpenick für Gewerbeflächen und Büros, auch in Köpenick. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
     intro:
       "Treptow-Köpenick ist der flächenmäßig größte Berliner Bezirk mit Gewerbegebieten, Wasserlage und einem eigenständigen Ortskern in Köpenick, dessen weitläufige Grundrisse eigene Anforderungen an die Reinigungsplanung stellen.",
     localContext: [
@@ -1607,7 +1607,7 @@ export const districts: District[] = [
     name: "Marzahn-Hellersdorf",
     summary: "Reinigungsservice für Gewerbeobjekte in Marzahn-Hellersdorf.",
     metaDescription:
-      "Gebäudereinigung in Marzahn-Hellersdorf für Gewerbeflächen, Büros und Einkaufszentren. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
+      "Reinigungsfirma in Marzahn-Hellersdorf für Gewerbeflächen, Büros und Einkaufszentren. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
     intro:
       "Marzahn-Hellersdorf bietet mit großzügig geschnittenen Gewerbegebieten Platz für größere Flächen und Einkaufszentren, daneben aber auch kleinere Praxen und Dienstleister in den Wohngebieten.",
     localContext: [
@@ -1734,7 +1734,7 @@ export const districts: District[] = [
     name: "Lichtenberg",
     summary: "Gebäudereinigung für Unternehmen im Bezirk Lichtenberg.",
     metaDescription:
-      "Gebäudereinigung in Lichtenberg für Büros und Gewerbeflächen in wachsenden Standorten. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
+      "Reinigungsfirma in Lichtenberg für Büros und Gewerbeflächen in wachsenden Standorten. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
     intro:
       "Lichtenberg hat sich in den vergangenen Jahren zu einem wachsenden Bürostandort mit vielen neuen Gewerbeflächen entwickelt – technisch anders ausgestattet als in gewachsenen Innenstadtlagen.",
     localContext: [
@@ -1860,7 +1860,7 @@ export const districts: District[] = [
     name: "Reinickendorf",
     summary: "Reinigungsservice für Gewerbeobjekte im Bezirk Reinickendorf.",
     metaDescription:
-      "Gebäudereinigung in Reinickendorf für Gewerbeparks, Büros und mittelständische Betriebe. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
+      "Reinigungsfirma in Reinickendorf für Gewerbeparks, Büros und mittelständische Betriebe. Glanzwerk als Reinigungspartner. Jetzt Angebot anfragen.",
     intro:
       "Reinickendorf ist geprägt von Gewerbeparks und mittelständischen Betrieben rund um das Gebiet des ehemaligen Flughafens Tegel, daneben stehen klassische Praxen und kleinere Büros in den Wohngebieten.",
     localContext: [

@@ -23,78 +23,78 @@ export interface ServiceContentPhotoSet {
 export const serviceContentPhotos: Record<string, ServiceContentPhotoSet> = {
   "bueroreinigung-berlin": {
     hero: {
-      src: "/images/leistungen/bueroreinigung-berlin/hero.png",
+      src: "/images/leistungen/bueroreinigung-berlin/hero.webp",
       alt: "Professionelle Reinigung eines modernen Büroarbeitsplatzes",
       objectPosition: "30% 45%",
     },
     ctaUnten: {
-      src: "/images/leistungen/bueroreinigung-berlin/cta-unten.png",
+      src: "/images/leistungen/bueroreinigung-berlin/cta-unten.webp",
       alt: "Reinigungsmittel und Tuch auf einem sauberen Bürotisch",
     },
   },
   "praxisreinigung-berlin": {
     hero: {
-      src: "/images/leistungen/praxisreinigung-berlin/hero.png",
+      src: "/images/leistungen/praxisreinigung-berlin/hero.webp",
       alt: "Hygienische Reinigung einer modernen Zahnarztpraxis",
       objectPosition: "30% 55%",
     },
     ctaUnten: {
-      src: "/images/leistungen/praxisreinigung-berlin/cta-unten.png",
+      src: "/images/leistungen/praxisreinigung-berlin/cta-unten.webp",
       alt: "Reinigungsutensilien in einem hellen Praxisraum",
     },
   },
   "kita-und-schulreinigung-berlin": {
     hero: {
-      src: "/images/leistungen/kita-und-schulreinigung-berlin/hero.png",
+      src: "/images/leistungen/kita-und-schulreinigung-berlin/hero.webp",
       alt: "Reinigung eines hellen Gruppenraums in einer Kita",
       objectPosition: "65% 60%",
     },
     ctaUnten: {
-      src: "/images/leistungen/kita-und-schulreinigung-berlin/cta-unten.png",
+      src: "/images/leistungen/kita-und-schulreinigung-berlin/cta-unten.webp",
       alt: "Sauberer Kita-Raum mit Spielzeug und Kindermöbeln",
     },
   },
   "gastronomiereinigung-berlin": {
     hero: {
-      src: "/images/leistungen/gastronomiereinigung-berlin/hero-kitchen.png",
+      src: "/images/leistungen/gastronomiereinigung-berlin/hero-kitchen.webp",
       alt: "Saubere Arbeitsfläche in einer modernen Gastronomieküche",
       objectPosition: "80% 55%",
     },
     ctaUnten: {
-      src: "/images/leistungen/gastronomiereinigung-berlin/cta-unten.png",
+      src: "/images/leistungen/gastronomiereinigung-berlin/cta-unten.webp",
       alt: "Saubere Arbeitsfläche in einer modernen Gastronomieküche",
     },
   },
   "treppenhausreinigung-berlin": {
     hero: {
-      src: "/images/leistungen/treppenhausreinigung-berlin/hero.png",
+      src: "/images/leistungen/treppenhausreinigung-berlin/hero.webp",
       alt: "Professionelle Reinigung eines gepflegten Treppenhauses",
       objectPosition: "20% 55%",
     },
     ctaUnten: {
-      src: "/images/leistungen/treppenhausreinigung-berlin/cta-unten.png",
+      src: "/images/leistungen/treppenhausreinigung-berlin/cta-unten.webp",
       alt: "Sauberes und helles Treppenhaus nach der Reinigung",
     },
   },
   "glas-und-fensterreinigung-berlin": {
     hero: {
-      src: "/images/leistungen/glas-und-fensterreinigung-berlin/hero.png",
+      src: "/images/leistungen/glas-und-fensterreinigung-berlin/hero.webp",
       alt: "Professionelle Glas- und Fensterreinigung einer großen Glasfläche",
       objectPosition: "70% 40%",
     },
     ctaUnten: {
-      src: "/images/leistungen/glas-und-fensterreinigung-berlin/cta-unten.png",
+      src: "/images/leistungen/glas-und-fensterreinigung-berlin/cta-unten.webp",
       alt: "Fensterabzieher und Reinigungstuch an einer sauberen Glasfläche",
     },
   },
   "grundreinigung-berlin": {
     hero: {
-      src: "/images/leistungen/grundreinigung-berlin/hero.png",
+      src: "/images/leistungen/grundreinigung-berlin/hero.webp",
       alt: "Grundreinigung eines Bodens mit einer Einscheibenmaschine",
       objectPosition: "55% 55%",
     },
     ctaUnten: {
-      src: "/images/leistungen/grundreinigung-berlin/cta-unten.png",
+      src: "/images/leistungen/grundreinigung-berlin/cta-unten.webp",
       alt: "Professionelle Maschine für die gründliche Bodenreinigung",
     },
   },
@@ -105,29 +105,29 @@ export const serviceContentPhotos: Record<string, ServiceContentPhotoSet> = {
       objectPosition: "78% 55%",
     },
     ctaUnten: {
-      src: "/images/leistungen/autohausreinigung-berlin/cta-unten.png",
+      src: "/images/leistungen/autohausreinigung-berlin/cta-unten.webp",
       alt: "Sauberer Ausstellungsbereich eines modernen Autohauses",
     },
   },
   "unterhaltsreinigung-berlin": {
     hero: {
-      src: "/images/leistungen/unterhaltsreinigung-berlin/hero.png",
+      src: "/images/leistungen/unterhaltsreinigung-berlin/hero.webp",
       alt: "Regelmäßige Unterhaltsreinigung in einem modernen Büro",
       objectPosition: "45% 50%",
     },
     ctaUnten: {
-      src: "/images/leistungen/unterhaltsreinigung-berlin/cta-unten.png",
+      src: "/images/leistungen/unterhaltsreinigung-berlin/cta-unten.webp",
       alt: "Professionell ausgestatteter Reinigungswagen für die Unterhaltsreinigung",
     },
   },
   "gebaeudereinigung-berlin": {
     hero: {
-      src: "/images/leistungen/gebaeudereinigung-berlin/hero.png",
+      src: "/images/leistungen/gebaeudereinigung-berlin/hero.webp",
       alt: "Professionelle Reinigung eines modernen Geschäftsgebäudes",
       objectPosition: "65% 50%",
     },
     ctaUnten: {
-      src: "/images/leistungen/gebaeudereinigung-berlin/cta-unten.png",
+      src: "/images/leistungen/gebaeudereinigung-berlin/cta-unten.webp",
       alt: "Reinigungswagen in einem gepflegten Eingangsbereich",
     },
   },

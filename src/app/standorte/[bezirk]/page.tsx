@@ -16,7 +16,7 @@ import { districts, getDistrictBySlug, getNeighborDistricts } from "@/data/distr
 import { getServiceBySlug } from "@/data/services";
 import { getCombosForDistrict } from "@/data/combos";
 import { districtPhotos } from "@/data/districtPhotos";
-import { buildMetadata } from "@/lib/metadata";
+import { buildMetadata, seoTitle } from "@/lib/metadata";
 import { serviceSchema } from "@/lib/schema";
 import { seoHeadings } from "@/data/seoHeadings";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
@@ -36,11 +36,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const district = getDistrictBySlug(bezirk);
   if (!district) return {};
   const heading = seoHeadings[`/standorte/${district.slug}`];
-  return buildMetadata({
-    title: heading?.metaTitle ?? heading?.h1 ?? `Gebäudereinigung ${district.name}`,
+  const base = buildMetadata({
+    title: heading?.metaTitle ?? heading?.h1 ?? `Reinigungsfirma ${district.name}`,
     description: district.metaDescription,
     path: `/standorte/${district.slug}`,
   });
+  return { ...base, title: { absolute: seoTitle(`Reinigungsfirma Berlin-${district.name}`) } };
 }
 
 export default async function DistrictPage({ params }: Props) {
@@ -101,7 +102,10 @@ export default async function DistrictPage({ params }: Props) {
             <h1 className="font-display text-3xl font-medium tracking-tight text-brand-900 sm:text-4xl">
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
-            <p className="mt-4 text-lg leading-relaxed text-ink-soft">{district.intro}</p>
+            <p className="mt-4 text-lg leading-relaxed text-ink-soft">
+              Reinigungsfirma in Berlin-{district.name}: Glanzwerk Reinigungsservice Berlin reinigt Büros,
+              Praxen und Gewerbeobjekte im Bezirk. {district.intro}
+            </p>
           </div>
 
           {district.ortsteile.length > 0 && (

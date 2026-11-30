@@ -37,7 +37,7 @@ export default function StandortePage() {
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-ink-soft">
-              Wir betreuen Gewerbeobjekte in ganz Berlin. Wählen Sie Ihren
+              Glanzwerk Reinigungsservice Berlin betreut Gewerbeobjekte in allen zwölf Bezirken. Wählen Sie Ihren
               Bezirk für weitere Informationen zu Einsatzgebiet und
               Ansprechpartnern vor Ort.
             </p>

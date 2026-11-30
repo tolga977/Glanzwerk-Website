@@ -249,7 +249,7 @@ export default function FitnessstudioreinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk reinigt Trainingsflächen, Geräte, Umkleiden und Duschen in Berliner
+              Fitnessstudioreinigung in Berlin: Glanzwerk Reinigungsservice reinigt Trainingsflächen, Geräte, Umkleiden und Duschen in Berliner
               Fitnessstudios – im Rhythmus der tatsächlichen Frequentierung und mit Zugang auch
               außerhalb der Öffnungszeiten mit Personal vor Ort.
             </p>

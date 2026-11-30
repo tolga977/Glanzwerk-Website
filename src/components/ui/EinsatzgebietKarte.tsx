@@ -102,7 +102,7 @@ export default function EinsatzgebietKarte({ location }: EinsatzgebietKarteProps
       ) : (
         <div className="relative h-[230px] sm:h-[320px] w-full">
           <Image
-            src="/images/karte/einsatzgebiet-vorschau.png"
+            src="/images/karte/einsatzgebiet-vorschau.webp"
             alt={`Lageplan – ${address}`}
             fill
             sizes="(min-width: 1024px) 560px, 100vw"

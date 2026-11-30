@@ -233,7 +233,7 @@ export default function AutohausreinigungBerlinContent({
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
-              Glanzwerk übernimmt die regelmäßige Reinigung von Autohäusern,
+              Autohausreinigung in Berlin: Glanzwerk Reinigungsservice übernimmt die regelmäßige Reinigung von Autohäusern,
               Fahrzeugausstellungen, Verkaufsbereichen, Büros und Kundenflächen in Berlin. Der
               Reinigungsplan wird an Öffnungszeiten, Besucheraufkommen und die unterschiedlichen
               Bereiche des Betriebs angepasst.

@@ -13,7 +13,6 @@ import { photos } from "@/data/photos";
 import { siteConfig } from "@/data/site";
 import { buildMetadata } from "@/lib/metadata";
 import { webPageSchema, professionalServiceSchema } from "@/lib/schema";
-import { getGoogleRating } from "@/lib/googleRating";
 import { seoHeadings } from "@/data/seoHeadings";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
 import Button from "@/components/ui/Button";
@@ -191,17 +190,13 @@ const faqItems = [
   },
 ];
 
-export default async function UeberUnsPage() {
-  const googleRating = await getGoogleRating();
-
+export default function UeberUnsPage() {
   return (
     <>
       <Breadcrumb items={[{ label: "Über uns" }]} />
       <JsonLd data={webPageSchema({ name: heading.metaTitle ?? heading.h1, description, path: "/ueber-uns", type: "AboutPage" })} />
       <JsonLd
-        data={professionalServiceSchema({
-          aggregateRating: { ratingValue: googleRating.rating, reviewCount: googleRating.count },
-        })}
+        data={professionalServiceSchema()}
       />
 
       {/* 1. Hero */}
@@ -215,7 +210,8 @@ export default async function UeberUnsPage() {
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-ink-soft">
-              Glanzwerk unterstützt Unternehmen, Praxen, Kanzleien, Hausverwaltungen, Autohäuser,
+              Glanzwerk Reinigungsservice Berlin wird von Inhaber Tolga Doguc geführt und unterstützt
+              Unternehmen, Praxen, Kanzleien, Hausverwaltungen, Autohäuser,
               gastronomische Betriebe und weitere Gewerbekunden bei der regelmäßigen Reinigung ihrer
               Räume. Unser Anspruch ist einfach: Vereinbarte Leistungen sollen nachvollziehbar sein,
               Termine sollen funktionieren und Rückfragen sollen schnell geklärt werden können.
