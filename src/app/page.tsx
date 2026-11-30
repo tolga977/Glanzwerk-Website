@@ -29,8 +29,6 @@ import { getGoogleRating } from "@/lib/googleRating";
 import { serviceVehiclePhoto } from "@/data/owner";
 import { services } from "@/data/services";
 import { districts } from "@/data/districts";
-import { combos } from "@/data/combos";
-import { HOME_SERVICE_SLUG } from "@/lib/serviceHref";
 import { districtPhotos } from "@/data/districtPhotos";
 import { articles } from "@/data/articles";
 import { clientLogos } from "@/data/clientLogos";
@@ -192,10 +190,6 @@ const homeProcessSteps: TimelineStep[] = [
     photo: photos.processCleaning,
   },
 ];
-
-const gebaeudeComboDistricts = new Set(
-  combos.filter((combo) => combo.serviceSlug === HOME_SERVICE_SLUG).map((combo) => combo.districtSlug),
-);
 
 const scopeCards = [
   {
@@ -1372,11 +1366,7 @@ export default async function HomePage() {
           {districts.map((district) => (
             <Link
               key={district.slug}
-              href={
-                gebaeudeComboDistricts.has(district.slug)
-                  ? `/leistungen/${HOME_SERVICE_SLUG}/${district.slug}`
-                  : `/standorte/${district.slug}`
-              }
+              href={`/standorte/${district.slug}`}
               className="group flex break-inside-avoid items-center justify-between gap-4 border-b border-line py-4 text-base font-medium text-brand-900 transition-colors duration-200 ease-out hover:text-brand-500 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-500"
             >
               <span>Gebäudereinigung {district.name}</span>

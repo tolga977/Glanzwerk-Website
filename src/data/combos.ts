@@ -1,3 +1,5 @@
+import { HOME_SERVICE_SLUG } from "@/lib/serviceHref";
+
 export interface ComboFaqItem {
   question: string;
   answer: string;
@@ -638,7 +640,7 @@ export const combos: Combo[] = [
       "Briefkasten- und Klingelanlagen für alle Mietparteien",
     ],
     additionalLinks: [
-      { label: "Für das gesamte Gebäude: Gebäudereinigung in Tempelhof-Schöneberg", href: "/leistungen/gebaeudereinigung-berlin/tempelhof-schoeneberg" },
+      { label: "Für das gesamte Gebäude: Gebäudereinigung in Tempelhof-Schöneberg", href: "/standorte/tempelhof-schoeneberg" },
     ],
     processText:
       "Nach einer kurzen Abstimmung mit Ihrer Hausverwaltung legen wir Zutritt, Reinigungstage und Ansprechpartner fest. Bei mehreren Mietparteien im selben Objekt informiert die Verwaltung die einzelnen Firmen über den vereinbarten Ablauf – Sie müssen das nicht selbst koordinieren. Bei größeren Objekten mit mehreren Etagen und Mietparteien lohnt sich oft eine kurze Besichtigung vor dem verbindlichen Angebot, damit Aufwand und Preis zur tatsächlichen Fläche passen statt auf Schätzwerten zu beruhen.",
@@ -739,7 +741,7 @@ export const combos: Combo[] = [
       "Flure zwischen den Wohnungen",
     ],
     additionalLinks: [
-      { label: "Für das gesamte Gebäude: Gebäudereinigung in Neukölln", href: "/leistungen/gebaeudereinigung-berlin/neukoelln" },
+      { label: "Für das gesamte Gebäude: Gebäudereinigung in Neukölln", href: "/standorte/neukoelln" },
     ],
     processText:
       "Sie nennen uns Adresse, Zahl der Aufgänge und gewünschten Rhythmus, wir erstellen daraus ein gemeinsames Angebot für das gesamte Objekt. Bei Häusern mit mehreren Eigentümergemeinschaften unter einer Adresse klären wir vorab, ob ein gemeinsamer Vertrag möglich ist oder jede Gemeinschaft separat beauftragt. Bei sehr großen Objekten mit vielen Aufgängen lohnt sich häufig eine kurze Besichtigung, damit die Zahl der tatsächlich zu reinigenden Treppenhäuser im Angebot stimmt.",
@@ -750,7 +752,7 @@ export const combos: Combo[] = [
         question: "Reinigen Sie auch weitere Bereiche des Gebäudes, nicht nur das Treppenhaus?",
         answer:
           "Ja. Für das gesamte Objekt lässt sich die Treppenhausreinigung mit Unterhalts- und Fensterreinigung zu einem gemeinsamen Konzept bündeln.",
-        relatedLink: { label: "Zur Gebäudereinigung in Neukölln", href: "/leistungen/gebaeudereinigung-berlin/neukoelln" },
+        relatedLink: { label: "Zur Gebäudereinigung in Neukölln", href: "/standorte/neukoelln" },
       },
       {
         question: "Gilt die Bündelung mehrerer Aufgänge auch für Objekte in Rudow?",
@@ -842,7 +844,7 @@ export const combos: Combo[] = [
       "Kellerzugänge, sofern gemeinsam genutzt",
     ],
     additionalLinks: [
-      { label: "Für das gesamte Gebäude: Gebäudereinigung in Berlin-Pankow", href: "/leistungen/gebaeudereinigung-berlin/pankow" },
+      { label: "Für das gesamte Gebäude: Gebäudereinigung in Berlin-Pankow", href: "/standorte/pankow" },
     ],
     processText:
       "Nach Abstimmung mit der Hausverwaltung oder Eigentümergemeinschaft legen wir Reinigungstage und Zeitfenster fest, die sowohl zu den Öffnungszeiten der Gewerbeeinheiten als auch zur Wohnruhe passen. Pankow zählt zu den Bezirken mit dem stärksten Bevölkerungswachstum Berlins, wodurch sich die Nutzung mancher Gebäude auch im laufenden Betrieb verändert – ändert sich die Mieterstruktur oder die Frequentierung Ihres Hauses, passen wir Rhythmus und Umfang unkompliziert an. Bei Neubezug einer Gewerbefläche im Erdgeschoss lohnt sich oft ein kurzer Abgleich, ob der bisherige Reinigungsplan noch zur neuen Nutzung passt, statt ihn unverändert fortzuführen.",
@@ -1576,7 +1578,7 @@ export const combos: Combo[] = [
         question: "Was ist der Unterschied zur allgemeinen Gebäudereinigung im Bezirk?",
         answer:
           "Die Autohausreinigung konzentriert sich auf Showroom, Glasflächen und Kundenbereiche. Für Gewerbeflächen ohne Showroom, etwa mit Büro- und Lagerbereich, ist die allgemeine Gebäudereinigung in Spandau oft die passendere Wahl.",
-        relatedLink: { label: "Zur Gebäudereinigung in Spandau", href: "/leistungen/gebaeudereinigung-berlin/spandau" },
+        relatedLink: { label: "Zur Gebäudereinigung in Spandau", href: "/standorte/spandau" },
       },
       {
         question: "Werden auch die ausgestellten Fahrzeuge im Showroom gereinigt?",
@@ -2611,7 +2613,7 @@ export const combos: Combo[] = [
       "Werbefolien-Randbereiche schonend behandelt",
     ],
     additionalLinks: [
-      { label: "Für das gesamte Objekt: Gebäudereinigung in Charlottenburg-Wilmersdorf", href: "/leistungen/gebaeudereinigung-berlin/charlottenburg-wilmersdorf" },
+      { label: "Für das gesamte Objekt: Gebäudereinigung in Charlottenburg-Wilmersdorf", href: "/standorte/charlottenburg-wilmersdorf" },
     ],
     processText:
       "Nach kurzer Abstimmung zu Fläche, Glasart und gewünschtem Rhythmus erhalten Sie ein Angebot. Bei stark einsehbaren Lagen legen wir Termine bevorzugt vor Ladenöffnung oder in ruhigere Tagesabschnitte, damit die Reinigung selbst nicht zum Blickfang wird.",
@@ -2718,7 +2720,7 @@ export const combos: Combo[] = [
       "Eingangsbereiche und Vitrinen",
     ],
     additionalLinks: [
-      { label: "Für das gesamte Gebäude: Gebäudereinigung in Berlin-Mitte", href: "/leistungen/gebaeudereinigung-berlin/mitte" },
+      { label: "Für das gesamte Gebäude: Gebäudereinigung in Berlin-Mitte", href: "/standorte/mitte" },
     ],
     processText:
       "Nach kurzer Prüfung, ob es sich um Einzelfenster oder eine zusammenhängende Fassadenfläche handelt, erhalten Sie ein passendes Angebot. Bei dicht getakteten Bürostandorten stimmen wir Termine auf frühe Morgenstunden oder ruhigere Randzeiten ab.",
@@ -3408,7 +3410,7 @@ export const combos: Combo[] = [
       "Briefkasten- und Klingelanlage",
     ],
     additionalLinks: [
-      { label: "Für das gesamte Gebäude: Gebäudereinigung in Charlottenburg-Wilmersdorf", href: "/leistungen/gebaeudereinigung-berlin/charlottenburg-wilmersdorf" },
+      { label: "Für das gesamte Gebäude: Gebäudereinigung in Charlottenburg-Wilmersdorf", href: "/standorte/charlottenburg-wilmersdorf" },
     ],
     processText:
       "Nach kurzer Abstimmung zu Material und gewünschtem Rhythmus erhalten Sie ein Angebot. Bei denkmalgeschützten oder besonders empfindlichen Oberflächen klären wir das Vorgehen vorab, statt es beim ersten Termin zu improvisieren. Steht Ihr Gebäude unter Denkmalschutz, betrifft das in der Regel bauliche Veränderungen und keine laufende Reinigung – trotzdem sprechen wir bei historischen Oberflächen im Zweifel lieber einmal zu viel ab als zu wenig, um die Substanz nicht zu belasten.",
@@ -3483,14 +3485,20 @@ export const combos: Combo[] = [
   },
 ];
 
+export const pageCombos: Combo[] = combos.filter((c) => c.serviceSlug !== HOME_SERVICE_SLUG);
+
 export function getCombo(serviceSlug: string, districtSlug: string): Combo | undefined {
-  return combos.find((c) => c.serviceSlug === serviceSlug && c.districtSlug === districtSlug);
+  return pageCombos.find((c) => c.serviceSlug === serviceSlug && c.districtSlug === districtSlug);
 }
 
 export function getCombosForService(serviceSlug: string): Combo[] {
-  return combos.filter((c) => c.serviceSlug === serviceSlug);
+  return pageCombos.filter((c) => c.serviceSlug === serviceSlug);
 }
 
 export function getCombosForDistrict(districtSlug: string): Combo[] {
-  return combos.filter((c) => c.districtSlug === districtSlug);
+  return pageCombos.filter((c) => c.districtSlug === districtSlug);
+}
+
+export function getDistrictCleaningCombo(districtSlug: string): Combo | undefined {
+  return combos.find((c) => c.serviceSlug === HOME_SERVICE_SLUG && c.districtSlug === districtSlug);
 }

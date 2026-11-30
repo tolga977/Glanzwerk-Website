@@ -519,8 +519,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
   // Kombi-Seite des jeweiligen Bezirks optimiert.
   // ==========================================================
   "/standorte/mitte": {
-    h1: "Reinigungsservice für Unternehmen in Berlin-Mitte",
-    h1Highlight: "Berlin-Mitte",
+    h1: "Gebäudereinigung Berlin-Mitte für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Mitte",
     sectionHeadings: [
       "Bürodichte rund um Regierungsviertel und Alexanderplatz",
       "Büros, Kanzleien und Verwaltungen mit hohem Publikumsverkehr",
@@ -534,8 +534,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Zeigt alle für Mitte relevanten Leistungen im Überblick statt einer einzelnen vertieften Leistung.",
   },
   "/standorte/friedrichshain-kreuzberg": {
-    h1: "Reinigungsfirma für Unternehmen in Friedrichshain-Kreuzberg",
-    h1Highlight: "Friedrichshain-Kreuzberg",
+    h1: "Gebäudereinigung Berlin-Friedrichshain-Kreuzberg für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Friedrichshain-Kreuzberg",
     sectionHeadings: [
       "Kleinere Unternehmen in Altbauten und Gewerbehöfen",
       "Kleinere Büros, Agenturen und gemeinschaftlich genutzte Bürohäuser",
@@ -549,8 +549,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Schwerpunkt Altbau-Gewerbehöfe statt Neuköllns Mix aus Kern und Rudow.",
   },
   "/standorte/pankow": {
-    h1: "Gewerblicher Reinigungsservice in Berlin-Pankow",
-    h1Highlight: "Berlin-Pankow",
+    h1: "Gebäudereinigung Berlin-Pankow für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Pankow",
     sectionHeadings: [
       "Wachsende Zahl an Kitas und Praxen in Pankow",
       "Kitas, Arztpraxen und Gewerbeflächen in Wohnnähe",
@@ -564,8 +564,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Fokus auf gemischt genutzte Gebäude mit Wohnungen statt villenartiger Wohnlagen.",
   },
   "/standorte/charlottenburg-wilmersdorf": {
-    h1: "Reinigungsfirma für Gewerbe in Charlottenburg-Wilmersdorf",
-    h1Highlight: "Charlottenburg-Wilmersdorf",
+    h1: "Gebäudereinigung Berlin-Charlottenburg-Wilmersdorf für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Charlottenburg-Wilmersdorf",
     sectionHeadings: [
       "Repräsentative Geschäftsflächen rund um den Kurfürstendamm",
       "Autohäuser, Kanzleien und Praxen rund um den Kurfürstendamm",
@@ -579,8 +579,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Zeigt alle Leistungen des Bezirks im Überblick statt einer einzelnen vertieften Leistung.",
   },
   "/standorte/spandau": {
-    h1: "Gewerblicher Reinigungsservice in Berlin-Spandau",
-    h1Highlight: "Berlin-Spandau",
+    h1: "Gebäudereinigung Berlin-Spandau für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Spandau",
     sectionHeadings: [
       "Gewerbegebiete und Autohäuser am Stadtrand",
       "Autohäuser, Werkstätten und Gewerbeflächen am Stadtrand",
@@ -594,8 +594,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Zeigt alle Leistungen des Bezirks im Überblick statt einer einzelnen vertieften Leistung.",
   },
   "/standorte/steglitz-zehlendorf": {
-    h1: "Reinigungsfirma für Unternehmen in Steglitz-Zehlendorf",
-    h1Highlight: "Steglitz-Zehlendorf",
+    h1: "Gebäudereinigung Berlin-Steglitz-Zehlendorf für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Steglitz-Zehlendorf",
     sectionHeadings: [
       "Ruhige Wohnlagen mit vielen Praxen und Kanzleien",
       "Arztpraxen, Kanzleien und Schulen in ruhiger Lage",
@@ -609,8 +609,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Villenartige, ruhige Wohnlagen statt gemischt genutzter Gebäude mit Wohnungen.",
   },
   "/standorte/tempelhof-schoeneberg": {
-    h1: "Reinigungsservice für Gewerbe in Tempelhof-Schöneberg",
-    h1Highlight: "Tempelhof-Schöneberg",
+    h1: "Gebäudereinigung Berlin-Tempelhof-Schöneberg für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Tempelhof-Schöneberg",
     sectionHeadings: [
       "Urbanes Schöneberg und Gewerbegebäude rund um Tempelhof",
       "Büros in Schöneberg, Gewerbebauten mit mehreren Mietern in Tempelhof",
@@ -624,8 +624,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Zeigt alle Leistungen des Bezirks im Überblick statt einer einzelnen vertieften Leistung.",
   },
   "/standorte/neukoelln": {
-    h1: "Gewerbliche Reinigung in Berlin-Neukölln",
-    h1Highlight: "Berlin-Neukölln",
+    h1: "Gebäudereinigung Berlin-Neukölln für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Neukölln",
     sectionHeadings: [
       "Dichter Kern und Gewerbeflächen in Rudow",
       "Kleinere Büros, Fitnessstudios und Gewerbeflächen in Rudow",
@@ -639,8 +639,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Zusätzlicher Schwerpunkt Fitnessstudios und der abweichende Ortsteil Rudow.",
   },
   "/standorte/treptow-koepenick": {
-    h1: "Reinigungsservice für Unternehmen in Treptow-Köpenick",
-    h1Highlight: "Treptow-Köpenick",
+    h1: "Gebäudereinigung Berlin-Treptow-Köpenick für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Treptow-Köpenick",
     sectionHeadings: [
       "Weitläufige Gewerbeflächen und der Ortskern Köpenick",
       "Gewerbeflächen mit großen Grundrissen und der Ortskern Köpenick",
@@ -654,8 +654,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Zeigt alle Leistungen des Bezirks im Überblick statt einer einzelnen vertieften Leistung.",
   },
   "/standorte/marzahn-hellersdorf": {
-    h1: "Gewerbliche Reinigung in Marzahn-Hellersdorf",
-    h1Highlight: "Marzahn-Hellersdorf",
+    h1: "Gebäudereinigung Berlin-Marzahn-Hellersdorf für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Marzahn-Hellersdorf",
     sectionHeadings: [
       "Großzügige Gewerbegebiete und Einkaufszentren",
       "Größere Gewerbeflächen, Einkaufszentren und Praxen in Wohnnähe",
@@ -669,8 +669,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Zeigt alle Leistungen des Bezirks im Überblick statt einer einzelnen vertieften Leistung.",
   },
   "/standorte/lichtenberg": {
-    h1: "Reinigungsfirma für Unternehmen in Berlin-Lichtenberg",
-    h1Highlight: "Berlin-Lichtenberg",
+    h1: "Gebäudereinigung Berlin-Lichtenberg für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Lichtenberg",
     sectionHeadings: [
       "Neue Bürokomplexe und Gewerbeparks",
       "Neuere Bürokomplexe und offene Bürolandschaften",
@@ -684,8 +684,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Zeigt alle Leistungen des Bezirks im Überblick statt einer einzelnen vertieften Leistung.",
   },
   "/standorte/reinickendorf": {
-    h1: "Gewerblicher Reinigungsservice in Berlin-Reinickendorf",
-    h1Highlight: "Berlin-Reinickendorf",
+    h1: "Gebäudereinigung Berlin-Reinickendorf für Büros, Praxen und Gewerbe",
+    h1Highlight: "Gebäudereinigung Berlin-Reinickendorf",
     sectionHeadings: [
       "Gewerbeparks rund um das ehemalige Flughafengelände Tegel",
       "Mittelständische Betriebe, Büro- und Lagerflächen am Stadtrand",

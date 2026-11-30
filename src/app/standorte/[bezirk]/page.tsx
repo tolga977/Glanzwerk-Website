@@ -14,7 +14,8 @@ import FadeIn from "@/components/ui/FadeIn";
 import JsonLd from "@/components/seo/JsonLd";
 import { districts, getDistrictBySlug, getNeighborDistricts } from "@/data/districts";
 import { getServiceBySlug } from "@/data/services";
-import { getCombosForDistrict } from "@/data/combos";
+import { getCombosForDistrict, getDistrictCleaningCombo } from "@/data/combos";
+import { districtCleaningContent } from "@/data/districtCleaning";
 import { districtPhotos } from "@/data/districtPhotos";
 import { buildMetadata, seoTitle } from "@/lib/metadata";
 import { serviceSchema } from "@/lib/schema";
@@ -37,11 +38,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!district) return {};
   const heading = seoHeadings[`/standorte/${district.slug}`];
   const base = buildMetadata({
-    title: heading?.metaTitle ?? heading?.h1 ?? `Reinigungsfirma ${district.name}`,
+    title: heading?.metaTitle ?? heading?.h1 ?? `Gebäudereinigung ${district.name}`,
     description: district.metaDescription,
     path: `/standorte/${district.slug}`,
   });
-  return { ...base, title: { absolute: seoTitle(`Reinigungsfirma Berlin-${district.name}`) } };
+  return {
+    ...base,
+    title: { absolute: seoTitle(`Gebäudereinigung Berlin-${district.name}`, "Ihre Reinigungsfirma vor Ort, 3 Monate testen") },
+  };
 }
 
 export default async function DistrictPage({ params }: Props) {
@@ -56,6 +60,15 @@ export default async function DistrictPage({ params }: Props) {
     .filter((s): s is NonNullable<typeof s> => Boolean(s));
   const photo = districtPhotos[district.slug];
   const neighbors = getNeighborDistricts(district);
+  const cleaningCombo = getDistrictCleaningCombo(district.slug);
+  const cleaningContent = districtCleaningContent[district.slug];
+  const cleaningParagraphs =
+    cleaningContent?.paragraphs ??
+    [cleaningCombo?.intro, cleaningCombo?.introSecondParagraph].filter((text): text is string => Boolean(text));
+  const cleaningPoints = cleaningCombo?.localAngle ?? [];
+  const faqItems = [...district.faq, ...(cleaningContent?.faq ?? cleaningCombo?.faq ?? [])].filter(
+    (item, index, all) => all.findIndex((other) => other.question === item.question) === index,
+  );
   const districtCombos = getCombosForDistrict(district.slug)
     .map((combo) => ({ combo, service: getServiceBySlug(combo.serviceSlug) }))
     .filter((entry): entry is { combo: typeof entry.combo; service: NonNullable<typeof entry.service> } =>
@@ -103,7 +116,7 @@ export default async function DistrictPage({ params }: Props) {
               {renderHighlightedH1(heading.h1, heading.h1Highlight)}
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-ink-soft">
-              Reinigungsfirma in Berlin-{district.name}: Glanzwerk Reinigungsservice Berlin reinigt Büros,
+              Gebäudereinigung in Berlin-{district.name}: Glanzwerk Reinigungsservice Berlin reinigt Büros,
               Praxen und Gewerbeobjekte im Bezirk. {district.intro}
             </p>
             <p className="mt-3 text-base text-ink-soft">
@@ -173,6 +186,36 @@ export default async function DistrictPage({ params }: Props) {
         </div>
       </Section>
 
+      {cleaningParagraphs.length > 0 && (
+        <Section background="warm">
+          <SectionHeading eyebrow="Gebäudereinigung vor Ort" title={`Gebäudereinigung in ${district.name}`} />
+          <div className="mt-6 max-w-3xl space-y-4 text-base leading-relaxed text-ink-soft">
+            {cleaningParagraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+          {cleaningPoints.length > 0 && (
+            <ul className="mt-6 grid max-w-3xl gap-2.5">
+              {cleaningPoints.map((point) => (
+                <li key={point} className="flex items-start gap-2.5 text-sm leading-relaxed text-ink-soft">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="mt-0.5 shrink-0 text-brand-500">
+                    <path d="M5 13l4 4L19 7" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                  {point}
+                </li>
+              ))}
+            </ul>
+          )}
+          <p className="mt-6 max-w-3xl text-sm text-ink-soft">
+            Welche Arbeiten dazugehören und wovon der Preis abhängt, steht auf der Seite{" "}
+            <Link href="/" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
+              Gebäudereinigung in Berlin
+            </Link>
+            .
+          </p>
+        </Section>
+      )}
+
       {featuredServices.length > 0 && (
         <Section background="white">
           <SectionHeading eyebrow="Leistungen" title={heading.sectionHeadings[2]} />
@@ -209,7 +252,7 @@ export default async function DistrictPage({ params }: Props) {
       <Section background={districtCombos.length > 0 ? "white" : "muted"}>
         <SectionHeading eyebrow="FAQ" title={heading.faqHeading ?? "Häufige Fragen"} />
         <div className="mx-auto mt-8 max-w-2xl">
-          <FAQ items={district.faq} idPrefix={`district-${district.slug}`} />
+          <FAQ items={faqItems} idPrefix={`district-${district.slug}`} />
         </div>
       </Section>
 

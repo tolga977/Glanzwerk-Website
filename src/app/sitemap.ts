@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/data/site";
 import { services } from "@/data/services";
 import { districts } from "@/data/districts";
-import { combos } from "@/data/combos";
+import { pageCombos as combos } from "@/data/combos";
 import { articles } from "@/data/articles";
 import { HOME_SERVICE_SLUG } from "@/lib/serviceHref";
 

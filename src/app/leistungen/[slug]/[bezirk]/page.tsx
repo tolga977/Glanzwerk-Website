@@ -11,32 +11,16 @@ import JsonLd from "@/components/seo/JsonLd";
 import GoogleRating from "@/components/ui/GoogleRating";
 import { getServiceBySlug } from "@/data/services";
 import { getDistrictBySlug, getNeighborDistricts } from "@/data/districts";
-import { combos, getCombo } from "@/data/combos";
+import { pageCombos as combos, getCombo } from "@/data/combos";
 import { buildMetadata, seoTitle, SERVICE_TITLE_KEYWORDS } from "@/lib/metadata";
 import { serviceSchema } from "@/lib/schema";
 import { getGoogleRating } from "@/lib/googleRating";
 import { seoHeadings } from "@/data/seoHeadings";
 import { renderHighlightedH1 } from "@/lib/renderHeading";
-import GebaeudereinigungMitteContent from "./GebaeudereinigungMitteContent";
-import GebaeudereinigungFriedrichshainKreuzbergContent from "./GebaeudereinigungFriedrichshainKreuzbergContent";
-import GebaeudereinigungPankowContent from "./GebaeudereinigungPankowContent";
-import GebaeudereinigungCharlottenburgWilmersdorfContent from "./GebaeudereinigungCharlottenburgWilmersdorfContent";
-import GebaeudereinigungTempelhofSchoenebergContent from "./GebaeudereinigungTempelhofSchoenebergContent";
-import GebaeudereinigungNeukoellnContent from "./GebaeudereinigungNeukoellnContent";
 import Button from "@/components/ui/Button";
 import { ComboRelatedLinks } from "@/components/ui/RelatedLinkSections";
 import TeamContact from "@/components/ui/TeamContact";
 import { serviceHref } from "@/lib/serviceHref";
-
-/** Kombi-Seiten mit eigenständigem, vom generischen Template abweichendem Seiteninhalt. */
-const customContentCombos = {
-  "gebaeudereinigung-berlin/mitte": GebaeudereinigungMitteContent,
-  "gebaeudereinigung-berlin/friedrichshain-kreuzberg": GebaeudereinigungFriedrichshainKreuzbergContent,
-  "gebaeudereinigung-berlin/pankow": GebaeudereinigungPankowContent,
-  "gebaeudereinigung-berlin/charlottenburg-wilmersdorf": GebaeudereinigungCharlottenburgWilmersdorfContent,
-  "gebaeudereinigung-berlin/tempelhof-schoeneberg": GebaeudereinigungTempelhofSchoenebergContent,
-  "gebaeudereinigung-berlin/neukoelln": GebaeudereinigungNeukoellnContent,
-} as const;
 
 interface Props {
   params: Promise<{ slug: string; bezirk: string }>;
@@ -76,11 +60,6 @@ export default async function ServiceDistrictPage({ params }: Props) {
   const heading = seoHeadings[`/leistungen/${service.slug}/${district.slug}`];
   if (!heading) notFound();
   const googleRating = await getGoogleRating();
-
-  const CustomContent = customContentCombos[`${service.slug}/${district.slug}` as keyof typeof customContentCombos];
-  if (CustomContent) {
-    return <CustomContent service={service} district={district} combo={combo} heading={heading} />;
-  }
 
   let headingIdx = 0;
   const hasLocalAngle = Boolean(combo.localAngle && combo.localAngle.length > 0);
