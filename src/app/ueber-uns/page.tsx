@@ -229,7 +229,7 @@ export default async function UeberUnsPage() {
             </Button>
             </div>
           </div>
-          <BrandPhoto photo={photos.buildingFacade} className="shadow-deep" />
+          <BrandPhoto photo={photos.teamGroup} className="shadow-deep" />
         </div>
       </Section>
 

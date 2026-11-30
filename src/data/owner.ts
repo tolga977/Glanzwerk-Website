@@ -23,7 +23,7 @@ export const owner = {
    * Empfehlung fürs Foto: Oberkörper, echter Arbeitskontext statt Studio,
    * Blick in die Kamera, Hochformat 4:5, mindestens 1200 px breit.
    */
-  photo: null as string | null,
+  photo: "/images/team/tolga-doguc.webp" as string | null,
   photoAlt: "Tolga Doguc, Inhaber von Glanzwerk Reinigungsservice Berlin",
 
   /**

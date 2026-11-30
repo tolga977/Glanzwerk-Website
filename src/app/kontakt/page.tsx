@@ -92,7 +92,7 @@ export default function KontaktPage() {
 
           <div className="lg:col-span-2">
             <BrandPhoto
-              photo={photos.businessHandshake}
+              photo={photos.ownerAtDesk}
               priority
               aspect="aspect-[4/3]"
               className="mb-6 shadow-deep"

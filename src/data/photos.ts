@@ -35,8 +35,20 @@ export const photos = {
     alt: "Autohaus-Ausstellungsraum mit mehreren Fahrzeugen",
   },
   cleaningEquipment: {
-    src: pexels("34516664/pexels-photo-34516664.jpeg"),
-    alt: "Vollständig ausgestatteter Reinigungswagen mit Staubsauger, Mopps und Mülltonne",
+    src: "/images/team/reinigungswagen.webp",
+    alt: "Mitarbeiterin von Glanzwerk im Firmen-T-Shirt mit Wischmopp am Reinigungswagen",
+  },
+  teamGroup: {
+    src: "/images/team/glanzwerk-team.webp",
+    alt: "Inhaber Tolga Doguc mit drei Mitarbeitenden von Glanzwerk in Firmen-T-Shirts",
+  },
+  teamPortrait: {
+    src: "/images/team/team-portraet.webp",
+    alt: "Drei Mitarbeitende von Glanzwerk in weißen Firmen-T-Shirts",
+  },
+  ownerAtDesk: {
+    src: "/images/team/inhaber-schreibtisch.webp",
+    alt: "Tolga Doguc, Inhaber von Glanzwerk, am Schreibtisch mit Laptop",
   },
   routineCleaningTeam: {
     src: pexels("9462109/pexels-photo-9462109.jpeg"),
@@ -52,24 +64,24 @@ export const photos = {
    * wäre bei einer direkten Überschreibung stillschweigend mitgelaufen.
    */
   teamBriefing: {
-    src: "/images/startseite/reinigungsteam-abstimmung.webp",
-    alt: "Zwei Reinigungskräfte stimmen sich in einem Büroflur anhand eines Tablets ab, daneben steht ein Reinigungswagen",
+    src: "/images/startseite/team-im-buero.webp",
+    alt: "Glanzwerk-Mitarbeiter mit verschränkten Armen in einem Büro, im Hintergrund reinigt ein Kollege den Boden",
   },
   processRequest: {
-    src: "/images/startseite/prozess-01-anfrage.webp",
-    alt: "Mann telefoniert in einem hellen Büro, daneben Symbole für Anfrage, Telefon, E-Mail und Nachricht",
+    src: "/images/startseite/prozess-01-anfrage-inhaber.webp",
+    alt: "Inhaber Tolga Doguc liest am Laptop eine Anfrage auf seinem Smartphone",
   },
   processRequirements: {
     src: "/images/startseite/prozess-02-anforderungen.webp",
     alt: "Mitarbeiter mit Tablet bespricht mit einer Kundin in einem Büro die zu reinigenden Flächen",
   },
   processOffer: {
-    src: "/images/startseite/prozess-03-angebot.webp",
-    alt: "Zwei Personen besprechen ein Reinigungsangebot auf einem Tablet",
+    src: "/images/startseite/prozess-03-angebot-inhaber.webp",
+    alt: "Inhaber Tolga Doguc am Laptop, an dem er das Angebot erstellt",
   },
   processCleaning: {
-    src: "/images/startseite/prozess-04-reinigung.webp",
-    alt: "Reinigungskraft wischt in Arbeitskleidung einen Schreibtisch, im Hintergrund reinigt ein Kollege den Boden mit einer Maschine",
+    src: "/images/startseite/prozess-04-reinigung-team.webp",
+    alt: "Glanzwerk-Mitarbeiter reinigt mit einem Mikrofasertuch die Armatur eines Waschbeckens",
   },
   medicalPracticeInterior: {
     src: pexels("6812461/pexels-photo-6812461.jpeg"),
@@ -86,9 +98,5 @@ export const photos = {
   brightStaircase: {
     src: pexels("6345073/pexels-photo-6345073.jpeg"),
     alt: "Helles, gepflegtes Treppenhaus mit Holzgeländer und Pflanze",
-  },
-  businessHandshake: {
-    src: pexels("6918529/pexels-photo-6918529.jpeg"),
-    alt: "Zwei Geschäftspartner besiegeln eine Vereinbarung mit Handschlag",
   },
 } as const;

@@ -62,7 +62,7 @@ export default async function BewertungenPage() {
               automatisch aktualisiert.
             </p>
           </div>
-          <BrandPhoto photo={photos.cleaningEquipment} priority className="shadow-deep" />
+          <BrandPhoto photo={photos.teamPortrait} priority className="shadow-deep" />
         </div>
 
         {/*
