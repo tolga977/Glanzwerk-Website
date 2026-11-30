@@ -134,7 +134,7 @@ const supplementaryCards = [
     title: "Gebäudereinigung",
     description: "Ergänzende Reinigung weiterer Flächen innerhalb medizinisch oder gewerblich genutzter Gebäude.",
     linkLabel: "Mehr zur Gebäudereinigung",
-    href: "/leistungen/gebaeudereinigung-berlin",
+    href: "/",
   },
 ];
 

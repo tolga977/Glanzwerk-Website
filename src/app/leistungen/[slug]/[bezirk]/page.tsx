@@ -26,6 +26,7 @@ import GebaeudereinigungNeukoellnContent from "./GebaeudereinigungNeukoellnConte
 import Button from "@/components/ui/Button";
 import { ComboRelatedLinks } from "@/components/ui/RelatedLinkSections";
 import TeamContact from "@/components/ui/TeamContact";
+import { serviceHref } from "@/lib/serviceHref";
 
 /** Kombi-Seiten mit eigenständigem, vom generischen Template abweichendem Seiteninhalt. */
 const customContentCombos = {
@@ -120,7 +121,7 @@ export default async function ServiceDistrictPage({ params }: Props) {
       <Breadcrumb
         items={[
           { label: "Leistungen", href: "/leistungen" },
-          { label: service.shortTitle, href: `/leistungen/${service.slug}` },
+          { label: service.shortTitle, href: serviceHref(service.slug) },
           { label: district.name },
         ]}
       />
@@ -225,7 +226,7 @@ export default async function ServiceDistrictPage({ params }: Props) {
                   ))}
                 </ul>
                 <Link
-                  href={`/leistungen/${service.slug}`}
+                  href={serviceHref(service.slug)}
                   className="mt-5 inline-block text-sm font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
                 >
                   Vollständigen Leistungsumfang der {service.shortTitle} ansehen
@@ -282,7 +283,7 @@ export default async function ServiceDistrictPage({ params }: Props) {
       <Section background="muted">
         <FadeIn className="grid gap-6 sm:grid-cols-2">
           <Link
-            href={`/leistungen/${service.slug}`}
+            href={serviceHref(service.slug)}
             className="group rounded-card border border-line bg-white p-6 shadow-raise lift hover:border-brand-100 hover:shadow-float"
           >
             <h2 className="font-display text-lg font-medium text-brand-900 group-hover:text-brand-500">

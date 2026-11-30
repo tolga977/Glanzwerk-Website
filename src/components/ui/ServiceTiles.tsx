@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Service } from "@/data/services";
 import ServiceIllustration from "@/components/ui/ServiceIllustration";
+import { serviceHref } from "@/lib/serviceHref";
 
 /*
  * Leistungsübersicht als Kachelraster: hellgraue Rechtecke mit Titel oben
@@ -26,7 +27,7 @@ export default function ServiceTiles({ services }: { services: readonly Service[
       {services.map((service) => (
         <li key={service.slug} className="flex">
           <Link
-            href={`/leistungen/${service.slug}`}
+            href={serviceHref(service.slug)}
             className="press group relative flex aspect-[1/1.02] w-full flex-col justify-between overflow-hidden rounded-card bg-[#eef1f6] p-4 transition-colors duration-300 ease-out hover:bg-[#e4e9f2] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-500 sm:aspect-[3/2] sm:p-6"
           >
             <h3 className="relative z-[1] max-w-[88%] hyphens-manual break-words font-display text-[0.9375rem] font-semibold leading-snug text-brand-950 sm:text-lg xl:text-[1.1875rem]">

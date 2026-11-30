@@ -29,6 +29,8 @@ import { getGoogleRating } from "@/lib/googleRating";
 import { serviceVehiclePhoto } from "@/data/owner";
 import { services } from "@/data/services";
 import { districts } from "@/data/districts";
+import { combos } from "@/data/combos";
+import { HOME_SERVICE_SLUG } from "@/lib/serviceHref";
 import { districtPhotos } from "@/data/districtPhotos";
 import { articles } from "@/data/articles";
 import { clientLogos } from "@/data/clientLogos";
@@ -77,7 +79,7 @@ export const metadata: Metadata = {
     // alle 12 Leistungen (siehe Leistungsraster weiter unten) – das trägt
     // jetzt auch die Beschreibung.
     description:
-      "Glanzwerk ist Ihre Reinigungsfirma für Gebäude-, Büro-, Praxis- und weitere gewerbliche Reinigungen in ganz Berlin. Klare Abläufe, feste Ansprechpartner und flexible Reinigungszeiten.",
+      "Gebäudereinigung in Berlin für Büros, Praxen und Gewerbe. Glanzwerk Reinigungsservice Berlin: fester Ansprechpartner, Antwort in 2 Stunden, 3 Monate testen.",
     path: "/",
   }),
   title: { absolute: heading.metaTitle ?? heading.h1 },
@@ -191,6 +193,54 @@ const homeProcessSteps: TimelineStep[] = [
   },
 ];
 
+const gebaeudeComboDistricts = new Set(
+  combos.filter((combo) => combo.serviceSlug === HOME_SERVICE_SLUG).map((combo) => combo.districtSlug),
+);
+
+const scopeCards = [
+  {
+    title: "Reinigung von Böden",
+    description: "Saugen, Kehren, Feucht- oder Nasswischen von Hartböden sowie abgestimmte Pflege empfindlicher Bodenbeläge.",
+  },
+  {
+    title: "Reinigung von Oberflächen",
+    description: "Pflege frei zugänglicher Schreibtische, Ablagen, Fensterbänke, Türen und weiterer vereinbarter Oberflächen.",
+  },
+  {
+    title: "Sanitärreinigung",
+    description: "Reinigung von Toiletten, Waschbecken, Armaturen, Spiegeln, Trennwänden und weiteren Sanitäreinrichtungen.",
+  },
+  {
+    title: "Küchen und Teeküchen",
+    description: "Pflege von Arbeitsflächen, Spülen, Fronten, Tischen und frei zugänglichen Bereichen in betrieblich genutzten Küchen.",
+  },
+  {
+    title: "Eingangsbereiche",
+    description: "Reinigung von Fußmatten, Böden, Türen, Glasflächen und häufig berührten Kontaktflächen im Eingangsbereich.",
+  },
+  {
+    title: "Abfallentsorgung",
+    description: "Leerung vereinbarter Abfallbehälter und Berücksichtigung vorhandener Systeme zur Mülltrennung.",
+  },
+  {
+    title: "Gemeinschaftsflächen",
+    description: "Pflege von Fluren, Aufenthaltsräumen, Besprechungsräumen und weiteren gemeinsam genutzten Bereichen.",
+  },
+  {
+    title: "Ergänzende Arbeiten",
+    description: "Je nach Bedarf kommen Glasreinigung, Grundreinigung, Treppenhausreinigung oder weitere Sonderleistungen dazu.",
+  },
+];
+
+const costFactors = [
+  "Größe der zu reinigenden Fläche",
+  "Art und Nutzung des Gebäudes",
+  "Anzahl der Räume und Sanitärbereiche",
+  "gewünschte Reinigungshäufigkeit",
+  "Umfang der vereinbarten Leistungen",
+  "Zugänglichkeit und Reinigungszeiten",
+];
+
 const homeFaqItems = [
   {
     question: "Welche Reinigungsleistungen bietet Glanzwerk in Berlin an?",
@@ -230,6 +280,26 @@ const homeFaqItems = [
   {
     question: "Wie kann ich ein Angebot anfragen?",
     answer: `Sie können den Preisrechner nutzen, das Kontaktformular ausfüllen, uns unter ${siteConfig.phone} anrufen oder eine E-Mail an ${siteConfig.email} senden. Für die erste Einschätzung helfen Angaben zu Objektart, Fläche, Adresse und gewünschtem Reinigungsintervall.`,
+  },
+  {
+    question: "Was gehört zu einer Gebäudereinigung?",
+    answer:
+      "Glanzwerk Reinigungsservice Berlin legt den Umfang für jedes Objekt fest. Typisch sind Bodenreinigung, Oberflächenreinigung, Sanitärreinigung, die Reinigung von Küchen und Gemeinschaftsflächen, Abfallentsorgung und die Pflege von Eingangsbereichen. Glas-, Grund- oder Treppenhausreinigung lassen sich ergänzen.",
+  },
+  {
+    question: "Wie oft sollte ein Gebäude gereinigt werden?",
+    answer:
+      "Das hängt von Nutzung, Besucheraufkommen, Raumart und hygienischen Anforderungen ab. Stark genutzte Sanitäranlagen oder Eingangsbereiche brauchen häufig kürzere Intervalle als wenig genutzte Nebenräume.",
+  },
+  {
+    question: "Muss das Objekt vorab besichtigt werden?",
+    answer:
+      "Nicht in jedem Fall. Bei größeren, komplexen oder stark genutzten Objekten ist eine Besichtigung sinnvoll, damit Glanzwerk Reinigungsservice Berlin den Aufwand realistisch einschätzen kann.",
+  },
+  {
+    question: "Werden auch kurzfristige Zusatzreinigungen angeboten?",
+    answer:
+      "Zusätzliche Einsätze können Sie jederzeit anfragen. Ob und wann sie möglich sind, hängt vom Umfang, der Dringlichkeit und der aktuellen Einsatzplanung ab.",
   },
 ];
 
@@ -502,7 +572,7 @@ export default async function HomePage() {
               </h1>
 
               <p className="mt-3 max-w-2xl text-base font-medium leading-snug text-white sm:mt-4 sm:text-xl lg:text-2xl">
-                Sauberkeit, auf die Sie sich jeden Tag verlassen können.
+                Gebäudereinigung für Büros, Praxen und Gewerbe in allen zwölf Berliner Bezirken.
               </p>
 
               <p className="mt-3 flex flex-wrap items-center justify-center gap-x-8 text-sm text-white">
@@ -923,6 +993,48 @@ export default async function HomePage() {
         </div>
       </Section>
 
+      <Section background="white">
+        <SectionHeading
+          eyebrow="Möglicher Leistungsumfang"
+          title="Welche Arbeiten zur Gebäudereinigung gehören"
+          subtitle="Der genaue Umfang hängt von Gebäude, Nutzung und Ihren Anforderungen ab. Die Leistungen lassen sich einzeln oder kombiniert vereinbaren."
+        />
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {scopeCards.map((card, index) => (
+            <FadeIn
+              key={card.title}
+              delay={index * 60}
+              className="rounded-card border border-line bg-white p-6 shadow-raise"
+            >
+              <h3 className="font-display text-base font-medium text-brand-900">{card.title}</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-ink-soft">{card.description}</p>
+            </FadeIn>
+          ))}
+        </div>
+        <div className="mt-12 grid gap-6 border-t border-line pt-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] lg:gap-12">
+          <div>
+            <h3 className="font-display text-xl font-medium text-brand-900">Wovon die Kosten abhängen</h3>
+            <p className="mt-3 text-base leading-relaxed text-ink-soft">
+              Zwei gleich große Gebäude können sehr unterschiedlich viel Aufwand machen. Eine erste
+              Orientierung gibt der Preisrechner, das verbindliche Angebot folgt nach der Abstimmung.
+            </p>
+            <div className="mt-6">
+              <Button href="/preisrechner">Preis berechnen</Button>
+            </div>
+          </div>
+          <ul className="grid gap-2.5 self-center sm:grid-cols-2">
+            {costFactors.map((factor) => (
+              <li key={factor} className="flex items-start gap-2.5 text-sm text-ink-soft">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="mt-0.5 shrink-0 text-brand-500">
+                  <path d="M5 13l4 4L19 7" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+                {factor}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Section>
+
       {/* 5. Ablauf — kräftiger Blauton als visueller Anker in der Seitenmitte. */}
       {/*
         Wasserzeichen unten links statt oben rechts: die vorherige und die
@@ -1234,10 +1346,14 @@ export default async function HomePage() {
           {districts.map((district) => (
             <Link
               key={district.slug}
-              href={`/standorte/${district.slug}`}
+              href={
+                gebaeudeComboDistricts.has(district.slug)
+                  ? `/leistungen/${HOME_SERVICE_SLUG}/${district.slug}`
+                  : `/standorte/${district.slug}`
+              }
               className="group flex break-inside-avoid items-center justify-between gap-4 border-b border-line py-4 text-base font-medium text-brand-900 transition-colors duration-200 ease-out hover:text-brand-500 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-500"
             >
-              <span>{district.name}</span>
+              <span>Gebäudereinigung {district.name}</span>
               <span className="text-brand-300 transition-colors duration-200 ease-out group-hover:text-brand-500">
                 {arrowIcon}
               </span>

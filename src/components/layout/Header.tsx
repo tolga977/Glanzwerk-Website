@@ -9,6 +9,7 @@ import ServiceIcon from "@/components/ui/ServiceIcon";
 import { mainNav } from "@/data/navigation";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
+import { serviceHref } from "@/lib/serviceHref";
 
 const chevron = (
   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -432,7 +433,7 @@ export default function Header() {
                             {services.map((service) => (
                               <li key={service.slug}>
                                 <Link
-                                  href={`/leistungen/${service.slug}`}
+                                  href={serviceHref(service.slug)}
                                   className="flex items-center gap-3 rounded-control px-3 py-2 text-sm text-ink-soft transition-colors duration-200 ease-out hover:bg-brand-50 hover:text-brand-500 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-500"
                                 >
                                   <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-control bg-brand-50 text-brand-500">

@@ -18,6 +18,7 @@ import { renderHighlightedH1 } from "@/lib/renderHeading";
 import Button from "@/components/ui/Button";
 import { ComboRelatedLinks } from "@/components/ui/RelatedLinkSections";
 import TeamContact from "@/components/ui/TeamContact";
+import { serviceHref } from "@/lib/serviceHref";
 
 /**
  * Eigenständiger, vollständiger Seiteninhalt für
@@ -37,7 +38,7 @@ const scopeCards = [
   {
     title: "Gebäudereinigung",
     description: "Regelmäßige und ergänzende Reinigung gewerblich genutzter Immobilien.",
-    href: "/leistungen/gebaeudereinigung-berlin",
+    href: "/",
   },
   {
     title: "Büroreinigung",
@@ -192,7 +193,7 @@ export default function GebaeudereinigungTempelhofSchoenebergContent({
       <Breadcrumb
         items={[
           { label: "Leistungen", href: "/leistungen" },
-          { label: service.shortTitle, href: `/leistungen/${service.slug}` },
+          { label: service.shortTitle, href: serviceHref(service.slug) },
           { label: district.name },
         ]}
       />

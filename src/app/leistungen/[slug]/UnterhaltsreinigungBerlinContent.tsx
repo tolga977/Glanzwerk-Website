@@ -101,7 +101,7 @@ const objectTypeLinks = [
   { label: "Kanzleireinigung", href: "/leistungen/kanzleireinigung-berlin" },
   { label: "Autohausreinigung", href: "/leistungen/autohausreinigung-berlin" },
   { label: "Gastronomiereinigung", href: "/leistungen/gastronomiereinigung-berlin" },
-  { label: "Gebäudereinigung", href: "/leistungen/gebaeudereinigung-berlin" },
+  { label: "Gebäudereinigung", href: "/" },
 ];
 
 const planItems = [
@@ -116,7 +116,7 @@ const supplementaryLinks = [
   { label: "Grundreinigung", href: "/leistungen/grundreinigung-berlin" },
   { label: "Glas- und Fensterreinigung", href: "/leistungen/glas-und-fensterreinigung-berlin" },
   { label: "Treppenhausreinigung", href: "/leistungen/treppenhausreinigung-berlin" },
-  { label: "Gebäudereinigung", href: "/leistungen/gebaeudereinigung-berlin" },
+  { label: "Gebäudereinigung", href: "/" },
 ];
 
 const processSteps = [

@@ -4,6 +4,7 @@ import { services } from "@/data/services";
 import { districts } from "@/data/districts";
 import { combos } from "@/data/combos";
 import { articles } from "@/data/articles";
+import { HOME_SERVICE_SLUG } from "@/lib/serviceHref";
 
 export const dynamic = "force-static";
 
@@ -31,7 +32,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  const servicePages: MetadataRoute.Sitemap = services.map((service) => ({
+  const servicePages: MetadataRoute.Sitemap = services
+    .filter((service) => service.slug !== HOME_SERVICE_SLUG)
+    .map((service) => ({
     url: url(`/leistungen/${service.slug}`),
     changeFrequency: "monthly",
     priority: 0.8,

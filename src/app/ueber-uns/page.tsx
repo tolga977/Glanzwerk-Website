@@ -115,7 +115,7 @@ const audienceGroups = [
     description:
       "Regelmäßige Pflege von Treppenhäusern, Eingängen, Allgemeinflächen und weiteren gemeinschaftlich genutzten Bereichen.",
     links: [
-      { label: "Gebäudereinigung", href: "/leistungen/gebaeudereinigung-berlin" },
+      { label: "Gebäudereinigung", href: "/" },
       { label: "Treppenhausreinigung", href: "/leistungen/treppenhausreinigung-berlin" },
     ],
   },

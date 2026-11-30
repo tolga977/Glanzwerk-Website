@@ -18,6 +18,7 @@ import { renderHighlightedH1 } from "@/lib/renderHeading";
 import Button from "@/components/ui/Button";
 import { ComboRelatedLinks } from "@/components/ui/RelatedLinkSections";
 import TeamContact from "@/components/ui/TeamContact";
+import { serviceHref } from "@/lib/serviceHref";
 
 /**
  * Eigenständiger, vollständiger Seiteninhalt für /leistungen/gebaeudereinigung-berlin/pankow.
@@ -39,7 +40,7 @@ const scopeCards = [
   {
     title: "Gebäudereinigung",
     description: "Regelmäßige und ergänzende Reinigung für gewerblich genutzte Immobilien.",
-    href: "/leistungen/gebaeudereinigung-berlin",
+    href: "/",
   },
   {
     title: "Büroreinigung",
@@ -212,7 +213,7 @@ export default function GebaeudereinigungPankowContent({
       <Breadcrumb
         items={[
           { label: "Leistungen", href: "/leistungen" },
-          { label: service.shortTitle, href: `/leistungen/${service.slug}` },
+          { label: service.shortTitle, href: serviceHref(service.slug) },
           { label: district.name },
         ]}
       />

@@ -125,7 +125,7 @@ const costFactors = [
 
 const supplementaryLinks = [
   { label: "Unterhaltsreinigung", href: "/leistungen/unterhaltsreinigung-berlin" },
-  { label: "Gebäudereinigung", href: "/leistungen/gebaeudereinigung-berlin" },
+  { label: "Gebäudereinigung", href: "/" },
   { label: "Glas- und Fensterreinigung", href: "/leistungen/glas-und-fensterreinigung-berlin" },
   { label: "Büroreinigung", href: "/leistungen/bueroreinigung-berlin" },
 ];

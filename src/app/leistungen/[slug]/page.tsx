@@ -24,7 +24,6 @@ import { buildMetadata } from "@/lib/metadata";
 import { serviceSchema } from "@/lib/schema";
 import { seoHeadings } from "@/data/seoHeadings";
 import { renderHighlightedH1, renderGlanzwerkHeading } from "@/lib/renderHeading";
-import GebaeudereinigungBerlinContent from "./GebaeudereinigungBerlinContent";
 import BueroreinigungBerlinContent from "./BueroreinigungBerlinContent";
 import PraxisreinigungBerlinContent from "./PraxisreinigungBerlinContent";
 import KanzleireinigungBerlinContent from "./KanzleireinigungBerlinContent";
@@ -36,10 +35,10 @@ import GlasUndFensterreinigungBerlinContent from "./GlasUndFensterreinigungBerli
 import GastronomiereinigungBerlinContent from "./GastronomiereinigungBerlinContent";
 import KitaUndSchulreinigungBerlinContent from "./KitaUndSchulreinigungBerlinContent";
 import FitnessstudioreinigungBerlinContent from "./FitnessstudioreinigungBerlinContent";
+import { HOME_SERVICE_SLUG } from "@/lib/serviceHref";
 
 /** Leistungsseiten mit eigenständigem, vom generischen Template abweichendem Seiteninhalt. */
 const customContentSlugs = {
-  "gebaeudereinigung-berlin": GebaeudereinigungBerlinContent,
   "bueroreinigung-berlin": BueroreinigungBerlinContent,
   "praxisreinigung-berlin": PraxisreinigungBerlinContent,
   "kanzleireinigung-berlin": KanzleireinigungBerlinContent,
@@ -103,7 +102,9 @@ const heroTrustBar = [
 ];
 
 export function generateStaticParams() {
-  return services.map((service) => ({ slug: service.slug }));
+  return services
+    .filter((service) => service.slug !== HOME_SERVICE_SLUG)
+    .map((service) => ({ slug: service.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

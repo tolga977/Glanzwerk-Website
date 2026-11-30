@@ -2,6 +2,7 @@ import { articles } from "@/data/articles";
 import { getCombosForDistrict, getCombosForService } from "@/data/combos";
 import { getDistrictBySlug } from "@/data/districts";
 import { getRelatedServices, getServiceBySlug } from "@/data/services";
+import { serviceHref } from "@/lib/serviceHref";
 
 export interface InternalLink {
   href: string;
@@ -43,7 +44,7 @@ export function serviceLinkGroups(serviceSlug: string): InternalLinkGroup[] {
   });
 
   const relatedServiceLinks = getRelatedServices(service).map((s) => ({
-    href: `/leistungen/${s.slug}`,
+    href: serviceHref(s.slug),
     label: s.shortTitle,
   }));
 

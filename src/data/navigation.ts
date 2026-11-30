@@ -1,4 +1,5 @@
 import { services } from "@/data/services";
+import { serviceHref } from "@/lib/serviceHref";
 
 export interface NavChild {
   label: string;
@@ -46,7 +47,7 @@ export const mainNav: NavItem[] = [
     href: "/leistungen",
     children: services.map((service) => ({
       label: service.shortTitle,
-      href: `/leistungen/${service.slug}`,
+      href: serviceHref(service.slug),
     })),
   },
   { label: "Testphase", href: "/3-monate-testen" },
@@ -57,7 +58,7 @@ export const mainNav: NavItem[] = [
 
 export const footerServiceLinks: NavChild[] = services.map((service) => ({
   label: service.shortTitle,
-  href: `/leistungen/${service.slug}`,
+  href: serviceHref(service.slug),
 }));
 
 export const footerLegalLinks: NavChild[] = [

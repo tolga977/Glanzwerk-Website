@@ -80,7 +80,7 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     // tatsächlichen Seiteninhalt (Leistungsraster mit allen 12 Leistungen)
     // entspricht, statt wie ein zweiter Auftritt derselben Einzelleistung zu
     // wirken.
-    metaTitle: "Glanzwerk Berlin – Gebäudereinigung, Büro- & Praxisreinigung",
+    metaTitle: "Gebäudereinigung Berlin | Fester Ansprechpartner, Antwort in 2 Std. | Glanzwerk",
     mainTopic: "Markenübersicht: Einstieg in alle zentralen Leistungen, Standorte und Vertrauenssignale",
     mostSimilarUrl: "/leistungen/gebaeudereinigung-berlin",
     differentiation:
@@ -97,8 +97,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
       "Reine Leistungsliste ohne Markenbotschaft; die Startseite ordnet Leistungen zusätzlich in den Gesamtauftritt ein.",
   },
   "/standorte": {
-    h1: "Gewerbliche Gebäudereinigung in allen Berliner Bezirken",
-    h1Highlight: "allen Berliner Bezirken",
+    h1: "Unsere Einsatzgebiete in allen zwölf Berliner Bezirken",
+    h1Highlight: "allen zwölf Berliner Bezirken",
     sectionHeadings: [],
     ctaHeading: "Angebot für Ihren Standort anfragen",
     mainTopic: "Navigatorische Übersicht aller 12 Bezirke",
@@ -116,8 +116,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     differentiation: "Behandelt das Vertragsmodell, nicht den fachlichen Leistungsumfang einer Reinigungsart.",
   },
   "/ueber-uns": {
-    h1: "Gebäudereinigung mit klaren Absprachen und direkter Kommunikation",
-    h1Highlight: "Gebäudereinigung",
+    h1: "Glanzwerk Reinigungsservice Berlin: klare Absprachen, direkte Kommunikation",
+    h1Highlight: "Glanzwerk Reinigungsservice Berlin",
     sectionHeadings: [
       "Eine Reinigungsfirma, die den betrieblichen Alltag versteht",
       "Sauberkeit entsteht durch Organisation, nicht durch Zufall",

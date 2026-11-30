@@ -246,7 +246,7 @@ export default function ReinigungsfirmaBerlinPage() {
           <p>
             Den größten Teil unserer Aufträge macht die laufende Pflege gewerblich genutzter Flächen
             aus. Die{" "}
-            <Link href="/leistungen/gebaeudereinigung-berlin" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
+            <Link href="/" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
               Gebäudereinigung
             </Link>{" "}
             bündelt mehrere Teilleistungen unter einem Vertrag, die{" "}

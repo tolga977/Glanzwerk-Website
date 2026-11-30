@@ -112,7 +112,7 @@ const supplementaryCards = [
     title: "Gebäudereinigung",
     description: "Für zusätzliche gemeinschaftlich oder gewerblich genutzte Gebäudebereiche.",
     linkLabel: "Mehr zur Gebäudereinigung",
-    href: "/leistungen/gebaeudereinigung-berlin",
+    href: "/",
   },
   {
     title: "Unterhaltsreinigung",

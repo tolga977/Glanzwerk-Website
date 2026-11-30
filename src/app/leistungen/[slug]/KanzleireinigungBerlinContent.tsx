@@ -712,7 +712,7 @@ export default function KanzleireinigungBerlinContent({
             Über-uns-Seite
           </Link>
           . Verwandte Leistungen:{" "}
-          <Link href="/leistungen/gebaeudereinigung-berlin" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
+          <Link href="/" className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500">
             Gebäudereinigung
           </Link>{" "}
           und{" "}

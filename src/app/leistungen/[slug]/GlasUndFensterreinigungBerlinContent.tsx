@@ -96,7 +96,7 @@ const frequencyItems = [
 ];
 
 const supplementaryLinks = [
-  { label: "Gebäudereinigung", href: "/leistungen/gebaeudereinigung-berlin" },
+  { label: "Gebäudereinigung", href: "/" },
   { label: "Büroreinigung", href: "/leistungen/bueroreinigung-berlin" },
   { label: "Praxisreinigung", href: "/leistungen/praxisreinigung-berlin" },
   { label: "Grundreinigung", href: "/leistungen/grundreinigung-berlin" },

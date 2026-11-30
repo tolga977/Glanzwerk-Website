@@ -18,6 +18,7 @@ import { renderHighlightedH1 } from "@/lib/renderHeading";
 import Button from "@/components/ui/Button";
 import { ComboRelatedLinks } from "@/components/ui/RelatedLinkSections";
 import TeamContact from "@/components/ui/TeamContact";
+import { serviceHref } from "@/lib/serviceHref";
 
 /**
  * Eigenständiger, vollständiger Seiteninhalt für /leistungen/gebaeudereinigung-berlin/mitte.
@@ -39,7 +40,7 @@ const scopeCards = [
     title: "Gebäudereinigung",
     description: "Regelmäßige und ergänzende Reinigungsarbeiten für gewerblich genutzte Immobilien.",
     linkLabel: "Mehr zur Gebäudereinigung",
-    href: "/leistungen/gebaeudereinigung-berlin",
+    href: "/",
   },
   {
     title: "Büroreinigung",
@@ -202,7 +203,7 @@ export default function GebaeudereinigungMitteContent({
       <Breadcrumb
         items={[
           { label: "Leistungen", href: "/leistungen" },
-          { label: service.shortTitle, href: `/leistungen/${service.slug}` },
+          { label: service.shortTitle, href: serviceHref(service.slug) },
           { label: district.name },
         ]}
       />

@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Service } from "@/data/services";
 import ServiceIcon from "@/components/ui/ServiceIcon";
 import { servicePhotos } from "@/data/servicePhotos";
+import { serviceHref } from "@/lib/serviceHref";
 
 interface ServiceCardProps {
   service: Service;
@@ -41,7 +42,7 @@ export default function ServiceCard({
 
   return (
     <Link
-      href={hrefOverride ?? `/leistungen/${service.slug}`}
+      href={hrefOverride ?? serviceHref(service.slug)}
       className={`lift press group relative flex h-full overflow-hidden rounded-card border border-line bg-white shadow-raise hover:border-brand-200 hover:shadow-float focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 ${
         compact ? "flex-col min-[360px]:flex-row sm:flex-col" : "flex-col"
       }`}

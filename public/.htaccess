@@ -20,6 +20,7 @@ RewriteCond %{HTTP:X-Forwarded-Proto} !=https
 RewriteCond %{REQUEST_URI} !^/\.well-known/
 RewriteRule ^(.*)$ https://www.glanzwerkberlin.de/$1 [R=301,L]
 
+RewriteRule ^leistungen/gebaeudereinigung-berlin/?$ / [R=301,L]
 RewriteRule ^leistungen/(glas|fenster)reinigung-berlin/?$ /leistungen/glas-und-fensterreinigung-berlin [R=301,L]
 RewriteRule ^leistungen/(glas|fenster)reinigung-berlin/([^/]+)/?$ /leistungen/glas-und-fensterreinigung-berlin/$2 [R=301,L]
 

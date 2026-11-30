@@ -96,7 +96,7 @@ const supplementaryLinks = [
   { label: "Glas- und Fensterreinigung", href: "/leistungen/glas-und-fensterreinigung-berlin" },
   { label: "Grundreinigung", href: "/leistungen/grundreinigung-berlin" },
   { label: "Büroreinigung", href: "/leistungen/bueroreinigung-berlin" },
-  { label: "Gebäudereinigung", href: "/leistungen/gebaeudereinigung-berlin" },
+  { label: "Gebäudereinigung", href: "/" },
   { label: "Unterhaltsreinigung", href: "/leistungen/unterhaltsreinigung-berlin" },
 ];
 
