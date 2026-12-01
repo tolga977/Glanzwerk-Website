@@ -57,8 +57,8 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     // Wunsch: die Überschrift trägt wieder das helle Markenblau. Kontrast
     // gemessen: brand-300 (#6fc4e2) auf der Hero-Kontrastführung ergibt
     // 5,29:1, also AA auch für Fließtextgrößen.
-    h1: "Gebäudereinigung Berlin",
-    h1Highlight: "Gebäudereinigung Berlin",
+    h1: "Ihre Gebäudereinigung für ganz Berlin",
+    h1Highlight: "Gebäudereinigung",
     sectionHeadings: [
       "Eine Gebäudereinigung muss vor allem zuverlässig funktionieren",
       "Reinigung passend zu Objekt, Nutzung und Besucheraufkommen",

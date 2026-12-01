@@ -44,9 +44,9 @@ export const serviceMidPhotos: Record<string, { src: string; alt: string; captio
     alt: "Glanzwerk-Mitarbeiter im Büro eines Kunden, im Hintergrund wischt ein Kollege den Boden",
   },
   "kanzleireinigung-berlin": {
-    src: "/images/leistungen/kanzleireinigung-berlin/mittelbereich.webp",
-    alt: "Reinigungskraft säubert Bildschirme an einem Büroarbeitsplatz",
-    caption: "Bildschirm, Tastatur und Ablage werden mitgereinigt, nicht nur der Boden darunter. Akten und Unterlagen auf dem Tisch bleiben dabei unangetastet.",
+    src: "/images/leistungen/kanzleireinigung-berlin/mitarbeiterin-schreibtisch.webp",
+    alt: "Glanzwerk-Mitarbeiterin wischt mit Mikrofasertuch und Sprühflasche eine Tischplatte",
+    caption: "Schreibtisch und Ablage werden mitgereinigt, nicht nur der Boden darunter. Akten und Unterlagen auf dem Tisch bleiben dabei unangetastet.",
   },
   "gastronomiereinigung-berlin": {
     src: "/images/leistungen/gastronomiereinigung-berlin/mittelbereich.webp",

@@ -11,7 +11,7 @@ import FadeIn from "@/components/ui/FadeIn";
 import GlassCard from "@/components/ui/GlassCard";
 import GlanzMark from "@/components/ui/GlanzMark";
 import ServiceTiles from "@/components/ui/ServiceTiles";
-import QuoteWizard from "@/components/forms/QuoteWizard";
+import HeroSkyline from "@/components/home/HeroSkyline";
 import HeroBrandStrip from "@/components/home/HeroBrandStrip";
 import MobileCTAStrip from "@/components/home/MobileCTAStrip";
 import MobileContactSection from "@/components/home/MobileContactSection";
@@ -33,7 +33,7 @@ import { districtPhotos } from "@/data/districtPhotos";
 import { articles } from "@/data/articles";
 import { clientLogos } from "@/data/clientLogos";
 import { innungMembership } from "@/data/memberships";
-import { heroStripItems } from "@/data/heroTrust";
+import { heroTrustItems } from "@/data/heroTrust";
 import { photos } from "@/data/photos";
 import { siteConfig } from "@/data/site";
 import { buildMetadata } from "@/lib/metadata";
@@ -43,29 +43,11 @@ import { seoHeadings } from "@/data/seoHeadings";
 
 const heading = seoHeadings["/"];
 
-/*
- * Zeilenfall der Hero-Überschrift.
- *
- * Die Entwurfsvorlage setzt das Ortswort auf eine eigene Zeile und färbt es
- * im Markenblau — bei „Gebäudereinigung Berlin" also „Gebäudereinigung" /
- * „Berlin". Statt diesen Umbruch als zwei feste Zeichenketten ins Markup zu
- * schreiben, wird er aus der bestehenden H1 abgeleitet: alles bis zum letzten
- * Wort trägt die erste Zeile, das letzte Wort die zweite.
- *
- * Damit ändert sich am SEO-relevanten Text kein Zeichen — Inhalt, Wortlaut
- * und Reihenfolge kommen unverändert aus `seoHeadings`. Und wenn die H1
- * dort einmal anders lautet, fällt der Umbruch weiterhin an der richtigen
- * Stelle statt auf ein hartkodiertes „Berlin" zu zeigen.
- *
- * `h1Highlight` aus `seoHeadings` wird hier absichtlich nicht verwendet: für
- * die Startseite deckt es die gesamte H1 ab, was in der vorherigen dunklen
- * Fassung eine vollständig hellblaue Überschrift ergab. Auf der hellen Bühne
- * ist der Akzent auf das letzte Wort begrenzt. Das Feld bleibt unverändert
- * und wird von den übrigen Seiten weiter genutzt.
- */
-const h1Words = heading.h1.trim().split(/\s+/);
-const h1Accent = h1Words[h1Words.length - 1];
-const h1Lead = h1Words.slice(0, -1).join(" ");
+const heroBarItems = [
+  heroTrustItems.find((item) => item.label.startsWith("Antwort")),
+  heroTrustItems.find((item) => item.label === "3 Monate flexibel testen"),
+  heroTrustItems.find((item) => item.label === "5 Mio. € Betriebshaftpflicht"),
+].filter((item) => item !== undefined);
 
 export const metadata: Metadata = {
   ...buildMetadata({
@@ -539,86 +521,68 @@ export default async function HomePage() {
         hinter die Kopfzeile. Der Innenabstand oben gibt denselben Betrag an
         den Inhalt zurück.
       */}
-      <section data-hero-stage className="bg-white pb-5 lg:pb-6">
-        {/*
-          ── Hero nach dem Vorbild GRG, Runde 2 (28.10.2026) ───────────────
-          Weiße Kopfzeile, darunter ein durchgezogenes Foto über die volle
-          Breite, ohne Farbschleier. Auf Wunsch des Betreibers ist das Band
-          nach unten LÄNGER (Fensterhöhe abzüglich Kopf und Beleg-Zeile) und
-          das Formular steht wieder als Karte mit „Schritt 1 von 4" — ab `lg`
-          rechts unten im Band, auf dem Handy unter dem Text. Sichtbar im
-          ersten Bildschirm, ohne dass der Mitarbeiter verdeckt wird: Sein Kopf
-          steht oberhalb der Karte.
-        */}
-        <div className="relative isolate flex min-h-[clamp(19rem,44svh,26rem)] flex-col overflow-hidden bg-gradient-to-br from-brand-900 via-brand-900 to-brand-950 text-white sm:min-h-[clamp(28rem,calc(100svh-14rem),46rem)]">
-          {/* Hero ohne Foto (31.10.2026): ruhiger Markenverlauf. Die Fotos folgen mit der Bildrunde. */}
-          <div className="container-page relative flex flex-1 flex-col gap-6 py-7 sm:py-10 lg:grid lg:grid-cols-[minmax(0,1fr)_25rem] lg:items-center lg:gap-10">
-            <div className="flex flex-col items-center justify-center text-center">
-              <div className="mb-3 rounded-control bg-black/45 backdrop-blur-sm sm:mb-4">
-                <GoogleRating data={googleRating} variant="badge" />
-              </div>
+      <section
+        data-hero-stage
+        className="relative isolate overflow-hidden bg-gradient-to-b from-white via-[#f5f9ff] to-[#eaf2fd]"
+      >
+        <HeroSkyline className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-[52%] w-full text-brand-100/70 lg:h-[62%]" />
+        <div className="container-page relative grid lg:min-h-[clamp(32rem,calc(100svh-9.5rem),46rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-6">
+          <div className="relative z-10 flex flex-col justify-center pb-6 pt-10 sm:pt-14 lg:pb-32 lg:pt-10">
+            <p className="inline-flex w-fit items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-brand-900 shadow-raise">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="shrink-0 text-brand-500">
+                <path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+                <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" strokeWidth="1.8" />
+              </svg>
+              In allen zwölf Bezirken
+            </p>
 
-              <h1 className="font-display display-xl text-balance text-[1.75rem] font-extrabold uppercase leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-4xl xl:text-5xl">
-                {h1Lead && `${h1Lead} `}
-                <span className="block">{h1Accent}</span>
-              </h1>
+            <h1 className="mt-6 font-display text-[2.5rem] font-extrabold leading-[1.04] tracking-tight text-brand-900 [hyphens:manual] sm:text-6xl xl:text-[4rem]">
+              {heading.h1.replace("Gebäudereinigung", "Gebäude\u00ADreinigung")}
+            </h1>
 
-              <p className="mt-3 max-w-2xl text-base font-medium leading-snug text-white sm:mt-4 sm:text-xl lg:text-2xl">
-                Gebäudereinigung für Büros, Praxen und Gewerbe in allen zwölf Berliner Bezirken.
-              </p>
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-soft sm:text-xl">
+              Von Spandau bis Marzahn: ein Ansprechpartner für Ihr Objekt.
+            </p>
 
-              <p className="mt-3 flex flex-wrap items-center justify-center gap-x-8 text-sm text-white">
-                <Link
-                  href="/preisrechner"
-                  className="inline-flex min-h-11 items-center gap-1.5 font-semibold underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                >
-                  Preis berechnen
-                  {arrowIcon}
-                </Link>
-                <a
-                  href={siteConfig.phoneHref}
-                  className="inline-flex min-h-11 items-center gap-2 font-semibold underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                >
-                  {phoneIcon}
-                  {siteConfig.phone}
-                </a>
-              </p>
-            </div>
-
-            <div className="w-full max-w-md self-center text-left lg:max-w-none">
-              <QuoteWizard />
-            </div>
-          </div>
-        </div>
-
-        <div className="container-page">
-          <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-4 lg:mt-9 lg:grid-cols-4 lg:gap-x-0">
-            {heroStripItems.map((item, index) => (
-              <li
-                key={item.label}
-                className={`flex items-start gap-2.5 lg:px-5 ${
-                  index === 0 ? "lg:pl-0" : "lg:border-l lg:border-line"
-                }`}
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+              <Link
+                href="/kontakt"
+                className="group shine-sweep inline-flex min-h-14 items-center justify-center gap-3 rounded-control bg-brand-500 px-7 text-base font-semibold text-white shadow-float transition-colors duration-200 hover:bg-brand-600 hover:shadow-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-900 sm:text-lg"
               >
-                <svg
-                  width="19"
-                  height="19"
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                  className="mt-px shrink-0 text-brand-500"
-                >
+                Angebot erhalten
+                {arrowIcon}
+              </Link>
+              <a
+                href={siteConfig.phoneHref}
+                className="inline-flex min-h-14 items-center justify-center gap-2.5 rounded-control border border-line bg-white px-7 text-base font-semibold text-brand-900 transition-colors duration-200 hover:border-brand-500 hover:text-brand-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-900 sm:text-lg"
+              >
+                {phoneIcon}
+                {siteConfig.phone}
+              </a>
+            </div>
+
+            <GoogleRating data={googleRating} variant="inline" className="mt-7" />
+          </div>
+
+          <div className="relative flex items-end justify-center lg:static">
+            <Image
+              src="/images/startseite/hero-team-freigestellt.webp"
+              alt="Drei Mitarbeitende von Glanzwerk Reinigungsservice Berlin in weißen Firmen-T-Shirts mit verschränkten Armen"
+              width={1400}
+              height={1267}
+              priority
+              sizes="(min-width: 1024px) 55vw, 100vw"
+              className="h-auto w-full max-w-[38rem] lg:absolute lg:bottom-0 lg:right-0 lg:w-[54%] lg:max-w-[52rem]"
+            />
+          </div>
+
+          <ul className="relative z-20 -mt-8 mb-8 grid gap-4 rounded-panel bg-white px-6 py-5 shadow-deep ring-1 ring-line sm:grid-cols-3 sm:gap-6 lg:absolute lg:bottom-8 lg:left-8 lg:mb-0 lg:mt-0 lg:flex lg:w-auto lg:gap-8 lg:px-7">
+            {heroBarItems.map((item) => (
+              <li key={item.label} className="flex items-center gap-3">
+                <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" className="shrink-0 text-brand-500">
                   {item.icon}
                 </svg>
-                <span className="min-w-0">
-                  <span className="block text-[0.8125rem] font-medium leading-tight text-brand-900">
-                    {item.label}
-                  </span>
-                  {item.detail && (
-                    <span className="mt-0.5 block text-xs leading-tight text-ink-muted">
-                      {item.detail}
-                    </span>
-                  )}
-                </span>
+                <span className="text-[0.9375rem] font-semibold leading-tight text-brand-900">{item.label}</span>
               </li>
             ))}
           </ul>

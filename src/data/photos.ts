@@ -50,6 +50,10 @@ export const photos = {
     src: "/images/team/inhaber-schreibtisch.webp",
     alt: "Tolga Doguc, Inhaber von Glanzwerk, am Schreibtisch mit Laptop",
   },
+  employeeAtDesk: {
+    src: "/images/team/mitarbeiterin-tisch.webp",
+    alt: "Mitarbeiterin von Glanzwerk im schwarzen Firmen-T-Shirt reinigt lächelnd einen Glastisch",
+  },
   routineCleaningTeam: {
     src: pexels("9462109/pexels-photo-9462109.jpeg"),
     alt: "Reinigungskraft staubt ein Regal in einem gepflegten Raum ab",
@@ -68,20 +72,20 @@ export const photos = {
     alt: "Glanzwerk-Mitarbeiter mit verschränkten Armen in einem Büro, im Hintergrund reinigt ein Kollege den Boden",
   },
   processRequest: {
-    src: "/images/startseite/prozess-01-anfrage-inhaber.webp",
-    alt: "Inhaber Tolga Doguc liest am Laptop eine Anfrage auf seinem Smartphone",
+    src: "/images/startseite/prozess-01-anfrage.webp",
+    alt: "Mann telefoniert in einem hellen Büro, daneben Symbole für Anfrage, Telefon, E-Mail und Nachricht",
   },
   processRequirements: {
     src: "/images/startseite/prozess-02-anforderungen.webp",
     alt: "Mitarbeiter mit Tablet bespricht mit einer Kundin in einem Büro die zu reinigenden Flächen",
   },
   processOffer: {
-    src: "/images/startseite/prozess-03-angebot-inhaber.webp",
-    alt: "Inhaber Tolga Doguc am Laptop, an dem er das Angebot erstellt",
+    src: "/images/startseite/prozess-03-angebot.webp",
+    alt: "Zwei Personen besprechen ein Reinigungsangebot auf einem Tablet",
   },
   processCleaning: {
-    src: "/images/startseite/prozess-04-reinigung-team.webp",
-    alt: "Glanzwerk-Mitarbeiter reinigt mit einem Mikrofasertuch die Armatur eines Waschbeckens",
+    src: "/images/startseite/prozess-04-reinigung.webp",
+    alt: "Reinigungskraft wischt in Arbeitskleidung einen Schreibtisch, im Hintergrund reinigt ein Kollege den Boden mit einer Maschine",
   },
   medicalPracticeInterior: {
     src: pexels("6812461/pexels-photo-6812461.jpeg"),
