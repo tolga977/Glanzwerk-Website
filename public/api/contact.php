@@ -131,6 +131,11 @@ function rateLimitAllows(string $ip): array
     if (!is_dir($directory) && !@mkdir($directory, 0700) && !is_dir($directory)) {
         return [true, 0];
     }
+    foreach (glob($directory . '/*') ?: [] as $stale) {
+        if (is_file($stale) && filemtime($stale) < time() - 2 * RATE_WINDOW_SECONDS) {
+            @unlink($stale);
+        }
+    }
     $handle = @fopen($directory . '/' . hash('sha256', $ip), 'c+');
     if ($handle === false) {
         return [true, 0];

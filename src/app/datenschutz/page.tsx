@@ -40,28 +40,22 @@ export default function DatenschutzPage() {
             2. Hosting und technische Bereitstellung
           </h2>
           <p className="mt-2">
-            Diese Website wird technisch über die Plattform des
-            Hosting-Anbieters Vercel Inc. bereitgestellt. Beim Aufruf einer
-            Seite verarbeitet Vercel im Rahmen der Bereitstellung automatisch
-            technische Verbindungsdaten, insbesondere IP-Adresse, Datum und
-            Uhrzeit des Zugriffs, die aufgerufene Seite sowie technische
-            Browser- und Requestinformationen. Diese Verarbeitung dient
-            ausschließlich der sicheren, stabilen und performanten Auslieferung
-            der Website und erfolgt unabhängig von unserem eigenen
-            Anwendungscode.
+            Diese Website liegt auf einem Webserver der netcup GmbH,
+            Daimlerstraße 25, 76185 Karlsruhe, in einem Rechenzentrum in
+            Nürnberg. Beim Aufruf einer Seite verarbeitet der Server
+            automatisch technische Verbindungsdaten, insbesondere
+            IP-Adresse, Datum und Uhrzeit des Zugriffs, die aufgerufene
+            Seite, die zuvor besuchte Seite sowie Browser- und
+            Betriebssystemangaben. Diese Daten landen in Server-Logdateien
+            und dienen ausschließlich der sicheren und stabilen Auslieferung
+            der Website sowie der Abwehr von Angriffen.
           </p>
           <p className="mt-2">
             Rechtsgrundlage ist unser berechtigtes Interesse an einer
             funktionsfähigen und sicheren Website (Art. 6 Abs. 1 lit. f
-            DSGVO).
-          </p>
-          <p className="mt-2">
-            Vercel Inc. hat ihren Sitz in den USA. Nach den öffentlich
-            zugänglichen Angaben von Vercel kann die Verarbeitung auch
-            außerhalb der Europäischen Union, unter anderem in den USA,
-            stattfinden. Für eine solche Übermittlung in Drittländer gibt
-            Vercel den Einsatz anerkannter Transfermechanismen an, unter
-            anderem Standardvertragsklauseln der Europäischen Kommission.
+            DSGVO). netcup verarbeitet diese Daten als unser
+            Auftragsverarbeiter nach Art. 28 DSGVO innerhalb der
+            Europäischen Union.
           </p>
 
           <h2 className="mt-8 text-lg font-semibold text-brand-900">
@@ -77,6 +71,13 @@ export default function DatenschutzPage() {
             haben, zur internen Zuordnung, sowie ein für Sie nicht sichtbares
             Feld, das ausschließlich der Erkennung automatisierter
             Absendungen dient.
+          </p>
+          <p className="mt-2">
+            Zum Schutz vor massenhaften Absendungen speichert unser Server
+            beim Absenden einen Hashwert Ihrer IP-Adresse zusammen mit dem
+            Zeitpunkt. Daraus ergibt sich, ob von derselben Adresse in den
+            letzten zehn Minuten mehr als sechs Anfragen kamen. Nach
+            spätestens zwanzig Minuten wird dieser Eintrag gelöscht.
           </p>
           <p className="mt-2">
             Diese Angaben verwenden wir ausschließlich zur Bearbeitung und
@@ -174,18 +175,18 @@ export default function DatenschutzPage() {
             7. Google-Bewertungen auf dieser Website
           </h2>
           <p className="mt-2">
-            Wir zeigen auf dieser Website Bewertungsdaten aus unserem
-            Google-Unternehmensprofil an (Sternebewertung, Anzahl sowie
-            Texte einzelner Rezensionen). Diese Daten rufen wir serverseitig
-            über die Google Places API ab; Ihr Browser stellt dafür keine
-            eigene Verbindung zu Google her und lädt kein
+            Wir zeigen auf dieser Website die Sternebewertung und die Anzahl
+            der Rezensionen aus unserem Google-Unternehmensprofil an. Diese
+            Angaben übernehmen wir beim Erstellen der Website, entweder von
+            Hand oder über die Google Places API. Ihr Browser stellt dafür
+            keine eigene Verbindung zu Google her und lädt kein
             Google-Bewertungs-Widget. Die Anzeige besteht aus gewöhnlichem,
             von uns selbst erzeugtem HTML.
           </p>
           <p className="mt-2">
-            Beim serverseitigen Abruf erhält Google technische Informationen
-            der Serveranfrage; Ihre eigene IP-Adresse wird dabei nach unserem
-            aktuellen technischen Aufbau nicht an Google übermittelt.
+            Beim Abruf über die Google Places API erhält Google nur
+            technische Informationen unserer eigenen Anfrage; Ihre
+            IP-Adresse wird dabei nicht an Google übermittelt.
             Externe Links zu unserem Google-Unternehmensprofil öffnen erst
             nach Ihrem Klick eine neue Seite bei Google; beim bloßen Anzeigen
             dieser Website werden dadurch keine Daten übertragen.
@@ -266,14 +267,10 @@ export default function DatenschutzPage() {
             11. Bilder und Videos
           </h2>
           <p className="mt-2">
-            Videos auf dieser Website liegen als Dateien im Projekt und
-            werden von unserem eigenen Server ausgeliefert. Fotografien
-            binden wir über eine serverseitige Bildoptimierung ein, die die
-            Bilder verarbeitet und über unsere eigene Domain ausliefert;
-            auch hierfür stellt Ihr Browser keine eigene Verbindung zur
-            ursprünglichen Bildquelle her. Profilbilder aus
-            Google-Rezensionen (siehe Abschnitt 7) werden auf dieselbe Weise
-            über unsere eigene Domain ausgeliefert.
+            Alle Bilder und Videos auf dieser Website liegen als Dateien auf
+            unserem eigenen Server und werden von dort ausgeliefert. Ihr
+            Browser stellt dafür keine Verbindung zu Bilddatenbanken oder
+            anderen fremden Servern her.
           </p>
 
           <h2 className="mt-8 text-lg font-semibold text-brand-900">
