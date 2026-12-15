@@ -26,6 +26,12 @@ RewriteRule ^reinigungsfirma-berlin/?$ / [R=301,L]
 RewriteRule ^leistungen/(glas|fenster)reinigung-berlin/?$ /leistungen/glas-und-fensterreinigung-berlin [R=301,L]
 RewriteRule ^leistungen/(glas|fenster)reinigung-berlin/([^/]+)/?$ /leistungen/glas-und-fensterreinigung-berlin/$2 [R=301,L]
 
+RewriteRule ^(bueroreinigung|praxisreinigung|kita-und-schulreinigung|grundreinigung|unterhaltsreinigung|treppenhausreinigung|glas-und-fensterreinigung|gastronomiereinigung)/?$ /leistungen/$1-berlin [R=301,L]
+RewriteRule ^gebaeudereinigung-berlin-mitte/?$ /standorte/mitte [R=301,L]
+RewriteRule ^gebaeudereinigung-charlottenburg/?$ /standorte/charlottenburg-wilmersdorf [R=301,L]
+RewriteRule ^gebaeudereinigung-berlin-pankow/?$ /standorte/pankow [R=301,L]
+RewriteRule ^vorlage-standortseite-gebaeudereinigung(-[0-9]+)?/?$ /standorte [R=301,L]
+
 RewriteRule ^_privat(/|$) - [F,L]
 RewriteRule ^api/contact$ api/contact.php [L]
 
