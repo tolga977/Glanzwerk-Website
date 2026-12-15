@@ -5,33 +5,25 @@
  * Vollständige Quellenliste: docs/IMAGES.md.
  */
 
-function unsplash(id: string) {
-  return `https://images.unsplash.com/${id}?auto=format&fit=crop&q=80`;
-}
-
-function pexels(path: string) {
-  return `https://images.pexels.com/photos/${path}?auto=compress&cs=tinysrgb&w=1600`;
-}
-
 export const photos = {
   heroCleaningTeam: {
-    src: unsplash("photo-1696592877184-ae59bf25fdd4"),
+    src: "/images/stock/fassadenreinigung-hebebuehne.webp",
     alt: "Zwei Fensterreiniger mit Schutzausrüstung auf einer Hebebühne reinigen die Glasfassade eines Bürogebäudes",
   },
   windowCleaning: {
-    src: unsplash("photo-1746905205773-3ea50c8cd808"),
+    src: "/images/stock/fensterreinigung-abzieher.webp",
     alt: "Fensterreiniger säubert eine Glasscheibe mit dem Abzieher",
   },
   buildingFacade: {
-    src: unsplash("photo-1540762693098-50320eb8a752"),
+    src: "/images/stock/glasfassade-gewerbegebaeude.webp",
     alt: "Moderne Vorhangfassade eines Gewerbegebäudes",
   },
   gymInterior: {
-    src: unsplash("photo-1761971974992-6df33df97c3a"),
+    src: "/images/stock/fitnessstudio.webp",
     alt: "Modernes Fitnessstudio mit Laufbändern und Trainingsgeräten",
   },
   carShowroom: {
-    src: unsplash("photo-1777175013302-eaf4b3ef785a"),
+    src: "/images/stock/autohaus-ausstellungsraum.webp",
     alt: "Autohaus-Ausstellungsraum mit mehreren Fahrzeugen",
   },
   cleaningEquipment: {
@@ -55,7 +47,7 @@ export const photos = {
     alt: "Mitarbeiterin von Glanzwerk im schwarzen Firmen-T-Shirt reinigt lächelnd einen Glastisch",
   },
   routineCleaningTeam: {
-    src: pexels("9462109/pexels-photo-9462109.jpeg"),
+    src: "/images/stock/unterhaltsreinigung-regal.webp",
     alt: "Reinigungskraft staubt ein Regal in einem gepflegten Raum ab",
   },
   /**
@@ -88,19 +80,19 @@ export const photos = {
     alt: "Reinigungskraft wischt in Arbeitskleidung einen Schreibtisch, im Hintergrund reinigt ein Kollege den Boden mit einer Maschine",
   },
   medicalPracticeInterior: {
-    src: pexels("6812461/pexels-photo-6812461.jpeg"),
+    src: "/images/stock/arztpraxis-behandlungszimmer.webp",
     alt: "Modernes, helles Behandlungszimmer einer Arztpraxis",
   },
   kitaInterior: {
-    src: pexels("8535620/pexels-photo-8535620.jpeg"),
+    src: "/images/stock/kita-gruppenraum.webp",
     alt: "Helles, freundliches Gruppenzimmer einer Kita mit bunter Wandgestaltung",
   },
   lawOfficeReception: {
-    src: pexels("36631639/pexels-photo-36631639.jpeg"),
+    src: "/images/stock/kanzlei-empfang.webp",
     alt: "Elegante, moderne Empfangsfläche einer Kanzlei",
   },
   brightStaircase: {
-    src: pexels("6345073/pexels-photo-6345073.jpeg"),
+    src: "/images/stock/treppenhaus-hell.webp",
     alt: "Helles, gepflegtes Treppenhaus mit Holzgeländer und Pflanze",
   },
 } as const;

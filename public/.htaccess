@@ -56,7 +56,7 @@ Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" "expr=%{HTTP_HOST} =~ /glanzwerkberlin\.de$/"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), interest-cohort=()"
 Header always set X-Frame-Options "SAMEORIGIN"
-Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://images.pexels.com https://lh3.googleusercontent.com; font-src 'self' data:; connect-src 'self'; frame-src https://www.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://lh3.googleusercontent.com; font-src 'self' data:; connect-src 'self'; frame-src https://www.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
 Header always set X-Robots-Tag "noindex, nofollow" "expr=%{HTTP_HOST} !~ /glanzwerkberlin\.de$/"
 Header unset X-Powered-By
 
