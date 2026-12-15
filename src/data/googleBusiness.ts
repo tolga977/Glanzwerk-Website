@@ -44,8 +44,8 @@ export const googleBusiness = {
    */
   fallback: {
     rating: 5,
-    count: 7,
-    checkedOn: "2026-07-29",
+    count: 11,
+    checkedOn: "2026-12-15",
   },
 
   /**
