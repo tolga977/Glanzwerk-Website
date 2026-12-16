@@ -26,6 +26,26 @@ interface Props {
   params: Promise<{ slug: string; bezirk: string }>;
 }
 
+type HeadingRole = "vorOrt" | "scope" | "process" | "price" | "objekte" | "mehr" | "alle";
+
+const HEADING_PATTERNS: [Exclude<HeadingRole, "vorOrt">, RegExp][] = [
+  ["alle", /^Alle Leistungen in /],
+  ["mehr", /^Mehr zur /],
+  ["scope", /^Leistungsumfang/],
+  ["objekte", /^(Für welche|Passende Objekte)/],
+  ["process", /^So /],
+  ["price", /^Wovon /],
+];
+
+function assignHeadingRoles(headings: string[]): Partial<Record<HeadingRole, string>> {
+  const roles: Partial<Record<HeadingRole, string>> = {};
+  for (const text of headings) {
+    const role = HEADING_PATTERNS.find(([, pattern]) => pattern.test(text))?.[0] ?? "vorOrt";
+    roles[role] ??= text;
+  }
+  return roles;
+}
+
 export function generateStaticParams() {
   return combos.map((combo) => ({ slug: combo.serviceSlug, bezirk: combo.districtSlug }));
 }
@@ -61,17 +81,17 @@ export default async function ServiceDistrictPage({ params }: Props) {
   if (!heading) notFound();
   const googleRating = await getGoogleRating();
 
-  let headingIdx = 0;
+  const roles = assignHeadingRoles(heading.sectionHeadings);
   const hasLocalAngle = Boolean(combo.localAngle && combo.localAngle.length > 0);
-  const vorOrtHeading = hasLocalAngle ? heading.sectionHeadings[headingIdx++] ?? `Vor Ort in ${district.name}` : undefined;
-  const scopeHeading = combo.scopeBullets ? heading.sectionHeadings[headingIdx++] ?? `Was die ${service.shortTitle} umfasst` : undefined;
-  const processHeading = combo.processText ? heading.sectionHeadings[headingIdx++] ?? "So läuft die Reinigung ab" : undefined;
-  const priceHeading = combo.priceFactorsText ? heading.sectionHeadings[headingIdx++] ?? "Wovon der Preis abhängt" : undefined;
+  const vorOrtHeading = hasLocalAngle ? roles.vorOrt ?? `${service.shortTitle} vor Ort in ${district.name}` : undefined;
+  const scopeHeading = combo.scopeBullets ? roles.scope ?? `Was die ${service.shortTitle} in ${district.name} umfasst` : undefined;
+  const processHeading = combo.processText ? roles.process ?? `So starten Sie in ${district.name}` : undefined;
+  const priceHeading = combo.priceFactorsText ? roles.price ?? `Wovon der Preis in ${district.name} abhängt` : undefined;
   const passendeObjekteHeading = hasLocalAngle
-    ? heading.sectionHeadings[headingIdx++] ?? `Für welche Objekte in ${district.name}`
+    ? roles.objekte ?? `Passende Objekte in ${district.name}`
     : undefined;
-  const mehrZurLeistungHeading = heading.sectionHeadings[headingIdx++] ?? `${service.shortTitle} in ganz Berlin`;
-  const alleLeistungenHeading = heading.sectionHeadings[headingIdx++] ?? `Alle Reinigungsleistungen in ${district.name}`;
+  const mehrZurLeistungHeading = roles.mehr ?? `Mehr zur ${service.shortTitle} im gesamten Berliner Stadtgebiet`;
+  const alleLeistungenHeading = roles.alle ?? `Alle Leistungen in ${district.name} im Überblick`;
 
   const neighborCombos = getNeighborDistricts(district)
     .map((neighbor) => ({
@@ -131,7 +151,7 @@ export default async function ServiceDistrictPage({ params }: Props) {
             Typische Aufgabe: {service.tasks[0]}
           </li>
           <li className="rounded-card border border-line bg-white p-5 text-sm font-medium text-brand-900 shadow-raise">
-            Passend für: {district.audiences[0]}
+            Passend für: {service.audiences[0]}
           </li>
         </FadeIn>
 

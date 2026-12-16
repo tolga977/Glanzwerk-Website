@@ -6,9 +6,8 @@
 
 - [Startseite](https://www.glanzwerkberlin.de/): Überblick über Leistungen, Einsatzgebiet und Preisschätzung
 - [Über uns](https://www.glanzwerkberlin.de/ueber-uns): Arbeitsweise, fester Ansprechpartner, Nachbesserungs-Versprechen
-- [Bewertungen](https://www.glanzwerkberlin.de/bewertungen): Echte Google-Bewertungen, live eingebunden
+- [Bewertungen](https://www.glanzwerkberlin.de/bewertungen): Sternebewertung und Anzahl der Google-Rezensionen, von Hand aus dem Google-Unternehmensprofil übernommen
 - [3 Monate Testphase](https://www.glanzwerkberlin.de/3-monate-testen): Unverbindlicher Einstieg ohne automatische Vertragsverlängerung
-- [Umwelt & Verantwortung](https://www.glanzwerkberlin.de/umwelt-verantwortung): Ökologische Reinigungsmittel und Arbeitsweise
 - [Kontakt](https://www.glanzwerkberlin.de/kontakt)
 - [Preisrechner](https://www.glanzwerkberlin.de/preisrechner): Unverbindliche Richtpreis-Schätzung
 
@@ -29,11 +28,34 @@
 
 ## Einsatzgebiet
 
-Alle 12 Berliner Bezirke: [Übersicht](https://www.glanzwerkberlin.de/standorte) — Mitte, Friedrichshain-Kreuzberg, Pankow, Charlottenburg-Wilmersdorf, Spandau, Steglitz-Zehlendorf, Tempelhof-Schöneberg, Neukölln, Treptow-Köpenick, Marzahn-Hellersdorf, Lichtenberg, Reinickendorf. Umland (z. B. Potsdam, Schönefeld) auf Anfrage.
+Alle 12 Berliner Bezirke, [Übersicht](https://www.glanzwerkberlin.de/standorte). Umland (z. B. Potsdam, Schönefeld) auf Anfrage.
+
+- [Gebäudereinigung Mitte](https://www.glanzwerkberlin.de/standorte/mitte)
+- [Gebäudereinigung Friedrichshain-Kreuzberg](https://www.glanzwerkberlin.de/standorte/friedrichshain-kreuzberg)
+- [Gebäudereinigung Pankow](https://www.glanzwerkberlin.de/standorte/pankow)
+- [Gebäudereinigung Charlottenburg-Wilmersdorf](https://www.glanzwerkberlin.de/standorte/charlottenburg-wilmersdorf)
+- [Gebäudereinigung Spandau](https://www.glanzwerkberlin.de/standorte/spandau)
+- [Gebäudereinigung Steglitz-Zehlendorf](https://www.glanzwerkberlin.de/standorte/steglitz-zehlendorf)
+- [Gebäudereinigung Tempelhof-Schöneberg](https://www.glanzwerkberlin.de/standorte/tempelhof-schoeneberg)
+- [Gebäudereinigung Neukölln](https://www.glanzwerkberlin.de/standorte/neukoelln)
+- [Gebäudereinigung Treptow-Köpenick](https://www.glanzwerkberlin.de/standorte/treptow-koepenick)
+- [Gebäudereinigung Marzahn-Hellersdorf](https://www.glanzwerkberlin.de/standorte/marzahn-hellersdorf)
+- [Gebäudereinigung Lichtenberg](https://www.glanzwerkberlin.de/standorte/lichtenberg)
+- [Gebäudereinigung Reinickendorf](https://www.glanzwerkberlin.de/standorte/reinickendorf)
 
 ## Wissen
 
 - [Wissen-Übersicht](https://www.glanzwerkberlin.de/wissen): Ratgeberartikel rund um Gebäudereinigung, Kosten und Reinigungsintervalle
+- [Was kostet eine Gebäudereinigung in Berlin?](https://www.glanzwerkberlin.de/wissen/was-kostet-gebaeudereinigung)
+- [Wie oft sollte ein Büro in Berlin gereinigt werden?](https://www.glanzwerkberlin.de/wissen/wie-oft-buero-reinigen)
+- [Unterhaltsreinigung oder Grundreinigung: der Unterschied](https://www.glanzwerkberlin.de/wissen/unterhaltsreinigung-oder-grundreinigung)
+- [Reinigung in Berliner Arztpraxen](https://www.glanzwerkberlin.de/wissen/reinigung-arztpraxen)
+- [Glasreinigung: Fenster und Fassaden lange sauber halten](https://www.glanzwerkberlin.de/wissen/glasreinigung-tipps)
+- [Bürohygiene: einfache Maßnahmen](https://www.glanzwerkberlin.de/wissen/buerohygiene-massnahmen)
+- [Nachhaltige Gebäudereinigung: Reinigungsmittel und Arbeitsweise](https://www.glanzwerkberlin.de/wissen/nachhaltige-gebaeudereinigung)
+- [Reinigungsdienstleister auswählen](https://www.glanzwerkberlin.de/wissen/reinigungsdienstleister-auswaehlen)
+- [Objektbesichtigung vor der Gebäudereinigung vorbereiten](https://www.glanzwerkberlin.de/wissen/objektbesichtigung-vorbereiten)
+- [Farbcodierung bei Reinigungstüchern](https://www.glanzwerkberlin.de/wissen/farbcodierung-reinigungstuecher)
 
 ## Kontaktinformationen
 

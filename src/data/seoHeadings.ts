@@ -61,7 +61,7 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
     h1Highlight: "Gebäudereinigung",
     sectionHeadings: [
       "Eine Gebäudereinigung muss vor allem zuverlässig funktionieren",
-      "Reinigung passend zu Objekt, Nutzung und Besucheraufkommen",
+      "Reinigungsservice in Berlin, passend zu Objekt und Nutzung",
       "Keine pauschalen Versprechen, sondern nachvollziehbare Abläufe",
       "In vier Schritten zu einem passenden Reinigungsplan",
       "In allen zwölf Berliner Bezirken für Unternehmen im Einsatz",

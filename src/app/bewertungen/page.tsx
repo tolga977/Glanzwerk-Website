@@ -30,6 +30,12 @@ export default async function BewertungenPage() {
    * Gegenteil dessen, was er gerade gesehen hatte.
    */
   const googleRating = await getGoogleRating();
+  const checkedOnLabel = new Date(googleBusiness.fallback.checkedOn).toLocaleDateString("de-DE", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
 
   return (
     <>
@@ -56,8 +62,10 @@ export default async function BewertungenPage() {
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-ink-soft">
               Rückmeldungen unserer Kundinnen und Kunden sammeln wir dort, wo sie
-              nachprüfbar sind: im Google-Unternehmensprofil. Der Stand unten wird
-              automatisch aktualisiert.
+              nachprüfbar sind: im Google-Unternehmensprofil.{" "}
+              {googleRating.live
+                ? "Der Stand unten kommt direkt aus dem Profil."
+                : `Den Stand unten haben wir am ${checkedOnLabel} im Profil abgelesen.`}
             </p>
           </div>
           <BrandPhoto photo={photos.teamPortrait} priority className="shadow-deep" />

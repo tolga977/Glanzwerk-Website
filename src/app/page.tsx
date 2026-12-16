@@ -541,7 +541,9 @@ export default async function HomePage() {
             </h1>
 
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-soft sm:text-xl">
-              Von Spandau bis Marzahn: ein Ansprechpartner für Ihr Objekt.
+              Glanzwerk Reinigungsservice Berlin ist die Gebäudereinigung für
+              Unternehmen von Spandau bis Marzahn, mit festem Ansprechpartner für
+              jedes Objekt.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
