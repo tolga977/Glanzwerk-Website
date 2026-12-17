@@ -198,6 +198,7 @@ interface SectionProps {
      *   Motiv fällt der Kontrast ohne Vorwarnung unter AA.
      */
     tone?: "tint" | "carry";
+    priority?: boolean;
   };
   /**
    * Ecke des Wasserzeichens auf dunklen Flächen. Vorgabe "top-right" — der
@@ -370,6 +371,7 @@ export default function Section({
             aria-hidden="true"
             fill
             sizes="100vw"
+            priority={backdrop.priority}
             className={
               dark
                 ? `object-cover ${backdrop.imageClassName ?? ""}`

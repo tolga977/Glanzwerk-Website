@@ -112,6 +112,8 @@ export const combos: Combo[] = [
     districtSlug: "charlottenburg-wilmersdorf",
     intro:
       "Entlang des Kurfürstendamms und in den angrenzenden Altbaulagen teilen sich häufig mehrere kleinere Büros ein Gebäude – von der einzelnen Beratungsfirma bis zur Etage mit mehreren Mietparteien. Wir richten die Büroreinigung nach der jeweiligen Objektstruktur aus.",
+    metaDescription:
+      "Büroreinigung in Charlottenburg-Wilmersdorf: Glanzwerk reinigt Büros am Kurfürstendamm, auch in Altbauten mit mehreren Mietparteien. Jetzt Angebot anfragen.",
     localAngle: [
       "Entlang des Kurfürstendamms und in den Altbaulagen dahinter teilen sich häufig mehrere kleinere Büros ein Gebäude. Das unterscheidet sich von der einzelnen Kanzleietage: hier braucht es oft eine Abstimmung über das ganze Haus statt über eine einzelne Praxis oder Kanzlei.",
       "Wir richten die Büroreinigung deshalb nach der jeweiligen Objektstruktur aus – vom Einzelbüro bis zum Gebäude mit mehreren Firmen, die sich Empfang oder Treppenhaus teilen.",
@@ -179,6 +181,8 @@ export const combos: Combo[] = [
     districtSlug: "friedrichshain-kreuzberg",
     intro:
       "In Friedrichshain-Kreuzberg teilen sich häufig mehrere kleinere Unternehmen ein Bürohaus oder einen umgenutzten Gewerbehof. Wir stimmen die Büroreinigung hier oft mit mehreren Ansprechpartnern oder einer gemeinsamen Hausverwaltung ab.",
+    metaDescription:
+      "Büroreinigung in Friedrichshain-Kreuzberg: Glanzwerk reinigt Bürohäuser und Gewerbehöfe mit mehreren Mietern, abgestimmt mit der Hausverwaltung.",
     localAngle: [
       "In Friedrichshain-Kreuzberg teilen sich häufig mehrere kleinere Unternehmen ein Bürohaus oder einen umgenutzten Gewerbehof. Anders als in einem Gebäude mit nur einem Mieter gibt es hier oft mehrere Ansprechpartner, die sich Zugang, Zeitfenster und teils auch Gemeinschaftsflächen teilen.",
       "Wir stimmen die Büroreinigung deshalb häufig nicht nur mit einer einzelnen Firma ab, sondern mit mehreren Mietparteien oder einer gemeinsamen Hausverwaltung – etwa wenn Empfang, Treppenhaus oder ein gemeinsamer Besprechungsraum von mehreren Unternehmen genutzt werden.",
@@ -247,6 +251,8 @@ export const combos: Combo[] = [
     districtSlug: "tempelhof-schoeneberg",
     intro:
       "Im urbanen Schöneberg und den Gewerbegebäuden rund um Tempelhof reinigen wir Büroflächen unterschiedlicher Größe – von einzelnen Kanzleietagen bis zu mehrstöckigen Gewerbeobjekten mit mehreren Mietern.",
+    metaDescription:
+      "Büroreinigung in Tempelhof-Schöneberg: Glanzwerk reinigt Kanzleietagen in Schöneberg und Bürohäuser mit mehreren Mietern in Tempelhof.",
     localAngle: [
       "Im Tempelhofer Teil des Bezirks liegen häufig größere Bürogebäude mit mehreren Mietern, in Schöneberg dagegen eher kompakte Büros in Wohn-Geschäftshäusern. Für die Büroreinigung bedeutet das unterschiedliche Zugangswege: in Tempelhof stimmen wir uns oft mit mehreren Firmen im selben Haus ab, in Schöneberg meist direkt mit der einzelnen Bürofläche.",
       "Wird im selben Gebäude auch das Treppenhaus benötigt, lässt sich das zusätzlich zur Büroreinigung vereinbaren oder eigenständig über die Treppenhausreinigung im Bezirk beauftragen.",
@@ -544,6 +550,8 @@ export const combos: Combo[] = [
     districtSlug: "mitte",
     intro:
       "Praxen in Mitte liegen häufig in stark frequentierten Lagen mit hohem Publikumsverkehr. Wir reinigen Warte- und Behandlungsräume in engen Zeitfenstern, die sich an die jeweiligen Sprechzeiten anpassen.",
+    metaDescription:
+      "Praxisreinigung in Berlin-Mitte: Glanzwerk reinigt Warte- und Behandlungsräume in engen Zeitfenstern rund um Ihre Sprechzeiten. Jetzt Angebot anfragen.",
     localAngle: [
       "Praxen in Berlin-Mitte liegen häufig in stark frequentierten Lagen rund um das Regierungsviertel, den Alexanderplatz und die angrenzenden Geschäftsstraßen. Hoher Publikumsverkehr bedeutet für viele Einrichtungen eng getaktete Sprechstunden mit kurzen Pausen zwischen den Terminen.",
       "Empfang und Wartebereich werden dabei oft durchgängig genutzt, ohne die längeren Ruhephasen, die kleinere Praxen in ruhigeren Lagen haben. Die Reinigung muss deshalb in verlässliche, kurze Zeitfenster passen, statt einen ganzen Vormittag zu beanspruchen.",
@@ -1527,6 +1535,8 @@ export const combos: Combo[] = [
     districtSlug: "spandau",
     intro:
       "Autohäuser und Werkstätten mit Kundenbereich in Spandau profitieren von einer auf Öffnungszeiten abgestimmten Reinigung von Showroom, Glasflächen und Kundenbereichen.",
+    metaDescription:
+      "Autohausreinigung in Spandau: Glanzwerk reinigt Showroom, Glasflächen und Kundenbereich passend zu den Öffnungszeiten Ihres Autohauses.",
     localAngle: [
       "Spandau gehört zu den Berliner Bezirken mit besonders vielen Autohäusern und Werkstätten mit Kundenbereich – häufig in größeren, zusammenhängenden Gewerbegebieten am Stadtrand statt in kleinteiligen Innenstadtlagen.",
       "Showroom, Kundenbereich und angrenzende Büros lassen sich in einem Vertrag bündeln, statt Glas-, Boden- und Büroreinigung einzeln zu vergeben. Der eigentliche Werkstattbereich bleibt davon getrennt, da dort andere Anforderungen an Reinigungsmittel und Bodenschutz gelten.",
@@ -2910,6 +2920,8 @@ export const combos: Combo[] = [
     districtSlug: "neukoelln",
     intro:
       "Im dicht bebauten Kern Neuköllns wächst die Zahl kleinerer Büros und Gemeinschaftsbüros, während Rudow eher größere Bürogebäude bietet – wir richten die Büroreinigung nach der jeweiligen Objektgröße aus.",
+    metaDescription:
+      "Büroreinigung in Neukölln: Glanzwerk reinigt kleine Büros und Gemeinschaftsbüros im Kiez ebenso wie größere Bürogebäude in Rudow. Jetzt Angebot anfragen.",
     localAngle: [
       "Im dicht bebauten Kern Neuköllns wächst die Zahl kleinerer Büros und Gemeinschaftsbüros, in denen sich mehrere Selbstständige oder kleine Teams eine Fläche teilen. Rudow bietet dagegen größere, zusammenhängende Bürogebäude mit einzelnen Firmen als Mieter.",
       "Bei Gemeinschaftsbüros ist häufig nicht eine einzelne Firma, sondern der Betreiber der Fläche unser Ansprechpartner – Zugang und Zeiten stimmen wir entsprechend mit der Coworking-Verwaltung statt mit einzelnen Nutzern ab.",

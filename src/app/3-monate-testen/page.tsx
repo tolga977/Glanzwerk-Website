@@ -163,6 +163,7 @@ export default function DreiMonateTestenPage() {
           src: "/images/testphase/buero-nacht.webp",
           imageClassName: "trial-backdrop",
           tone: "carry",
+          priority: true,
         }}
       >
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_1fr] lg:gap-20">

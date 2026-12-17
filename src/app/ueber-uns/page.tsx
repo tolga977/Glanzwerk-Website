@@ -225,7 +225,7 @@ export default function UeberUnsPage() {
             </Button>
             </div>
           </div>
-          <BrandPhoto photo={photos.teamGroup} className="shadow-deep" />
+          <BrandPhoto photo={photos.teamGroup} className="shadow-deep" priority />
         </div>
       </Section>
 
