@@ -805,7 +805,7 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
       "Seit 02.08.2026 mit eigenem localContext (Schloßstraße, dichter bebaut) und eigenen Leistungskarten, die sich von Zehlendorf unterscheiden – vorheriges 'kritisch'-Verdikt behoben.",
   },
   "/standorte/steglitz-zehlendorf/zehlendorf": {
-    h1: "Gewerblicher Reinigungsservice in Berlin-Zehlendorf",
+    h1: "Gebäudereinigung für Unternehmen in Berlin-Zehlendorf",
     h1Highlight: "Berlin-Zehlendorf",
     sectionHeadings: ["Zehlendorf in ruhiger Wohnlage", "In Wohnnähe gefragt: Praxis-, Schul- und Unterhaltsreinigung"],
     ctaHeading: "Angebot für Ihre Praxis oder Schule in Zehlendorf",
@@ -845,7 +845,7 @@ export const seoHeadings: Record<string, SeoHeadingSet> = {
       "Seit 02.08.2026 mit eigenem localContext (Gewerbeparks statt kleinteiligem Bezirkskern) und eigenen, vom Bezirk abweichenden Leistungskarten – vorheriges 'kritisch'-Verdikt behoben.",
   },
   "/standorte/treptow-koepenick/koepenick": {
-    h1: "Gewerblicher Reinigungsservice in Berlin-Köpenick",
+    h1: "Gebäudereinigung für Unternehmen in Berlin-Köpenick",
     h1Highlight: "Berlin-Köpenick",
     sectionHeadings: ["Der Ortskern Köpenick", "Im Ortskern gefragt: Praxis-, Unterhalts- und Glasreinigung"],
     ctaHeading: "Angebot für Ihre Praxis oder Ihr Geschäft in Köpenick",

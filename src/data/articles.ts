@@ -18,11 +18,14 @@ export interface Article {
   relatedServiceSlugs: string[];
   category: string;
   image: ArticleImage;
+  publishedOn: string;
+  updatedOn?: string;
 }
 
 export const articles: Article[] = [
   {
     slug: "was-kostet-gebaeudereinigung",
+    publishedOn: "2026-12-15",
     title: "Was kostet eine Gebäudereinigung in Berlin?",
     metaDescription:
       "Welche Faktoren den Preis einer gewerblichen Gebäudereinigung in Berlin beeinflussen und worauf Sie bei Angeboten achten sollten.",
@@ -78,6 +81,7 @@ export const articles: Article[] = [
   },
   {
     slug: "wie-oft-buero-reinigen",
+    publishedOn: "2026-12-15",
     title: "Wie oft sollte ein Büro in Berlin gereinigt werden?",
     metaDescription:
       "Wie häufig ein Büro gereinigt werden sollte, hängt von Mitarbeiterzahl, Publikumsverkehr und Nutzung ab – eine praktische Orientierung.",
@@ -120,6 +124,7 @@ export const articles: Article[] = [
   },
   {
     slug: "unterhaltsreinigung-oder-grundreinigung",
+    publishedOn: "2026-12-15",
     title: "Unterhaltsreinigung oder Grundreinigung in Berlin – was ist der Unterschied?",
     metaDescription:
       "Der Unterschied zwischen Unterhalts- und Grundreinigung und wann welche Leistung sinnvoll ist.",
@@ -162,6 +167,7 @@ export const articles: Article[] = [
   },
   {
     slug: "reinigung-arztpraxen",
+    publishedOn: "2026-12-15",
     title: "Reinigung in Berliner Arztpraxen: Worauf es ankommt",
     metaDescription:
       "Was bei der Reinigung von Arztpraxen besonders wichtig ist – von Terminplanung bis Flächenhygiene.",
@@ -204,6 +210,7 @@ export const articles: Article[] = [
   },
   {
     slug: "glasreinigung-tipps",
+    publishedOn: "2026-12-15",
     title: "Glasreinigung in Berlin: So bleiben Fenster und Fassaden lange sauber",
     metaDescription:
       "Praktische Hinweise zur Glas- und Fensterreinigung für Gewerbeobjekte – Rhythmus, Witterung und typische Problembereiche.",
@@ -246,6 +253,7 @@ export const articles: Article[] = [
   },
   {
     slug: "buerohygiene-massnahmen",
+    publishedOn: "2026-12-15",
     title: "Bürohygiene in Berlin: Einfache Maßnahmen mit großer Wirkung",
     metaDescription:
       "Welche Hygienemaßnahmen im Büroalltag den größten Unterschied machen – jenseits der reinen Reinigungsfrequenz.",
@@ -288,6 +296,7 @@ export const articles: Article[] = [
   },
   {
     slug: "nachhaltige-gebaeudereinigung",
+    publishedOn: "2026-12-15",
     title: "Nachhaltige Gebäudereinigung in Berlin: Was Unternehmen wirklich bewirken können",
     metaDescription:
       "Welche konkreten, nachvollziehbaren Maßnahmen bei der gewerblichen Gebäudereinigung tatsächlich zu weniger Chemie- und Ressourcenverbrauch führen.",
@@ -336,6 +345,7 @@ export const articles: Article[] = [
   },
   {
     slug: "reinigungsdienstleister-auswaehlen",
+    publishedOn: "2026-12-15",
     title: "Reinigungsdienstleister in Berlin auswählen: Worauf Unternehmen wirklich achten sollten",
     metaDescription:
       "Eine praktische Checkliste für Unternehmen, die einen gewerblichen Reinigungsdienstleister in Berlin auswählen – jenseits des reinen Stundenpreises.",
@@ -390,6 +400,7 @@ export const articles: Article[] = [
   },
   {
     slug: "objektbesichtigung-vorbereiten",
+    publishedOn: "2026-12-15",
     title: "Objektbesichtigung vor der Gebäudereinigung: So bereiten Sie sich vor",
     metaDescription:
       "Was Sie vor einer Objektbesichtigung für die Gebäudereinigung klären sollten, damit das anschließende Angebot wirklich passt.",
@@ -438,6 +449,7 @@ export const articles: Article[] = [
   },
   {
     slug: "farbcodierung-reinigungstuecher",
+    publishedOn: "2026-12-15",
     title: "Farbcodierung bei Reinigungstüchern: Was Rot, Gelb, Blau und Grün bedeuten",
     metaDescription:
       "Wie das vierfarbige Zuordnungssystem für Reinigungstücher Kreuzkontamination verhindert und warum Glanzwerk es einsetzt.",

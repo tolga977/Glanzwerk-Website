@@ -13,6 +13,7 @@ export interface Ortsteil {
   featuredServiceSlugs?: string[];
   /** Optional: lokale FAQs mit echtem Bezug zu diesem Ortsteil (Frage und Antwort). Bleibt das Feld leer, rendert die Seite wie zuvor ohne FAQ-Abschnitt. */
   faq?: DistrictFaqItem[];
+  objectTypes?: { name: string; hint: string }[];
 }
 
 export interface DistrictFaqItem {
@@ -115,48 +116,40 @@ export const districts: District[] = [
         slug: "wedding",
         name: "Wedding",
         localContext: [
-          "Wedding unterscheidet sich deutlich vom repräsentativen Regierungsviertel im übrigen Bezirk Mitte – hier prägen kleinteiliger Einzelhandel, Handwerksbetriebe und eine dichte, migrantisch geprägte Geschäftsstruktur entlang der Müllerstraße das Bild.",
-          "Rund um den Leopoldplatz und die Müllerstraße konzentrieren sich zahlreiche Import- und Fachgeschäfte auf engem Raum, deren Publikumsverkehr sich deutlich von den ruhigeren Bürolagen im südlichen Bezirksteil unterscheidet.",
-          "Mit dem Campus Virchow-Klinikum der Charité liegt eines der größten Krankenhausareale Berlins in Wedding – ein Objekttyp mit eigenen Hygiene- und Zutrittsanforderungen, der sich klar von einer klassischen Büro- oder Praxisreinigung unterscheidet.",
-          "Das Afrikanische Viertel im Norden Weddings mit seinen nach afrikanischen Orten benannten Straßen ist überwiegend Wohngebiet, verfügt aber an den Rändern über kleinere Gewerbeflächen mit vergleichsweise ruhigem Publikumsverkehr.",
-          "Der Volkspark Rehberge und der Plötzensee grenzen im Westen des Ortsteils an Gewerbeflächen, die durch die Parknähe ein anderes Publikum anziehen als die dicht bebauten Lagen an der Müllerstraße – etwa Sportvereine und Freizeiteinrichtungen mit eigenem Reinigungsbedarf für Umkleiden und Gemeinschaftsräume.",
-          "Handwerksbetriebe und kleinere Werkstätten, die neben Einzelhandel und Gastronomie in Wedding vorkommen, benötigen für ihre Arbeitsbereiche robustere Reinigungsverfahren als angeschlossene Verkaufs- oder Empfangsflächen.",
-          "Die Nähe zum S- und U-Bahnhof Wedding sowie zum Ringbahnhof Gesundbrunnen sorgt für hohen Durchgangsverkehr von Pendlern, der sich auf den Reinigungsbedarf umliegender Ladenflächen und Imbisse auswirkt.",
-          "Kleinere Arztpraxen und Apotheken, die entlang der Müllerstraße dicht mit Einzelhandel gemischt sind, benötigen einen ähnlich hohen Hygieneanspruch wie in ruhigeren Bezirkslagen, trotz des belebteren Umfelds.",
-          "Kindertagesstätten und Familienzentren sind in Wedding überdurchschnittlich häufig vertreten, was einen an Betreuungszeiten angepassten Reinigungsrhythmus abseits klassischer Bürozeiten erfordert.",
-          "Die Gerichtstraße und angrenzende Gewerbehöfe bringen ehemalige Industrie- und Fabriketagen hervor, die heute von kleineren Unternehmen und Werkstätten genutzt werden – mit entsprechend unregelmäßigen Grundrissen.",
-          "Wochenmärkte rund um den Leopoldplatz tragen an Markttagen zusätzlichen Straßenschmutz in angrenzende Gewerbeeingänge, was sich bei der Taktung der Eingangsbereichsreinigung berücksichtigen lässt.",
-          "Reformhäuser, Bäckereien und kleinere Lebensmittelgeschäfte entlang der Müllerstraße benötigen aufgrund des Lebensmittelkontakts einen anderen Hygieneanspruch als reine Büro- oder Verkaufsflächen im selben Straßenzug.",
-          "Sprachschulen und Weiterbildungsanbieter, die in Wedding überdurchschnittlich häufig vertreten sind, benötigen einen an Kurszeiten angepassten Reinigungsrhythmus statt eines starren Wochenplans.",
-          "Die Seestraße als weitere wichtige Geschäftsachse verbindet Wedding mit dem angrenzenden Bezirk Reinickendorf und bringt eine Mischung aus Fachgeschäften, Autowerkstätten und kleineren Bürostandorten mit sich.",
+          "Glanzwerk Reinigungsservice Berlin reinigt in Wedding vor allem Läden, Praxen, Kitas und kleine Büros in Altbauten. Die meisten dieser Flächen liegen im Erdgeschoss von Wohnhäusern an der Müllerstraße, an der Seestraße und rund um den Leopoldplatz. Wer dort von der Straße hereinkommt, trägt den Schmutz direkt auf Eingang und Boden.",
+          "In den Gewerbehöfen an der Gerichtstraße arbeiten Werkstätten und kleine Firmen in ehemaligen Fabriketagen. Die Grundrisse sind unregelmäßig, und Werkstatt und Büro liegen oft auf derselben Etage.",
+          "Den Zeitplan bestimmt der Nutzungsmix. Läden und Praxen kommen vor der Öffnung oder nach Feierabend dran, Kitas nach Betreuungsende. An Markttagen auf dem Leopoldplatz landet mehr Straßenschmutz in den Eingängen ringsum.",
         ],
         featuredServiceSlugs: ["kita-und-schulreinigung-berlin", "unterhaltsreinigung-berlin", "praxisreinigung-berlin"],
         faq: [
           {
-            question: "Werden auch medizinische Einrichtungen wie das Virchow-Klinikum-Areal berücksichtigt?",
+            question: "Kann die Reinigung in Wedding vor Ladenöffnung stattfinden?",
             answer:
-              "Mit dem Campus Virchow-Klinikum der Charité liegt eines der größten Krankenhausareale Berlins in Wedding – für solche Objekte mit eigenen Hygiene- und Zutrittsanforderungen stimmen wir Verfahren und Rhythmus gesondert ab, statt eine klassische Büro- oder Praxisreinigung anzusetzen.",
+              "Glanzwerk Reinigungsservice Berlin legt Termine für Läden und Praxen auf Wunsch früh morgens vor die Öffnung oder abends nach Geschäftsschluss. Der genaue Zeitpunkt richtet sich nach Ihren Öffnungszeiten, nicht nach einem festen Tourplan.",
           },
           {
-            question: "Unterscheidet sich die Reinigung entlang der Müllerstraße von der im Afrikanischen Viertel?",
+            question: "Die Reinigungsfirma sitzt in Buckow. Wie wird ein Objekt in Wedding betreut?",
             answer:
-              "Ja, entlang der Müllerstraße prägen kleinteiliger Einzelhandel und Fachgeschäfte mit hohem Publikumsverkehr das Bild, während das überwiegend als Wohngebiet genutzte Afrikanische Viertel an den Rändern nur vereinzelte, ruhigere Gewerbeflächen hat.",
+              "Glanzwerk Reinigungsservice Berlin organisiert die Einsätze nach Bezirken und nicht nach einem zentralen Fahrplan. Jedes Objekt in Wedding hat einen festen Ansprechpartner.",
           },
           {
-            question: "Wird bei Wochenmärkten rund um den Leopoldplatz ein engerer Reinigungstakt eingeplant?",
+            question: "Muss vor dem Angebot jemand vorbeikommen?",
             answer:
-              "Ja, an Markttagen tragen Wochenmärkte rund um den Leopoldplatz zusätzlichen Straßenschmutz in angrenzende Gewerbeeingänge, worauf sich die Taktung der Eingangsbereichsreinigung abstimmen lässt.",
+              "Glanzwerk Reinigungsservice Berlin besichtigt größere oder verwinkelte Objekte vor dem Angebot, zum Beispiel eine Fabriketage mit Werkstatt und Büro. Bei einem kleinen Laden genügen oft Angaben zu Fläche, Räumen und Wunschzeiten.",
           },
           {
-            question: "Werden Kitas und Familienzentren in Wedding außerhalb der Betreuungszeiten gereinigt?",
+            question: "Kann ich die Reinigung erst einmal testen?",
             answer:
-              "Ja, Kindertagesstätten und Familienzentren sind in Wedding überdurchschnittlich häufig vertreten – wir richten den Reinigungsrhythmus an den jeweiligen Betreuungszeiten aus, statt einen starren Zeitplan unabhängig davon anzusetzen.",
+              "Glanzwerk Reinigungsservice Berlin bietet eine dreimonatige Testphase zu den regulären Konditionen an. Danach verlängert sich nichts automatisch, und Leistungen und Termine stehen vorher schriftlich fest.",
           },
-          {
-            question: "Sind Reformhäuser oder Lebensmittelgeschäfte entlang der Müllerstraße im Leistungsspektrum?",
-            answer:
-              "Ja, Reformhäuser, Bäckereien und kleinere Lebensmittelgeschäfte entlang der Müllerstraße benötigen aufgrund des Lebensmittelkontakts einen anderen Hygieneanspruch als reine Büro- oder Verkaufsflächen – darauf stellen wir uns bei der Reinigung gesondert ein.",
-          },
+        ],
+        objectTypes: [
+          { name: "Läden und Imbisse an der Müllerstraße", hint: "Eingang, Boden und Schaufenster werden vor Ladenöffnung gereinigt, damit beim ersten Kunden alles trocken ist." },
+          { name: "Arztpraxen rund um den Leopoldplatz", hint: "Wartebereich, Empfang und Türgriffe brauchen Flächendesinfektion zu Zeiten, die zu den Sprechstunden passen." },
+          { name: "Kitas und Familienzentren", hint: "Gruppenräume und Sanitärbereiche werden nach Betreuungsende gereinigt, in den Ferien sind gründlichere Termine möglich." },
+          { name: "Werkstätten in Fabriketagen an der Gerichtstraße", hint: "Werkstattboden und Büroecke bekommen getrennte Verfahren, damit der Werkstattstaub nicht im Büro landet." },
+          { name: "Sprachschulen und Bildungsträger", hint: "Unterrichtsräume werden nach den Kurszeiten gereinigt, nicht nach einem starren Wochenplan." },
+          { name: "Büros und Fachgeschäfte an der Seestraße", hint: "Bei wenigen Räumen lohnt ein fester Wochentermin, der Sanitärraum und Teeküche einschließt." },
         ],
       },
     ],
@@ -244,47 +237,39 @@ export const districts: District[] = [
         slug: "friedrichshain",
         name: "Friedrichshain",
         localContext: [
-          "Friedrichshain ist geprägt vom Kontrast zwischen dem ruhigen Kiez rund um den Boxhagener Platz und der belebten Achse entlang der Warschauer Straße mit ihrem hohen Ausgeh- und Tourismuspublikum.",
-          "Das RAW-Gelände als ehemaliges Reichsbahn-Ausbesserungswerk beherbergt heute Clubs, Werkstätten und kleinere Gewerbeeinheiten mit sehr unterschiedlichem Publikumsverkehr – von tagsüber ruhigen Ateliers bis zu Abendbetrieben mit deutlich höherem Reinigungsbedarf am Folgetag.",
-          "Die East Side Gallery entlang der Mühlenstraße zieht ganzjährig Touristen an, was sich auf den Publikumsverkehr angrenzender Gastronomie- und Einzelhandelsflächen auswirkt, besonders an Wochenenden.",
-          "Die Karl-Marx-Allee mit ihrer monumentalen Bebauung aus den 1950er-Jahren bringt große, zusammenhängende Gewerbeflächen im Erdgeschoss mehrstöckiger Wohnbauten hervor, deutlich anders zugeschnitten als die kleinteiligen Ladenlokale am Boxhagener Platz.",
-          "Der Volkspark Friedrichshain als eine der ältesten öffentlichen Grünanlagen Berlins zieht im Sommer mit Freiluftkino und Konzerten zusätzliches Publikum in die angrenzenden Cafés und Kioske, was den Reinigungsbedarf dort an Veranstaltungswochenenden spürbar erhöht.",
-          "Rund um den Boxhagener Platz und die Simon-Dach-Straße konzentrieren sich kleinere Cafés, Bars und inhabergeführte Läden, die einen flexibel an Tages- und Abendgeschäft angepassten Reinigungsrhythmus benötigen.",
-          "Kreativagenturen und Start-ups, die sich zunehmend in den Altbauten und Gewerbehöfen Friedrichshains ansiedeln, benötigen meist kompaktere, individuell zugeschnittene Reinigungsverträge statt standardisierter Bürolösungen.",
-          "Der Frankfurter Tor mit seinen markanten Zwillingstürmen bildet einen städtebaulichen Orientierungspunkt, um den sich sowohl Wohnbebauung als auch vereinzelte Gewerbeflächen in den Erdgeschosszonen gruppieren.",
-          "Die Nähe zum Bahnhof Warschauer Straße und Ostkreuz sorgt für einen der höchsten Publikumsverkehre im gesamten Bezirk, mit entsprechend engerem Reinigungstakt für Eingangsbereiche angrenzender Geschäfte.",
-          "Second-Hand-Läden, Vintage-Geschäfte und individuell gestaltete Ladenlokale, wie sie im Simon-Dach-Kiez besonders häufig vorkommen, benötigen eine andere Herangehensweise als standardisierte Einzelhandelsketten.",
-          "Der Traveplatz und angrenzende ruhigere Straßen bilden einen Gegenpol zur belebten Warschauer Straße, mit kleineren Büros und Praxen, die einen kompakteren Reinigungsumfang benötigen.",
-          "Musik- und Kulturveranstaltungsorte auf dem RAW-Gelände benötigen nach Veranstaltungsabenden häufig eine zusätzliche Reinigung außerhalb des regulären Rhythmus, um am nächsten Tag wieder einen gepflegten Zustand herzustellen.",
-          "Fahrradwerkstätten und kleine Ateliers, die neben Büros und Agenturen im Bezirksteil vorkommen, haben einen anderen Pflegebedarf als reine Verwaltungsflächen – robustere Böden sind hier keine Seltenheit.",
+          "Glanzwerk Reinigungsservice Berlin reinigt in Friedrichshain vor allem Bars, Cafés, Agenturbüros und Läden. Rund um den Boxhagener Platz und die Simon-Dach-Straße sind die Flächen klein und tagsüber wie abends in Betrieb. An der Karl-Marx-Allee liegen dagegen große, zusammenhängende Gewerbeflächen im Erdgeschoss der Wohnbauten aus den 1950er-Jahren.",
+          "Auf dem RAW-Gelände sitzen Ateliers und Werkstätten neben Clubs. Wer abends Veranstaltungen hat, braucht die Reinigung am nächsten Morgen, bevor der Tagesbetrieb beginnt.",
+          "Zwischen Warschauer Straße und Ostkreuz ist viel Laufkundschaft unterwegs, dazu kommen Touristen an der East Side Gallery. Eingänge und Gäste-WCs verschmutzen am Wochenende spürbar stärker als unter der Woche.",
         ],
         featuredServiceSlugs: ["gastronomiereinigung-berlin", "bueroreinigung-berlin", "unterhaltsreinigung-berlin"],
         faq: [
           {
-            question: "Wird beim RAW-Gelände zwischen Ateliers und Abendbetrieben unterschieden?",
+            question: "Wann wird eine Bar in Friedrichshain gereinigt?",
             answer:
-              "Ja, das RAW-Gelände beherbergt tagsüber ruhige Ateliers und Werkstätten neben Clubs mit Abendbetrieb – für Objekte mit Abendveranstaltungen lässt sich eine zusätzliche Reinigung am Folgetag einplanen, da der Publikumsverkehr deutlich höher ist als bei den Ateliers.",
+              "Glanzwerk Reinigungsservice Berlin reinigt Gastronomie außerhalb der Service- und Stoßzeiten, also nach Betriebsschluss oder vor der Öffnung. Wie weit die Küche einbezogen wird, steht vorher fest, damit klar ist, was das Küchenpersonal übernimmt.",
           },
           {
-            question: "Wirkt sich der Tourismus an der East Side Gallery auf den Reinigungsbedarf aus?",
+            question: "Geht nach einem Event am Wochenende ein Zusatztermin?",
             answer:
-              "Ja, die East Side Gallery entlang der Mühlenstraße zieht ganzjährig Touristen an, was sich besonders an Wochenenden auf den Publikumsverkehr und Reinigungsbedarf angrenzender Gastronomie- und Einzelhandelsflächen auswirkt.",
+              "Glanzwerk Reinigungsservice Berlin nimmt Anfragen für zusätzliche Einsätze jederzeit an. Ob es kurzfristig klappt, hängt von Umfang, Dringlichkeit und Einsatzplanung ab. Regelmäßige Veranstaltungen plant man deshalb am besten gleich in den Vertrag ein.",
           },
           {
-            question: "Werden auch die großflächigen Gewerbeeinheiten an der Karl-Marx-Allee betreut?",
+            question: "Wie schnell kommt eine Antwort auf meine Anfrage?",
             answer:
-              "Ja, die Karl-Marx-Allee bringt große, zusammenhängende Gewerbeflächen im Erdgeschoss mehrstöckiger Wohnbauten hervor – diese lassen sich effizienter und großflächiger reinigen als die kleinteiligen Ladenlokale am Boxhagener Platz.",
+              "Glanzwerk Reinigungsservice Berlin antwortet während der Geschäftszeiten innerhalb von 2 Stunden. Die Anfrage geht direkt an Inhaber Tolga Doguc und nicht in ein Sammelpostfach.",
           },
           {
-            question: "Wird bei Cafés und Bars rund um den Boxhagener Platz flexibel auf Tages- und Abendgeschäft eingegangen?",
+            question: "Was passiert, wenn nach der Reinigung etwas nicht stimmt?",
             answer:
-              "Ja, rund um den Boxhagener Platz und die Simon-Dach-Straße konzentrieren sich kleinere Cafés und Bars, für die wir den Reinigungsrhythmus flexibel an Tages- und Abendgeschäft anpassen.",
+              "Glanzwerk Reinigungsservice Berlin bessert einen konkreten Mangel in der Regel kostenlos nach, wenn er innerhalb von 24 Stunden gemeldet wird. Die Meldung geht an den festen Ansprechpartner Ihres Objekts.",
           },
-          {
-            question: "Wirkt sich das Freiluftkino im Volkspark Friedrichshain auf umliegende Gewerbeflächen aus?",
-            answer:
-              "Ja, an Veranstaltungswochenenden mit Freiluftkino oder Konzerten im Volkspark Friedrichshain steigt der Publikumsverkehr in den angrenzenden Cafés und Kiosken spürbar, worauf sich der Reinigungsbedarf entsprechend anpassen lässt.",
-          },
+        ],
+        objectTypes: [
+          { name: "Bars und Cafés am Boxhagener Platz", hint: "Gereinigt wird nach Betriebsschluss oder vor Öffnung, mit Theke, Gastraum und Gäste-WC zuerst." },
+          { name: "Veranstaltungsorte auf dem RAW-Gelände", hint: "Nach Veranstaltungsabenden lässt sich ein Zusatztermin am Folgetag anfragen." },
+          { name: "Agenturen und Start-ups in Gewerbehöfen", hint: "Teams wachsen und schrumpfen schnell, deshalb wird der Umfang angepasst, wenn sich die Nutzung ändert." },
+          { name: "Ladenflächen an der Karl-Marx-Allee", hint: "Große Glasfronten können am selben Termin wie die Unterhaltsreinigung gereinigt werden, das spart eine zweite Anfahrt." },
+          { name: "Second-Hand-Läden und Concept Stores im Simon-Dach-Kiez", hint: "Viel Ware auf wenig Platz: Böden und Umkleiden stehen im Vordergrund, gereinigt wird vor Ladenöffnung." },
         ],
       },
     ],
@@ -371,45 +356,40 @@ export const districts: District[] = [
         slug: "prenzlauer-berg",
         name: "Prenzlauer Berg",
         localContext: [
-          "Prenzlauer Berg unterscheidet sich von den wachsenden Außenlagen des übrigen Bezirks Pankow durch seine dichte, überwiegend sanierte Altbausubstanz und eine hohe Konzentration kleinerer Büros, Praxen und inhabergeführter Geschäfte.",
-          "Rund um den Kollwitzplatz und die Kastanienallee reihen sich Cafés, Boutiquen und Kanzleien in gepflegten Gründerzeitbauten aneinander – ein Umfeld, in dem ein gepflegtes Erscheinungsbild direkt auf Kunden und Mandanten wirkt.",
-          "Die Kulturbrauerei als ehemaliges Brauereigelände beherbergt heute Kino, Veranstaltungsflächen und Gastronomie unter einem Dach – ein Objekttyp mit deutlich höherem Publikumsverkehr an Abend- und Wochenendterminen.",
-          "Der Mauerpark zieht besonders an Wochenenden mit seinem Flohmarkt und Freizeitangebot viele Besucher an, was sich auf den Publikumsverkehr und Reinigungsbedarf angrenzender Gastronomie- und Einzelhandelsflächen auswirkt.",
-          "Die Schönhauser Allee als zentrale Geschäfts- und U-Bahn-Achse bringt größere, publikumsstarke Ladenflächen hervor, deutlich anders zugeschnitten als die kleinteiligen Geschäfte in den ruhigeren Seitenstraßen rund um den Helmholtzplatz.",
-          "Der historische Wasserturm am Kollwitzplatz ist ein markanter Orientierungspunkt eines Kiezes, der von jungen Familien, kleineren Kanzleien und Arztpraxen in sanierten Altbauten geprägt ist.",
-          "Kinderärzte, Hebammenpraxen und Familienzentren sind in Prenzlauer Berg überdurchschnittlich häufig vertreten, was einen besonders schonenden Umgang mit Reinigungsmitteln in Wartebereichen erfordert.",
-          "Architektur- und Designbüros, die sich in den sanierten Altbauten rund um den Helmholtzplatz angesiedelt haben, benötigen einen unauffälligen Reinigungsablauf, der Modelle und Arbeitsmaterialien nicht beeinträchtigt.",
-          "Notariate und Steuerberatungskanzleien, die neben Arztpraxen in den Altbaulagen vertreten sind, benötigen einen ähnlich vertraulichen Reinigungsablauf mit besonderer Rücksicht auf Kundentermine.",
-          "Yoga- und Fitnessstudios, die entlang der Kastanienallee und Schönhauser Allee zunehmend vertreten sind, benötigen einen hygienisch besonders sorgfältigen Reinigungsrhythmus für Umkleiden und Sanitärbereiche.",
-          "Second-Hand-Läden und Concept Stores, die im Ortsteil das Straßenbild prägen, benötigen eine andere Herangehensweise als standardisierte Einzelhandelsketten mit einheitlichem Ladenlayout.",
+          "Glanzwerk Reinigungsservice Berlin reinigt in Prenzlauer Berg vor allem Praxen, Kanzleien, Kitas und kleine Läden in sanierten Gründerzeithäusern. Rund um Kollwitzplatz, Helmholtzplatz und Kastanienallee verteilen sich die Räume oft über mehrere Etagen, mit Dielen oder Parkett und engen Treppenhäusern.",
+          "Kinderarztpraxen, Hebammenpraxen und Familienzentren gibt es hier viele. Wo Kinder im Wartezimmer spielen, zählen schonende Mittel und Termine außerhalb der Sprechzeiten.",
+          "An der Schönhauser Allee sind die Läden größer und das Publikum dichter als in den Seitenstraßen. Am Wochenende bringen Mauerpark und Kulturbrauerei zusätzliche Besucher in die Gastronomie der Umgebung.",
         ],
         featuredServiceSlugs: ["praxisreinigung-berlin", "kita-und-schulreinigung-berlin", "kanzleireinigung-berlin"],
         faq: [
           {
-            question: "Werden Kanzleien und Boutiquen rund um den Kollwitzplatz unterschiedlich behandelt?",
+            question: "Wie wird Parkett in einer Altbaupraxis behandelt?",
             answer:
-              "Rund um den Kollwitzplatz und die Kastanienallee reihen sich Cafés, Boutiquen und Kanzleien in gepflegten Gründerzeitbauten aneinander – für Kanzleien legen wir besonderen Wert auf Vertraulichkeit, für Boutiquen auf ein gepflegtes Schaufenster, das direkt auf Kunden wirkt.",
+              "Glanzwerk Reinigungsservice Berlin prüft Bodenbeläge und empfindliche Oberflächen bei der ersten Besichtigung und wählt danach Mittel und Verfahren aus. Die Dosierung richtet sich nach Herstellerangabe und tatsächlichem Bedarf.",
           },
           {
-            question: "Wird die Kulturbrauerei mit ihrem hohen Abendpublikum berücksichtigt?",
+            question: "Wann wird eine Kita in Prenzlauer Berg gereinigt?",
             answer:
-              "Ja, die Kulturbrauerei beherbergt Kino, Veranstaltungsflächen und Gastronomie unter einem Dach mit deutlich höherem Publikumsverkehr an Abend- und Wochenendterminen, worauf sich der Reinigungstakt entsprechend anpassen lässt.",
+              "Glanzwerk Reinigungsservice Berlin reinigt Kitas nach Betreuungsende oder vor Beginn der Betreuung. In den Ferien lassen sich zusätzliche, gründlichere Termine einplanen, etwa zusammen mit einer Grundreinigung.",
           },
           {
-            question: "Wirkt sich der Mauerpark-Flohmarkt auf den Reinigungsbedarf angrenzender Geschäfte aus?",
+            question: "Wer hat den Schlüssel, wenn die Praxis über zwei Etagen geht?",
             answer:
-              "Ja, der Mauerpark zieht besonders an Wochenenden mit seinem Flohmarkt viele Besucher an, was sich auf den Publikumsverkehr und Reinigungsbedarf angrenzender Gastronomie- und Einzelhandelsflächen auswirkt.",
+              "Glanzwerk Reinigungsservice Berlin klärt Zutritt und Zuständigkeiten vor dem ersten Termin schriftlich, per Schlüssel, Code oder Absprache mit dem Hausmeisterdienst. Bei vielen kleinen Räumen hilft zu Beginn eine kurze Begehung vor Ort.",
           },
           {
-            question: "Unterscheidet sich die Schönhauser Allee von den ruhigeren Straßen am Helmholtzplatz?",
+            question: "Ist Glanzwerk versichert, falls im Altbau etwas beschädigt wird?",
             answer:
-              "Ja, die Schönhauser Allee als zentrale Geschäfts- und U-Bahn-Achse bringt größere, publikumsstarke Ladenflächen hervor, während die kleinteiligeren Geschäfte in den ruhigeren Seitenstraßen rund um den Helmholtzplatz einen entsprechend schlankeren Reinigungsumfang benötigen.",
+              "Glanzwerk Reinigungsservice Berlin ist bei der Allianz betriebshaftpflichtversichert, mit einer Deckungssumme von 5 Mio. €. Die Versicherung deckt Schäden im Rahmen der vereinbarten Arbeiten ab.",
           },
-          {
-            question: "Wird bei Kinderarzt- und Hebammenpraxen besonders schonend gereinigt?",
-            answer:
-              "Ja, Kinderärzte, Hebammenpraxen und Familienzentren sind in Prenzlauer Berg überdurchschnittlich häufig vertreten – in Wartebereichen achten wir auf einen besonders schonenden Umgang mit Reinigungsmitteln.",
-          },
+        ],
+        objectTypes: [
+          { name: "Kinderarzt- und Hebammenpraxen", hint: "Wartebereich und Spielecke werden nach Praxisschluss gereinigt und Kontaktflächen desinfiziert. Die Instrumentenaufbereitung bleibt beim Praxisteam." },
+          { name: "Kanzleien und Notariate im Altbau", hint: "Termine liegen außerhalb der Mandantentermine, der Zutritt wird vorher schriftlich geregelt." },
+          { name: "Kitas und Familienzentren", hint: "Gereinigt wird nach Betreuungsende mit Mitteln, die sich für Einrichtungen mit Kindern eignen. Vorgaben des Trägers werden vorab abgestimmt." },
+          { name: "Architektur- und Designbüros am Helmholtzplatz", hint: "Modelle und Arbeitsmaterial bleiben unberührt, welche Tische abgewischt werden, legt das Büro einmal fest." },
+          { name: "Yoga- und Fitnessstudios an der Kastanienallee", hint: "Umkleiden und Duschen brauchen den engsten Takt, Termine liegen früh morgens oder spät abends." },
+          { name: "Läden an der Schönhauser Allee", hint: "Mehr Laufkundschaft bedeutet mehr Schmutz im Eingang, deshalb kann der Eingangsbereich häufiger drankommen als die Verkaufsfläche." },
         ],
       },
     ],
@@ -741,44 +721,40 @@ export const districts: District[] = [
         slug: "altstadt-spandau",
         name: "Altstadt Spandau",
         localContext: [
-          "Die Altstadt Spandau war bis 1920 eine eigenständige Stadt und hat sich diesen eigenen Charakter mit einem historischen Kern rund um die Nikolaikirche bis heute bewahrt – deutlich anders als die übrigen, stärker durchmischten Lagen des Bezirks.",
-          "Die Zitadelle Spandau als gut erhaltene Renaissancefestung an der Havel ist ein bedeutendes Wahrzeichen und zieht ganzjährig Besucher an, was sich auf umliegende Gastronomie- und Einzelhandelsflächen auswirkt.",
-          "Die Carl-Schurz-Straße als Fußgängerzone der Altstadt bündelt dichten Einzelhandel und Gastronomie auf engem Raum, mit entsprechend hohem Publikumsverkehr und Reinigungsbedarf für Eingangsbereiche und Schaufenster.",
-          "Die Spandau Arcaden direkt am Bahnhof Spandau bringen ein großflächiges Einkaufszentrum mit vielen einzelnen Mietflächen hervor – ein Objekttyp mit eigener, meist zentral koordinierter Reinigungsstruktur für Gemeinschaftsflächen.",
-          "Der Bahnhof Spandau als Fernbahnhof und Endpunkt der U-Bahn-Linie 7 sorgt für einen der höchsten Pendlerverkehre im Bezirk, mit entsprechend engem Reinigungstakt für angrenzende Gewerbeflächen.",
-          "Der Wochenmarkt auf dem Reformationsplatz trägt an Markttagen zusätzlichen Straßenschmutz in angrenzende Gewerbeeingänge, was sich bei der Taktung der Eingangsbereichsreinigung berücksichtigen lässt.",
-          "Die Havel mit ihren Uferpromenaden prägt das Bild der Altstadt und zieht bei gutem Wetter viele Spaziergänger an, was sich saisonal auf den Publikumsverkehr angrenzender Gastronomiebetriebe auswirken kann.",
-          "Kleinere, inhabergeführte Fachgeschäfte in den engen Gassen rund um die Nikolaikirche benötigen einen anderen, kompakteren Reinigungszuschnitt als die größeren Ladenflächen in den Spandau Arcaden.",
-          "Kanzleien und Notariate, die sich in den historischen Gebäuden der Altstadt angesiedelt haben, benötigen einen unauffälligen Reinigungsablauf mit Rücksicht auf denkmalgeschützte Bausubstanz.",
-          "Gastronomiebetriebe entlang der Havelpromenade benötigen einen Reinigungsrhythmus, der sich flexibel an saisonal schwankenden Publikumsverkehr anpassen lässt.",
+          "Glanzwerk Reinigungsservice Berlin reinigt in der Altstadt Spandau vor allem Läden, Gastronomie, Kanzleien und Büros im historischen Stadtkern. Die Fußgängerzone Carl-Schurz-Straße und die Gassen rund um die Nikolaikirche haben kleine Ladenlokale mit Schaufenstern direkt zur Straße. In der Fußgängerzone braucht die Anfahrt mit Material mehr Planung als an einem Gewerbepark.",
+          "Am Bahnhof Spandau, Fernbahnhof und Endpunkt der U7, ist den ganzen Tag Pendlerverkehr. In den Spandau Arcaden gleich daneben teilen sich viele Mieter ein Gebäude.",
+          "Zitadelle und Havelufer bringen vor allem im Sommer Ausflügler in die Altstadt. Für die Gastronomie an der Havel heißt das: volle Wochenenden in der Saison, ruhige Wochen im Winter.",
         ],
         featuredServiceSlugs: ["gebaeudereinigung-berlin", "glas-und-fensterreinigung-berlin", "gastronomiereinigung-berlin"],
         faq: [
           {
-            question: "Wirkt sich die Zitadelle Spandau auf den Reinigungsbedarf umliegender Gastronomie aus?",
+            question: "Wann wird in der Fußgängerzone gereinigt?",
             answer:
-              "Ja, die Zitadelle Spandau als gut erhaltene Renaissancefestung zieht ganzjährig Besucher an, was sich auf umliegende Gastronomie- und Einzelhandelsflächen auswirkt.",
+              "Glanzwerk Reinigungsservice Berlin legt Termine in der Carl-Schurz-Straße bevorzugt vor Ladenöffnung. Um diese Zeit ist die Straße leer, und die Reinigung stört keine Kundschaft.",
           },
           {
-            question: "Wird die Carl-Schurz-Straße wegen des hohen Publikumsverkehrs enger getaktet?",
+            question: "Lässt sich die Fensterreinigung mit der laufenden Reinigung zusammenlegen?",
             answer:
-              "Ja, die Carl-Schurz-Straße als Fußgängerzone der Altstadt bündelt dichten Einzelhandel und Gastronomie mit entsprechend hohem Publikumsverkehr, worauf wir den Reinigungstakt für Eingangsbereiche und Schaufenster abstimmen.",
+              "Glanzwerk Reinigungsservice Berlin stimmt die Glasreinigung mit der Unterhaltsreinigung ab, sodass beides am selben Termin erledigt wird. Das spart eine zweite Anfahrt in die Altstadt.",
           },
           {
-            question: "Werden die Spandau Arcaden als Einkaufszentrum zentral gereinigt?",
+            question: "Was passiert, wenn die Reinigungskraft krank ist?",
             answer:
-              "Ja, die Spandau Arcaden direkt am Bahnhof Spandau bringen ein großflächiges Einkaufszentrum mit vielen einzelnen Mietflächen hervor – die Gemeinschaftsflächen lassen sich zentral koordiniert reinigen.",
+              "Glanzwerk Reinigungsservice Berlin arbeitet mit festen Teams und organisiert bei Ausfall eine Vertretung. Der vereinbarte Termin findet trotzdem statt.",
           },
           {
-            question: "Wirkt sich der Pendlerverkehr am Bahnhof Spandau auf angrenzende Gewerbeflächen aus?",
+            question: "Wie läuft eine Anfrage ab?",
             answer:
-              "Ja, der Bahnhof Spandau als Fernbahnhof und Endpunkt der U-Bahn-Linie 7 sorgt für einen der höchsten Pendlerverkehre im Bezirk, mit entsprechend engerem Reinigungstakt für angrenzende Gewerbeflächen.",
+              "Glanzwerk Reinigungsservice Berlin nimmt Anfragen per Telefon, Formular oder Preisrechner kostenlos und unverbindlich an. Danach werden Flächen, Intervalle und Reinigungszeiten besprochen, bei größeren Objekten mit Besichtigung.",
           },
-          {
-            question: "Wird an Markttagen auf dem Reformationsplatz mehr gereinigt?",
-            answer:
-              "Auf Wunsch ja. Der Wochenmarkt bringt zusätzlichen Straßenschmutz vor die Eingänge angrenzender Gewerbeflächen; wir können deshalb für diese Tage einen engeren Takt im Eingangsbereich vereinbaren.",
-          },
+        ],
+        objectTypes: [
+          { name: "Läden in der Carl-Schurz-Straße", hint: "Schaufenster und Eingang werden gereinigt, bevor sich die Fußgängerzone füllt." },
+          { name: "Gastronomie an der Havel", hint: "Gereinigt wird nach Betriebsschluss, wie oft, richtet sich nach der Saison." },
+          { name: "Kanzleien und Notariate in historischen Häusern", hint: "Holz, Naturstein und alte Böden werden bei der ersten Besichtigung geprüft, bevor Mittel ausgewählt werden." },
+          { name: "Mietflächen in den Spandau Arcaden", hint: "Vorab wird geklärt, welche Flächen der Mieter verantwortet und welche das Center, damit nichts doppelt oder gar nicht gereinigt wird." },
+          { name: "Büros und Praxen am Bahnhof Spandau", hint: "Bei viel Pendlerverkehr vor der Tür brauchen Eingang und Sanitärräume ein kürzeres Intervall als die Büroräume." },
+          { name: "Mehrere Läden im selben Haus", hint: "Wer gemeinsam beauftragt, teilt sich Anfahrt und Organisation. Das senkt häufig den Preis pro Fläche." },
         ],
       },
     ],
@@ -1689,42 +1665,39 @@ export const districts: District[] = [
         slug: "marzahn",
         name: "Marzahn",
         localContext: [
-          "Marzahn ist geprägt von großflächiger Plattenbausiedlung aus den 1970er- und 80er-Jahren, in deren Erdgeschosszonen sich zahlreiche kleinere Gewerbeflächen, Praxen und Dienstleister befinden.",
-          "Die Gärten der Welt zählen zu den größten und bekanntesten Parkanlagen Berlins und ziehen mit ihren internationalen Themengärten und der Seilbahn ganzjährig Besucher an, was angrenzenden Gastronomiebetrieben zusätzlichen Publikumsverkehr beschert.",
-          "Die Marzahner Promenade als zentrale Einkaufsstraße bündelt Einzelhandel und Dienstleister auf recht kompaktem Raum, deutlich anders zugeschnitten als die weitläufigeren Gewerbeflächen entlang der Hauptverkehrsachsen.",
-          "Das Ringcenter am S-Bahnhof Marzahn bringt ein größeres Einkaufszentrum mit vielen einzelnen Mietflächen hervor, mit entsprechend zentral koordinierter Reinigung für Gemeinschaftsflächen wie Gänge und Eingänge.",
-          "Ärztehäuser und Facharztzentren in den Erdgeschosszonen der Wohnblocks sind im Ortsteil überdurchschnittlich häufig vertreten und benötigen einen ähnlich hohen Hygieneanspruch wie eine klassische Praxis in anderen Bezirksteilen.",
-          "Kindertagesstätten und Schulen, die in großer Zahl in den Wohngebieten Marzahns liegen, benötigen einen an Betreuungs- und Unterrichtszeiten angepassten Reinigungsrhythmus abseits klassischer Bürozeiten.",
-          "Der Kienberg und die angrenzende Seilbahnstation der Gärten der Welt bringen an Wochenenden zusätzlichen Ausflugsverkehr in den Ortsteil, von dem auch die umliegende Gastronomie an der Promenade profitiert.",
-          "Die weitläufige, aufgelockerte Bauweise der Plattenbausiedlungen bedeutet für die Gebäudereinigung meist großzügigere, aber dafür einheitlichere Grundrisse als in den kleinteiligen Altbaulagen der Innenstadtbezirke.",
+          "Glanzwerk Reinigungsservice Berlin reinigt in Marzahn vor allem Ärztehäuser, Praxen, Kitas, Schulen und Läden in den Erdgeschossen der Plattenbausiedlungen. Die Grundrisse aus den 1970er- und 80er-Jahren sind großzügig und ähneln sich, Abläufe lassen sich deshalb gut planen.",
+          "Eingekauft wird vor allem an der Marzahner Promenade und im Ringcenter am S-Bahnhof Marzahn. Im Einkaufszentrum gelten für die eigene Mietfläche und die Gemeinschaftsflächen meist unterschiedliche Regeln.",
+          "Die Gärten der Welt mit Seilbahn und Kienberg bringen am Wochenende Ausflugsverkehr. Das spürt die Gastronomie in der Nähe deutlich mehr als die Büros.",
         ],
         featuredServiceSlugs: ["praxisreinigung-berlin", "kita-und-schulreinigung-berlin", "gebaeudereinigung-berlin"],
         faq: [
           {
-            question: "Werden Gewerbeflächen in den Erdgeschosszonen der Plattenbausiedlungen betreut?",
+            question: "Reinigt Glanzwerk ein ganzes Ärztehaus oder nur einzelne Praxen?",
             answer:
-              "Ja, in den Erdgeschosszonen der großflächigen Plattenbausiedlung aus den 1970er- und 80er-Jahren befinden sich zahlreiche kleinere Gewerbeflächen, Praxen und Dienstleister, die wir mit einem auf die jeweilige Größe abgestimmten Umfang reinigen.",
+              "Glanzwerk Reinigungsservice Berlin übernimmt einzelne Praxen ebenso wie mehrere Praxen in einem Gebäude. Bei größeren Objekten gibt es vorher eine Besichtigung, damit Aufwand und Zeitfenster realistisch eingeschätzt werden.",
           },
           {
-            question: "Wirken sich die Gärten der Welt auf den Reinigungsbedarf umliegender Gastronomie aus?",
+            question: "Wie oft sollte eine Kita oder Praxis gereinigt werden?",
             answer:
-              "Ja, die Gärten der Welt ziehen mit ihren internationalen Themengärten und der Seilbahn ganzjährig Besucher an, was angrenzenden Gastronomiebetrieben zusätzlichen Publikumsverkehr beschert.",
+              "Glanzwerk Reinigungsservice Berlin richtet das Intervall nach Nutzung, Besucheraufkommen und Raumart. Stark genutzte Sanitärräume und Eingänge brauchen kürzere Abstände als selten genutzte Nebenräume.",
           },
           {
-            question: "Wird die Marzahner Promenade anders getaktet als die weitläufigeren Gewerbeflächen an den Hauptachsen?",
+            question: "Sind Reinigungsmittel und Geräte im Preis enthalten?",
             answer:
-              "Ja. Die Marzahner Promenade ist als Einkaufsstraße kompakt aufgebaut, mit vielen Läden und Dienstleistern nebeneinander. Weitläufige Gewerbeflächen an den Hauptverkehrsachsen brauchen dagegen einen anderen Zuschnitt, den wir objektbezogen planen.",
+              "Glanzwerk Reinigungsservice Berlin bringt Reinigungsmittel und Geräte mit, beides gehört zur Leistung. Für Glas, Boden, Sanitär und empfindliche Oberflächen kommen jeweils passende Profimittel zum Einsatz.",
           },
           {
-            question: "Wird das Ringcenter als Einkaufszentrum zentral gereinigt?",
+            question: "Wer ist mein Ansprechpartner?",
             answer:
-              "Ja, das Ringcenter am S-Bahnhof Marzahn bringt ein größeres Einkaufszentrum mit vielen einzelnen Mietflächen hervor, dessen Gemeinschaftsflächen wie Gänge und Eingänge sich zentral koordiniert reinigen lassen.",
+              "Glanzwerk Reinigungsservice Berlin gibt jedem Objekt einen festen Ansprechpartner, Anfragen nimmt Inhaber Tolga Doguc selbst an. Wer bei Ihnen reinigt, kennt das Objekt und seine Besonderheiten.",
           },
-          {
-            question: "Werden Ärztehäuser in den Wohnblocks mit demselben Hygieneanspruch wie klassische Praxen gereinigt?",
-            answer:
-              "Ja, Ärztehäuser und Facharztzentren in den Erdgeschosszonen der Wohnblocks sind in Marzahn überdurchschnittlich häufig vertreten und benötigen einen ähnlich hohen Hygieneanspruch wie eine klassische Praxis in anderen Bezirksteilen.",
-          },
+        ],
+        objectTypes: [
+          { name: "Ärztehäuser und Facharztzentren", hint: "Der Zugang außerhalb der Sprechzeiten läuft oft über die Verwaltung des ganzen Hauses und wird vor dem ersten Termin schriftlich geklärt." },
+          { name: "Kitas und Schulen in den Wohngebieten", hint: "Gereinigt wird nach Betreuungs- oder Unterrichtsende, Turnhallen und Sanitärräume eingeschlossen, abgestimmt mit Träger und Hausmeisterdienst." },
+          { name: "Läden an der Marzahner Promenade", hint: "Viele kleine Flächen dicht beieinander: Boden und Eingang vor der Öffnung, alles andere nach Bedarf." },
+          { name: "Mietflächen im Ringcenter", hint: "Die eigene Ladenfläche wird außerhalb der Öffnungszeiten gereinigt, den Zutritt stimmt man mit der Centerverwaltung ab." },
+          { name: "Gastronomie nahe den Gärten der Welt", hint: "Nach Ausflugswochenenden sind Gastraum und Gäste-WC stärker beansprucht, ein Termin zum Wochenstart fängt das auf." },
         ],
       },
     ],
@@ -1816,41 +1789,34 @@ export const districts: District[] = [
         slug: "karlshorst",
         name: "Karlshorst",
         localContext: [
-          "Karlshorst unterscheidet sich deutlich vom dichter bebauten übrigen Bezirk Lichtenberg durch sein Villenviertel mit ruhigen, grünen Straßenzügen und einer entsprechend anderen, kleinteiligeren Gewerbestruktur.",
-          "Das Deutsch-Russische Museum Berlin-Karlshorst, Ort der Unterzeichnung der deutschen Kapitulation 1945, ist ein bedeutender historischer Standort und zieht regelmäßig Besuchergruppen an.",
-          "Die Trabrennbahn Karlshorst als eine der traditionsreichsten Pferderennbahnen Berlins sorgt an Renntagen für saisonal höheren Publikumsverkehr in umliegenden Gastronomiebetrieben.",
-          "In den ruhigen Villenstraßen Karlshorsts haben sich neben Wohnnutzung auch kleinere Büros, Kanzleien und Arztpraxen in umgenutzten Villen angesiedelt, die einen unauffälligen, störungsarmen Reinigungsablauf benötigen.",
-          "Der S-Bahnhof Karlshorst bindet den Ortsteil an die Ringbahn an und sorgt für moderaten, aber stetigen Pendlerverkehr in den umliegenden Gewerbeflächen entlang der Treskowallee.",
-          "Die Treskowallee als Geschäftsachse bündelt Einzelhandel, Gastronomie und Dienstleister auf überschaubarem Raum, deutlich ruhiger als die belebteren Geschäftsstraßen in den westlichen Innenstadtbezirken.",
-          "Kleinere Kanzleien und Praxen in den umgenutzten Villen benötigen bei der Reinigung besondere Rücksicht auf historische Bausubstanz und teils empfindliche Bodenbeläge wie Parkett.",
+          "Glanzwerk Reinigungsservice Berlin reinigt in Karlshorst vor allem Kanzleien, Praxen und kleine Büros in umgebauten Villen sowie Läden an der Treskowallee. Das Villenviertel ist grün und ruhig, Gewerbe gibt es dort nur in kleinen Einheiten.",
+          "Eine Villa hat viele kleine Räume auf mehreren Ebenen, dazu Parkett, Holztreppen und alte Fenster. Das kostet pro Quadratmeter mehr Zeit als ein Großraumbüro.",
+          "An der Treskowallee und rund um den S-Bahnhof Karlshorst ist der Publikumsverkehr mäßig. Nur an Renntagen der Trabrennbahn ist in der Gastronomie ringsum mehr los.",
         ],
         featuredServiceSlugs: ["bueroreinigung-berlin", "praxisreinigung-berlin", "unterhaltsreinigung-berlin"],
         faq: [
           {
-            question: "Unterscheidet sich Karlshorst baulich vom übrigen Bezirk Lichtenberg?",
+            question: "Lohnt sich eine Reinigungsfirma für ein kleines Büro in einer Villa?",
             answer:
-              "Ja, Karlshorst unterscheidet sich mit seinem Villenviertel und ruhigen, grünen Straßenzügen deutlich vom dichter bebauten übrigen Bezirk Lichtenberg – die Gewerbestruktur ist entsprechend kleinteiliger.",
+              "Glanzwerk Reinigungsservice Berlin übernimmt mit dem Auftrag auch Material, Geräte und die Vertretung bei Urlaub oder Krankheit. Wer selbst Reinigungspersonal anstellt, muss all das selbst regeln.",
           },
           {
-            question: "Bringt das Deutsch-Russische Museum zusätzlichen Publikumsverkehr für umliegende Betriebe?",
+            question: "Kann eine Kanzlei auch am Wochenende gereinigt werden?",
             answer:
-              "Ja, das Deutsch-Russische Museum Berlin-Karlshorst ist ein bedeutender historischer Standort und zieht regelmäßig Besuchergruppen an, was sich auf den Publikumsverkehr in der Umgebung auswirken kann.",
+              "Glanzwerk Reinigungsservice Berlin reinigt Büros in der Regel früh morgens, abends oder am Wochenende. Für eine Kanzlei mit Terminen bis in den Abend ist das Wochenende oft das ruhigste Zeitfenster.",
           },
           {
-            question: "Wirkt sich die Trabrennbahn Karlshorst an Renntagen auf die Gastronomie aus?",
+            question: "Wird in einer Praxis auch desinfiziert?",
             answer:
-              "Ja, die Trabrennbahn Karlshorst sorgt an Renntagen für saisonal höheren Publikumsverkehr in umliegenden Gastronomiebetrieben, worauf sich der Reinigungsbedarf an solchen Tagen anpassen lässt.",
+              "Glanzwerk Reinigungsservice Berlin reinigt und desinfiziert allgemeine Flächen wie Wartezimmer, Empfang und Türgriffe. Instrumente und Sterilisation bleiben Aufgabe des Praxisteams.",
           },
-          {
-            question: "Wird die Treskowallee als Geschäftsachse anders getaktet als die Villenstraßen?",
-            answer:
-              "Ja. Auf der Treskowallee liegen Einzelhandel, Gastronomie und Dienstleister auf überschaubarem Raum. Der Publikumsverkehr ist dort geringer als in den Geschäftsstraßen der westlichen Innenstadtbezirke, der Reinigungstakt fällt entsprechend ruhiger aus.",
-          },
-          {
-            question: "Wird bei Kanzleien und Praxen in umgenutzten Villen auf die historische Bausubstanz Rücksicht genommen?",
-            answer:
-              "Ja, kleinere Kanzleien und Praxen in den umgenutzten Villen Karlshorsts benötigen bei der Reinigung besondere Rücksicht auf historische Bausubstanz und teils empfindliche Bodenbeläge wie Parkett.",
-          },
+        ],
+        objectTypes: [
+          { name: "Kanzleien in umgenutzten Villen", hint: "Eine kurze Begehung zu Beginn klärt, welche Räume dazugehören, etwa ein gemeinsam genutztes Archiv." },
+          { name: "Arzt- und Therapiepraxen", hint: "Gereinigt wird in der Mittagspause, nach Praxisschluss oder früh vor Öffnung, damit der Praxisablauf nicht leidet." },
+          { name: "Kleine Büros mit Parkett und Holztreppen", hint: "Für Holz kommen eigene Pflegemittel zum Einsatz, dosiert nach Herstellerangabe." },
+          { name: "Läden und Dienstleister an der Treskowallee", hint: "Bei ruhigem Publikum reicht oft ein schlanker Takt mit Schwerpunkt auf Eingang und Schaufenster." },
+          { name: "Gastronomie nahe der Trabrennbahn", hint: "An Renntagen lässt sich ein Zusatztermin anfragen, abhängig von der Einsatzplanung." },
         ],
       },
     ],
@@ -1941,43 +1907,38 @@ export const districts: District[] = [
         slug: "tegel",
         name: "Tegel",
         localContext: [
-          "Tegel unterscheidet sich vom übrigen Bezirk Reinickendorf durch seine Lage am Tegeler See und den tiefgreifenden Wandel des ehemaligen Flughafengeländes zu einem neuen Gewerbe- und Wohnstandort.",
-          "Das Gelände des 2020 geschlossenen Flughafens Tegel wird als Forschungs- und Gewerbestandort 'Berlin TXL – Urban Tech Republic' entwickelt, mit dem angrenzenden Schumacher Quartier als neuem Wohn- und Gewerbeviertel.",
-          "Der Tegeler See mit seinen Uferpromenaden und dem Greenwichpromenade-Bereich zieht bei gutem Wetter viele Besucher an, was sich saisonal auf den Publikumsverkehr angrenzender Gastronomiebetriebe auswirkt.",
-          "Rund um den Borsigturm und das Zentrum Borsigturm erinnert die frühere Industrieansiedlung der Borsigwerke an die Vergangenheit als bedeutender Lokomotivbau-Standort – heute ein Einkaufs- und Gewerbezentrum mit vielen einzelnen Mietflächen.",
-          "Alt-Tegel als historischer Ortskern bündelt kleinere Fachgeschäfte, Gastronomie und Dienstleister rund um den Tegeler Hafen, deutlich kompakter als die neu entstehenden Gewerbeflächen auf dem ehemaligen Flughafengelände.",
-          "Der Tegeler Hafen mit seiner postmodernen Wohnbebauung ist ein bekanntes Beispiel Berliner Stadtentwicklung der 1980er-Jahre und bringt vereinzelte Gewerbeflächen in unmittelbarer Wassernähe hervor.",
-          "Neu entstehende Forschungs- und Gewerbeflächen auf dem TXL-Gelände haben häufig noch keine eingespielte Hausverwaltungsstruktur – hier klären wir bei der ersten Objektbegehung gemeinsam mit dem Eigentümer die Zuständigkeiten.",
-          "Gastronomiebetriebe entlang der Greenwichpromenade und am Tegeler Hafen benötigen einen Reinigungsrhythmus, der sich flexibel an saisonal schwankenden Publikumsverkehr anpassen lässt.",
-          "Für Unternehmen, die sich neu auf dem TXL-Gelände ansiedeln, lässt sich eine einmalige Grundreinigung dem regulären Unterhaltsreinigungsvertrag voranstellen, um von Beginn an einen sauberen Ausgangszustand zu schaffen.",
+          "Glanzwerk Reinigungsservice Berlin reinigt in Tegel vor allem Büros und Gewerbeflächen, Gastronomie am Wasser und Läden in Alt-Tegel. Der Ortsteil verändert sich stark: Auf dem 2020 geschlossenen Flughafen entstehen mit der Urban Tech Republic und dem Schumacher Quartier neue Flächen für Forschung, Gewerbe und Wohnen.",
+          "Alt-Tegel rund um den Tegeler Hafen ist kleinteilig, mit Fachgeschäften, Dienstleistern und Gastronomie. Am Borsigturm stehen dagegen ein Einkaufszentrum und Büros auf dem früheren Gelände der Borsigwerke.",
+          "Am Tegeler See und an der Greenwichpromenade hängt die Auslastung der Gastronomie am Wetter. Im Sommer fällt in Gasträumen und Toiletten deutlich mehr an als im Winter.",
         ],
         featuredServiceSlugs: ["gebaeudereinigung-berlin", "gastronomiereinigung-berlin", "grundreinigung-berlin"],
         faq: [
           {
-            question: "Reinigt Glanzwerk auch Unternehmen auf dem ehemaligen Flughafengelände Tegel?",
+            question: "Wir ziehen in eine neue Fläche auf dem TXL-Gelände. Was kommt zuerst?",
             answer:
-              "Ja, Tegel gehört zu unserem Einsatzgebiet in Reinickendorf. Für Unternehmen, die sich auf dem ehemaligen Flughafengelände neu ansiedeln, stimmen wir Umfang und Zeitfenster objektbezogen ab.",
+              "Glanzwerk Reinigungsservice Berlin kann vor dem regulären Vertrag eine einmalige Grundreinigung übernehmen, damit die Räume sauber übergeben werden. Gibt es in einem neuen Gebäude noch keine eingespielte Hausverwaltung, werden die Zuständigkeiten bei der ersten Besichtigung geklärt.",
           },
           {
-            question: "Wirkt sich der Tegeler See auf den Reinigungsbedarf angrenzender Gastronomie aus?",
+            question: "Ist Tegel für eine Reinigungsfirma aus Buckow nicht zu weit?",
             answer:
-              "Ja, vor allem saisonal. Bei gutem Wetter locken die Uferpromenaden am See viele Besucher an, die auch die Gastronomie in Ufernähe nutzen und deren Reinigungsbedarf erhöhen.",
+              "Glanzwerk Reinigungsservice Berlin ist in allen zwölf Berliner Bezirken unterwegs, Reinickendorf eingeschlossen. Ein fester Ansprechpartner betreut das Objekt in Tegel von der Anfrage bis zum laufenden Betrieb.",
           },
           {
-            question: "Wird das Borsigturm-Zentrum als Einkaufs- und Gewerbezentrum zentral gereinigt?",
+            question: "Lassen sich mehrere Standorte gemeinsam beauftragen?",
             answer:
-              "Ja, rund um den Borsigturm ist aus der früheren Industrieansiedlung der Borsigwerke ein Einkaufs- und Gewerbezentrum mit vielen einzelnen Mietflächen entstanden, dessen Gemeinschaftsflächen sich zentral koordinieren lassen.",
+              "Glanzwerk Reinigungsservice Berlin legt bei nah beieinanderliegenden Objekten die Anfahrt zusammen. Das kann sich auf die Gesamtkalkulation auswirken, etwa bei Büro und Laden im selben Gewerbegebiet.",
           },
           {
-            question: "Unterscheidet sich Alt-Tegel von den neu entstehenden Gewerbeflächen auf dem TXL-Gelände?",
+            question: "Kann die Reinigung im Sommer anders laufen als im Winter?",
             answer:
-              "Ja. Alt-Tegel ist der historische Ortskern rund um den Tegeler Hafen mit kleineren Fachgeschäften, Gastronomie und Dienstleistern – kompakter als die Flächen, die auf dem ehemaligen Flughafen neu entstehen.",
+              "Glanzwerk Reinigungsservice Berlin passt den Umfang an, wenn sich Nutzung oder Bedarf ändern, zum Beispiel bei einer Gastronomie am Tegeler See. Zusätzliche Arbeiten werden immer vorher abgestimmt.",
           },
-          {
-            question: "Wird für neu angesiedelte Unternehmen auf dem TXL-Gelände eine Grundreinigung angeboten?",
-            answer:
-              "Ja. Vor dem regulären Vertrag lässt sich eine einmalige Grundreinigung einplanen, damit neue Räume von Anfang an sauber übergeben werden und die Unterhaltsreinigung darauf aufbaut.",
-          },
+        ],
+        objectTypes: [
+          { name: "Neue Gewerbeflächen auf dem TXL-Gelände", hint: "Vor dem Einzug bietet sich eine Grundreinigung an, danach startet die Unterhaltsreinigung auf sauberem Stand." },
+          { name: "Büroetagen am Borsigturm", hint: "Teeküche, Sanitärräume und Böden laufen im festen Intervall, Glastrennwände nach Bedarf." },
+          { name: "Gastronomie an der Greenwichpromenade", hint: "In den Sommermonaten fällt mehr an, der Reinigungsplan kann für die Saison erweitert werden." },
+          { name: "Läden und Dienstleister in Alt-Tegel", hint: "Kleine Flächen, die vor Geschäftsöffnung gereinigt werden, Schaufenster nach Bedarf." },
         ],
       },
     ],

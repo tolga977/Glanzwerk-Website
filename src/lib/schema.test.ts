@@ -1,3 +1,4 @@
+import { owner } from "@/data/owner";
 import { describe, expect, it } from "vitest";
 import {
   ORGANIZATION_ID,
@@ -52,10 +53,17 @@ describe("zentrale Unternehmens-@id", () => {
     expect(Object.keys(service.provider)).toEqual(["@id"]);
   });
 
-  it("articleSchema.author und .publisher referenzieren dieselbe zentrale Entity", () => {
-    const article = articleSchema({ headline: "Test", description: "Test", path: "/wissen/test" });
-    expect(article.author).toEqual({ "@id": ORGANIZATION_ID });
+  it("articleSchema nennt den Inhaber als Autor und die Organization als Herausgeber", () => {
+    const article = articleSchema({
+      headline: "Test",
+      description: "Test",
+      path: "/wissen/test",
+      datePublished: "2026-12-15",
+    });
+    expect(article.author).toMatchObject({ "@type": "Person", name: owner.name, worksFor: { "@id": ORGANIZATION_ID } });
     expect(article.publisher).toEqual({ "@id": ORGANIZATION_ID });
+    expect(article.datePublished).toBe("2026-12-15");
+    expect(article.dateModified).toBe("2026-12-15");
   });
 });
 

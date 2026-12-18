@@ -12,6 +12,7 @@ import { getServiceBySlug } from "@/data/services";
 import { buildMetadata } from "@/lib/metadata";
 import { articleSchema } from "@/lib/schema";
 import { seoHeadings } from "@/data/seoHeadings";
+import { AuthorBox, AuthorByline } from "@/components/ui/ArticleAuthor";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -66,6 +67,8 @@ export default async function ArticlePage({ params }: Props) {
           description: article.metaDescription,
           path: `/wissen/${article.slug}`,
           image: article.image.src,
+          datePublished: article.publishedOn,
+          dateModified: article.updatedOn,
         })}
       />
 
@@ -74,6 +77,11 @@ export default async function ArticlePage({ params }: Props) {
           <h1 className="text-3xl font-display font-medium tracking-tight text-brand-900 sm:text-4xl">
             {article.title}
           </h1>
+          <AuthorByline
+            publishedOn={article.publishedOn}
+            updatedOn={article.updatedOn}
+            className="mt-5"
+          />
           <p className="mt-4 text-lg text-ink-soft">{article.intro}</p>
         </div>
       </Section>
@@ -92,6 +100,7 @@ export default async function ArticlePage({ params }: Props) {
               </div>
             </FadeIn>
           ))}
+          <AuthorBox />
         </div>
       </Section>
 

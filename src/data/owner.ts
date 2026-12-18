@@ -50,6 +50,11 @@ export const owner = {
    * Erste Person, kein Marketing-Wir. Jede Aussage hier muss stimmen —
    * dieser Abschnitt ist der einzige auf der Seite, der persönlich haftet.
    */
+  bio: [
+    "Tolga Doguc ist Inhaber von Glanzwerk Reinigungsservice Berlin.",
+    "Glanzwerk Reinigungsservice Berlin reinigt Büros, Praxen, Kanzleien und Gewerbeflächen in allen zwölf Berliner Bezirken.",
+    "Tolga Doguc schaut sich jedes Objekt vor der ersten Reinigung selbst an und bleibt danach der feste Ansprechpartner für den Kunden.",
+  ],
   quote:
     "Anfragen landen bei Glanzwerk nicht in einem Sammelpostfach. Wenn Sie schreiben oder anrufen, komme ich zurück — nicht ein Callcenter und nicht ein Formular-Autoresponder. Ich schaue mir Ihr Objekt an und sage Ihnen ehrlich, was sinnvoll ist und was Sie sich sparen können.",
 } as const;

@@ -199,6 +199,8 @@ interface ArticleSchemaOptions {
   path: string;
   /** Absoluter Pfad des Artikelbilds, z. B. `article.image.src` aus `src/data/articles.ts`. */
   image?: string;
+  datePublished: string;
+  dateModified?: string;
 }
 
 /**
@@ -206,7 +208,14 @@ interface ArticleSchemaOptions {
  * kein Autorenfeld, ein Name wäre erfunden. Sobald das Datenmodell einen
  * echten Artikel-Autor ausweist, gehört die Unterscheidung hierher.
  */
-export function articleSchema({ headline, description, path, image }: ArticleSchemaOptions) {
+export function articleSchema({
+  headline,
+  description,
+  path,
+  image,
+  datePublished,
+  dateModified,
+}: ArticleSchemaOptions) {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -214,7 +223,16 @@ export function articleSchema({ headline, description, path, image }: ArticleSch
     description,
     url: `${siteConfig.url}${path}`,
     ...(image && { image: `${siteConfig.url}${image}` }),
-    author: { "@id": ORGANIZATION_ID },
+    datePublished,
+    dateModified: dateModified ?? datePublished,
+    author: {
+      "@type": "Person",
+      name: owner.name,
+      jobTitle: owner.role,
+      url: `${siteConfig.url}/ueber-uns`,
+      ...(owner.photo && { image: `${siteConfig.url}${owner.photo}` }),
+      worksFor: { "@id": ORGANIZATION_ID },
+    },
     publisher: { "@id": ORGANIZATION_ID },
   };
 }

@@ -96,7 +96,14 @@ export default async function OrtsteilPage({ params }: Props) {
           </h1>
           <p className="mt-4 text-lg text-ink-soft">
             Gebäudereinigung in Berlin-{ortsteilData.name}: Glanzwerk Reinigungsservice Berlin reinigt
-            Büros, Praxen und Gewerbeobjekte in {ortsteilData.name} ({district.name}).
+            Büros, Praxen und Gewerbeobjekte in {ortsteilData.name} und im ganzen Bezirk{" "}
+            <Link
+              href={`/standorte/${district.slug}`}
+              className="font-semibold text-brand-500 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
+            >
+              {district.name}
+            </Link>
+            .
           </p>
         </div>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -125,6 +132,23 @@ export default async function OrtsteilPage({ params }: Props) {
               }}
             />
           </div>
+        </Section>
+      )}
+
+      {ortsteilData.objectTypes && ortsteilData.objectTypes.length > 0 && (
+        <Section background="white">
+          <SectionHeading eyebrow="Objekte" title={`Typische Objekte in ${ortsteilData.name}`} />
+          <FadeIn as="ul" className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {ortsteilData.objectTypes.map((objectType) => (
+              <li
+                key={objectType.name}
+                className="rounded-card border border-line bg-white p-5 shadow-raise"
+              >
+                <p className="font-display text-base font-medium text-brand-900">{objectType.name}</p>
+                <p className="mt-2 text-sm leading-relaxed text-ink-soft">{objectType.hint}</p>
+              </li>
+            ))}
+          </FadeIn>
         </Section>
       )}
 
